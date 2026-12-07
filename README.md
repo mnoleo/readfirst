@@ -2,43 +2,11 @@
 
 AI agents now write big diffs. You can't read all of it carefully. **ReadFirst tells you which hunks to read first.**
 
-It ranks the changes in your working tree (or branch) by risk, and puts **new code your tests never ran** near the top. No LLM, no network, no dependencies: one Python file.
+It ranks the changes in your working tree (or branch) by risk, and puts **new code your tests never ran** near the top. No LLM, no network, no dependencies: one Python file. Each flagged item includes a short preview of the changed lines. Reports start with an estimated review time based on the number of changed lines in the displayed items.
 
-```
-$ readfirst --coverage coverage.json
+## Does the change do what it said?
 
-ReadFirst
-
-1. [HIGH] settings.py:1
-   - possible hard-coded secret
-   - file is not in the coverage report
-2. [HIGH] auth.py:1
-   - login, permission or payment code
-   - permission or access check removed
-3. [HIGH] tests/test_cart.py:3
-   - test checks removed (1 removed, 0 added)
-4. [MEDIUM] cart.py:1
-   - tests never ran 1 of 5 new measured lines
-
-0 other hunks matched no rule.
-```
-
-## The part nobody else does: "did the change do what it said?"
-
-Agents write confident summaries. ReadFirst checks the summary against the diff:
-
-```
-$ readfirst --base main          # commit messages are read automatically
-$ readfirst --claims pr.txt      # or paste the PR description / agent summary
-
-Summary vs. the actual change:
-   ! Summary says tests were added or updated, but no test lines were added.
-   ! Summary describes a refactor, but the change also trips high-risk rules
-     (first: auth.py: permission or access check removed).
-   ! Summary names files that were not changed: cart.py.
-```
-
-It also bumps risky hunks in files the summary never mentioned. On 55 real commits from a popular open-source project it contradicted the message once (a "refactor" that removed test checks), so it stays quiet unless something is off.
+Agents write confident summaries. ReadFirst compares a commit message or supplied summary with the diff, reports contradictions, and bumps risky hunks in files the summary never mentioned. Use `--base` to check commit messages or `--claims` to check a text file.
 
 ## Use
 
@@ -50,7 +18,7 @@ readfirst --patch change.diff      # any diff file, or "-" for stdin
 readfirst --coverage coverage.json # coverage.py JSON, LCOV, or Cobertura XML
 readfirst --markdown | --json | --top 10
 readfirst --claims pr.txt          # check the summary against the diff
-readfirst --html report.html       # standalone page, light and dark
+readfirst --html report.html       # standalone page with light and dark modes
 readfirst --fail-on high           # exit code 1 for CI gates
 ```
 
@@ -68,7 +36,7 @@ jobs:
         with: { coverage: coverage.json, fail-on: high }
 ```
 
-The ranked list appears in the run's summary. Replace `mnoleo` with your GitHub username after you publish.
+The ranked list appears in the run's summary. This action path uses the `mnoleo/readfirst` repository.
 
 ## What it flags
 

@@ -71,11 +71,55 @@ class OutputTests(unittest.TestCase):
         import tempfile, os, io, contextlib
         d = tempfile.mkdtemp()
         patch, out = os.path.join(d, "p.diff"), os.path.join(d, "r.html")
-        open(patch, "w").write(self.PATCH)
+        with open(patch, "w", encoding="utf-8") as fh:
+            fh.write(self.PATCH)
         with contextlib.redirect_stdout(io.StringIO()):
             code = rf.main(["--patch", patch, "--html", out, "--fail-on", "high"])
         self.assertEqual(code, 1)
-        self.assertIn("HIGH", open(out).read())
+        with open(out, encoding="utf-8") as fh:
+            report = fh.read()
+        self.assertIn("HIGH", report)
+        self.assertIn("Read these 1 first (about 1 minute; estimate)", report)
+        self.assertIn("<pre class=preview>- @login_required</pre>", report)
+        self.assertIn("@media(prefers-color-scheme:dark)", report)
+
+    def test_text_markdown_and_json_previews_and_estimate(self):
+        import json, io, contextlib
+        patch_text = diff("auth.py", removed=["@login_required"],
+                          added=["def view():", "    return True"])
+        result = rf.analyze(patch_text)
+        item = result["items"][0]
+        self.assertEqual(item["preview"], ["- @login_required", "+ def view():", "+     return True"])
+        self.assertEqual(item["changed_lines"], 3)
+
+        text = rf.render(result)
+        self.assertIn("Read these 1 first (about 1 minute; estimate)", text)
+        self.assertIn("      - @login_required", text)
+        markdown = rf.render(result, markdown=True)
+        self.assertIn("```diff\n   - @login_required\n   + def view():", markdown)
+
+        with tempfile.TemporaryDirectory() as d:
+            patch_path = os.path.join(d, "change.diff")
+            with open(patch_path, "w", encoding="utf-8") as fh:
+                fh.write(patch_text)
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                rf.main(["--patch", patch_path, "--json"])
+        payload = json.loads(output.getvalue())
+        self.assertEqual(payload["header"], "Read these 1 first (about 1 minute; estimate)")
+        self.assertEqual(payload["items"][0]["preview"], item["preview"])
+
+    def test_preview_is_limited_to_three_lines_and_100_characters(self):
+        text = diff("settings.py", added=[
+            'API_KEY = "' + ("x" * 110) + '"',
+            "SECOND = 2",
+            "THIRD = 3",
+            "FOURTH = 4",
+        ])
+        preview = rf.analyze(text)["items"][0]["preview"]
+        self.assertEqual(len(preview), 3)
+        self.assertTrue(all(len(line) <= 100 for line in preview))
+        self.assertTrue(preview[0].endswith("..."))
 
 
 class ClaimTests(unittest.TestCase):

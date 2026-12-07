@@ -53,10 +53,12 @@ def parse_diff(text):
             tag, body = line[:1], line[1:]
             if tag == "+":
                 hunk["added"].append((new_no, body))
+                hunk["changed"].append((tag, body))
                 new_no += 1
                 new_left -= 1
             elif tag == "-":
                 hunk["removed"].append(body)
+                hunk["changed"].append((tag, body))
                 old_left -= 1
             elif tag != "\\":
                 new_no += 1
@@ -81,9 +83,28 @@ def parse_diff(text):
                 old_left = int(m.group(1) if m.group(1) is not None else 1)
                 new_no = int(m.group(2))
                 new_left = int(m.group(3) if m.group(3) is not None else 1)
-                hunk = {"start": new_no, "added": [], "removed": []}
+                hunk = {"start": new_no, "added": [], "removed": [], "changed": []}
                 cur["hunks"].append(hunk)
     return files
+
+
+def preview_lines(changed):
+    """Return up to three diff lines, each no longer than 100 characters."""
+    result = []
+    for sign, text in changed[:3]:
+        line = f"{sign} {text}"
+        if len(line) > 100:
+            line = line[:97] + "..."
+        result.append(line)
+    return result
+
+
+def report_header(items, top=15):
+    selected = items[:top]
+    changed = sum(item.get("changed_lines", 0) for item in selected)
+    minutes = (changed + 29) // 30
+    unit = "minute" if minutes == 1 else "minutes"
+    return f"Read these {len(selected)} first (about {minutes} {unit}; estimate)"
 
 
 def load_coverage(path):
@@ -226,11 +247,16 @@ def analyze(diff_text, coverage=None, claims=None):
             folded.append(path)
             continue
         if f["deleted"] and TEST_RE.search(path):
-            items.append({"path": path, "line": 0, "score": 60, "rank": 60, "reasons": ["whole test file deleted"]})
+            changed = [line for h in f["hunks"] for line in h["changed"]]
+            changed_lines = sum(len(h["added"]) + len(h["removed"]) for h in f["hunks"])
+            items.append({"path": path, "line": 0, "score": 60, "rank": 60,
+                          "reasons": ["whole test file deleted"], "preview": preview_lines(changed),
+                          "changed_lines": changed_lines})
             continue
         if f["binary"] or not f["hunks"]:
             items.append({"path": path, "line": 0, "score": 5, "rank": 5,
-                          "reasons": ["binary, rename or permission change: open it by hand"]})
+                          "reasons": ["binary, rename or permission change: open it by hand"],
+                          "preview": [], "changed_lines": 0})
             continue
         for h in f["hunks"]:
             score, reasons = score_hunk(path, h, coverage)
@@ -241,7 +267,9 @@ def analyze(diff_text, coverage=None, claims=None):
                 reasons = [f"large or logic-heavy change ({size} lines)"]
             if reasons:
                 line = h["added"][0][0] if h["added"] else h["start"]
-                items.append({"path": path, "line": line, "score": score, "rank": score + extra, "reasons": reasons})
+                items.append({"path": path, "line": line, "score": score, "rank": score + extra,
+                              "reasons": reasons, "preview": preview_lines(h["changed"]),
+                              "changed_lines": len(h["added"]) + len(h["removed"])})
             else:
                 quiet += 1
     items.sort(key=lambda i: (-i["rank"], i["path"], i["line"]))
@@ -259,21 +287,33 @@ COLORS = {"HIGH": "\033[1;31m", "MEDIUM": "\033[1;33m", "LOW": "\033[2m"}
 
 def render_html(result, has_coverage=False):
     css = ("body{font:15px/1.5 system-ui,sans-serif;max-width:820px;margin:32px auto;padding:0 16px;"
-           "background:#fff;color:#1a1a1a}@media(prefers-color-scheme:dark){body{background:#15161a;color:#e8e8ea}"
-           ".c{border-color:#33353d}}.c{border:1px solid #dcdce0;border-radius:10px;padding:12px 16px;margin:10px 0}"
-           ".t{font:600 12px monospace;padding:2px 8px;border-radius:99px;color:#fff;margin-right:8px}"
-           ".HIGH{background:#c62828}.MEDIUM{background:#b26a00}.LOW{background:#667}code{font-size:14px}"
-           "ul{margin:6px 0 0 18px;padding:0}small{opacity:.7}")
+           "background:#fff;color:#1a1a1a;color-scheme:light dark}"
+           ".summary{font-size:18px;font-weight:650;padding:12px 16px;background:#f2f4f8;"
+           "border-left:4px solid #526b9a;border-radius:6px}"
+           ".c{border:1px solid #dcdce0;border-radius:10px;padding:12px 16px;margin:10px 0}"
+           ".t{font:600 12px monospace;padding:2px 8px;border-radius:99px;margin-right:8px}"
+           ".HIGH{background:#ffe5e5;color:#8f1010}.MEDIUM{background:#fff0d6;color:#754300}"
+           ".LOW{background:#e8e8f0;color:#36364c}code{font-size:14px}"
+           ".preview{font:13px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;"
+           "overflow-wrap:anywhere;background:#f4f4f6;border-radius:6px;padding:10px 12px;margin:10px 0 0}"
+           "ul{margin:6px 0 0 18px;padding:0}small{opacity:.7}"
+           "@media(prefers-color-scheme:dark){body{background:#15161a;color:#e8e8ea}"
+           ".c{border-color:#33353d}.summary{background:#242936;border-color:#94aee5}"
+           ".HIGH{background:#512525;color:#ffb4b4}.MEDIUM{background:#493514;color:#ffd18a}"
+           ".LOW{background:#30303e;color:#d0d0e8}.preview{background:#23242a;color:#e8e8ea}}")
+    items = result["items"]
     body = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
             "<title>ReadFirst report</title><style>" + css + "</style><h1>ReadFirst</h1>"
-            "<p>Read these parts of the change first, top to bottom.</p>"]
-    if not result["items"]:
+            f"<p class=summary>{html.escape(report_header(items, len(items)))}</p>"]
+    if not items:
         body.append("<p>No rules matched. This does not mean the change is safe.</p>")
-    for n, it in enumerate(result["items"], 1):
+    for n, it in enumerate(items, 1):
         lv = level_of(it["score"])
         where = it["path"] + (f":{it['line']}" if it["line"] else "")
         lis = "".join(f"<li>{html.escape(r)}</li>" for r in it["reasons"])
-        body.append(f"<div class=c><span class='t {lv}'>{lv}</span><code>{n}. {html.escape(where)}</code><ul>{lis}</ul></div>")
+        preview = "\n".join(it["preview"]) or "No textual preview available."
+        body.append(f"<div class=c><span class='t {lv}'>{lv}</span><code>{n}. {html.escape(where)}</code>"
+                    f"<ul>{lis}</ul><pre class=preview>{html.escape(preview)}</pre></div>")
     foot = [f"{result['unflagged_hunks']} other hunks matched no rule."]
     if result["folded"]:
         foot.append("Folded: " + ", ".join(result["folded"]))
@@ -287,8 +327,9 @@ def render_html(result, has_coverage=False):
 
 
 def render(result, markdown=False, top=15, has_coverage=False, color=False):
-    out = ["# ReadFirst report" if markdown else "ReadFirst", ""]
     items = result["items"]
+    out = ["# ReadFirst report" if markdown else "ReadFirst",
+           report_header(items, top), ""]
     if not items:
         out.append("No rules matched. This does NOT mean the change is safe.")
     for n, item in enumerate(items[:top], 1):
@@ -298,6 +339,16 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False):
         tag = f"{COLORS[level]}[{level}]\033[0m" if color else f"[{level}]"
         out.append(f"{n}. {tag} {where}")
         out.extend(f"   - {why}" for why in item["reasons"])
+        out.append("   Preview:")
+        if item["preview"]:
+            if markdown:
+                out.append("   ```diff")
+                out.extend(f"   {line}" for line in item["preview"])
+                out.append("   ```")
+            else:
+                out.extend(f"      {line}" for line in item["preview"])
+        else:
+            out.append("      (no textual preview available)")
     out.append("")
     if result.get("claim_findings"):
         out.append("Summary vs. the actual change:")
@@ -381,7 +432,9 @@ def main(argv=None):
         with open(args.html, "w", encoding="utf-8") as fh:
             fh.write(render_html(result, coverage is not None))
     if args.json:
-        print(json.dumps(result, indent=2))
+        payload = dict(result)
+        payload["header"] = report_header(result["items"], len(result["items"]))
+        print(json.dumps(payload, indent=2))
     else:
         color = sys.stdout.isatty() and not args.markdown and "NO_COLOR" not in os.environ
         print(render(result, args.markdown, args.top, coverage is not None, color), end="")
