@@ -15,7 +15,7 @@ def reasons(text, cov=None):
 
 class Tests(unittest.TestCase):
     def test_removed_assertion(self):
-        pass
+        self.assertIn("test checks removed", reasons(diff("tests/test_a.py", ["    assert x == 1"], ["    pass"])))
 
     def test_skip(self):
         self.assertIn("skipped", reasons(diff("a.test.js", added=["it.skip('x', f)"])))
