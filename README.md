@@ -1,61 +1,73 @@
 # ReadFirst
 
-AI agents now write big diffs. You can't read all of it carefully. **ReadFirst tells you which hunks to read first.**
+AI wrote a big change. ReadFirst tells you what to read first, and checks whether the summary matches what really changed.
 
-It ranks the changes in your working tree (or branch) by risk, and puts **new code your tests never ran** near the top. No LLM, no network, no dependencies: one Python file. Each flagged item includes a short preview of the changed lines. Reports start with an estimated review time based on the number of changed lines in the displayed items.
+### Real run: [Requests commit d88240b](https://github.com/psf/requests/commit/d88240ba449f1c92006102adc475543d5e649ffa)
 
-## Does the change do what it said?
+Commit message: `Print the type of the password instead of the password itself`
 
-Agents write confident summaries. ReadFirst compares a commit message or supplied summary with the diff, reports contradictions, and bumps risky hunks in files the summary never mentioned. Use `--base` to check commit messages or `--claims` to check a text file.
+````
+# ReadFirst report
+Read these 1 first (about 1 minute; estimate)
 
-## Use
+1. [MEDIUM] `requests/auth.py:53`
+   - login, permission or payment code
+   - not mentioned in the change summary
+   Preview:
+   ```diff
+   -             "problems.".format(password),
+   +             "problems.".format(type(password)),
+   ```
 
+Summary vs. the actual change: nothing contradicted.
+
+0 other hunks matched no rule.
+No coverage report given, so untested code was not checked (use --coverage).
+````
+
+## Quick start
+
+**First, check the summary against the diff.** Check commit messages automatically:
+
+```sh
+readfirst --base origin/main
 ```
-pip install .                      # or just run python readfirst.py
-readfirst                          # uncommitted changes vs HEAD
-readfirst --base main              # branch vs merge-base with main
-readfirst --patch change.diff      # any diff file, or "-" for stdin
-readfirst --coverage coverage.json # coverage.py JSON, LCOV, or Cobertura XML
-readfirst --markdown | --json | --top 10
-readfirst --claims pr.txt          # check the summary against the diff
-readfirst --html report.html       # standalone page with light and dark modes
-readfirst --fail-on high           # exit code 1 for CI gates
+
+Or check a PR description or agent summary:
+
+```sh
+readfirst --claims pr.txt
 ```
+
+**Then, review the ranked changes.** Run `readfirst` for the working tree, or compare a branch with `readfirst --base origin/main`. Include test coverage when available:
+
+```sh
+readfirst --coverage coverage.json
+```
+
+Install with `pip install .` or run `python readfirst.py`. ReadFirst uses only the Python standard library and runs offline. Reports include up to three changed-line previews per flagged item; `--html report.html` writes a standalone light/dark report.
 
 ## GitHub Action
 
-```yaml
-on: pull_request
-jobs:
-  readfirst:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
-      - uses: mnoleo/readfirst@v0.4.0
-        with: { coverage: coverage.json, fail-on: high }
-```
-
-The ranked list appears in the run's summary. This action path uses the `mnoleo/readfirst` repository.
+Use `actions/checkout@v4` with `fetch-depth: 0`, then `mnoleo/readfirst@v0.4.0`. The ranked report is added to the Actions run summary. Set `fail-on: high` only if you want high-risk findings to fail the check.
 
 ## What it flags
 
-Removed assertions, skipped tests, deleted test files, removed permission checks, hard-coded secrets, destructive SQL, disabled TLS verification, swallowed exceptions, shell/eval, auth/payment paths, migrations, CI/deploy files, dependency manifests, and changed lines no test executed. Lock files, minified/vendored/dist files and snapshots are folded away.
+Removed assertions, skipped tests, deleted test files, removed permission checks, possible hard-coded secrets, destructive SQL, disabled TLS verification, swallowed exceptions, shell/eval, auth/payment paths, migrations, CI/deploy files, dependency manifests, and changed lines not covered by tests. Lock files, minified/vendored/dist files and snapshots are folded away.
 
-## Does the ranking work? (measured)
+## Benchmark
 
 On 337 real changes that later needed a bug fix (click, flask, requests), the buggy hunk was in ReadFirst's top 3 **75-81%** of the time, versus about 50% for random order and 71-77% for "biggest change first". The edge over plain size is small on projects it wasn't tuned on. Full method, misses and caveats: [benchmark/BENCHMARK.md](benchmark/BENCHMARK.md).
 
 ## Honest limits
 
-- Rules are heuristics. Expect false positives and misses; a low rank is not a safety guarantee.
-- Ran on 55 real commits of a popular open-source project with no crashes. Accuracy benchmark is above; it covers only the ranking, not the coverage or summary checks.
-- Coverage input was tested with small hand-made files, not yet across many real projects. Reports of it breaking are welcome.
-- Similar tools exist (riskdiff, diff-sentinel, others). ReadFirst's focus is coverage-aware ordering.
+- Rules are heuristics; expect false positives and misses. A low rank is not a safety guarantee.
+- The SZZ-style benchmark is approximate, covers three Python projects, and measures ranking only—not coverage or summary checks.
+- Coverage input has only been tested with small hand-made examples, not broadly across real projects.
+- Similar tools exist (riskdiff, diff-sentinel, others). ReadFirst focuses on coverage-aware ordering.
 
 ## Test
 
-```
+```sh
 python -m unittest discover -s tests
 ```
-MIT licensed.
