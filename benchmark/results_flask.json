@@ -1,0 +1,13382 @@
+[
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 23,
+    "cf": 8,
+    "t": true
+   },
+   {
+    "s": 18.5,
+    "size": 21,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "8945a97a",
+  "intro": "15012af7",
+  "path": "flask/helpers.py",
+  "hunks": 11,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 19.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "d12d7326",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "d12d7326",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 14.0,
+    "size": 20,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 16.0,
+    "size": 32,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c90c4e5e",
+  "intro": "0b2556f3",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 16.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 14.0,
+    "size": 20,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 16.0,
+    "size": 32,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c90c4e5e",
+  "intro": "0b2556f3",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 16.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 19.5,
+    "size": 29,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 21,
+    "cf": 7,
+    "t": true
+   }
+  ],
+  "fix": "4cb311b9",
+  "intro": "c90c4e5e",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 2,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 17.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 19.5,
+    "size": 29,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 21,
+    "cf": 7,
+    "t": true
+   }
+  ],
+  "fix": "4cb311b9",
+  "intro": "c90c4e5e",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 2,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 17.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 19.5,
+    "size": 29,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 21,
+    "cf": 7,
+    "t": true
+   }
+  ],
+  "fix": "4cb311b9",
+  "intro": "c90c4e5e",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 2,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 17.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 16.5,
+    "size": 25,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "4cb311b9",
+  "intro": "b759aa2b",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 6,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "17a46a4d",
+  "intro": "775caf72",
+  "path": "flask/views.py",
+  "hunks": 3,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 15,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 35.5,
+    "size": 55,
+    "cf": 8,
+    "t": true
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "17e5fb36",
+  "intro": "cf1641e5",
+  "path": "flask/app.py",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 35.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 17,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 17,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 19,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 60.0,
+    "size": 78,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "4a45345f",
+  "intro": "fda14678",
+  "path": "flask/helpers.py",
+  "hunks": 8,
+  "rank": 5.5,
+  "rank_biggest_first": 6.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 72,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 31,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 146,
+    "cf": 34,
+    "t": true
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "daceb3e3",
+  "intro": "b146d827",
+  "path": "flask/json.py",
+  "hunks": 15,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "daceb3e3",
+  "intro": "d9402fc0",
+  "path": "flask/json.py",
+  "hunks": 6,
+  "rank": 4.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "daceb3e3",
+  "intro": "d9402fc0",
+  "path": "flask/json.py",
+  "hunks": 6,
+  "rank": 4.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "daceb3e3",
+  "intro": "d9402fc0",
+  "path": "flask/json.py",
+  "hunks": 6,
+  "rank": 4.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "c687ffb1",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 27,
+    "cf": 7,
+    "t": true
+   }
+  ],
+  "fix": "f7c35bf0",
+  "intro": "03ea11fe",
+  "path": "flask/helpers.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 20.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 27,
+    "cf": 7,
+    "t": true
+   }
+  ],
+  "fix": "f7c35bf0",
+  "intro": "03ea11fe",
+  "path": "flask/helpers.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 20.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 27,
+    "cf": 7,
+    "t": true
+   }
+  ],
+  "fix": "f7c35bf0",
+  "intro": "03ea11fe",
+  "path": "flask/helpers.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 20.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 27,
+    "cf": 7,
+    "t": true
+   }
+  ],
+  "fix": "f7c35bf0",
+  "intro": "03ea11fe",
+  "path": "flask/helpers.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 20.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "fda14678",
+  "intro": "d0dc89ea",
+  "path": "flask/helpers.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 2.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "07688d7b",
+  "intro": "d0dc89ea",
+  "path": "flask/helpers.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 2.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "8ddbad9c",
+  "intro": "751d85f3",
+  "path": "src/flask/cli.py",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 7.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "a3a72e2d",
+  "intro": "d0dc89ea",
+  "path": "flask/ctx.py",
+  "hunks": 8,
+  "rank": 6.5,
+  "rank_biggest_first": 6.5,
+  "score": 38.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "a3a72e2d",
+  "intro": "d0dc89ea",
+  "path": "flask/ctx.py",
+  "hunks": 8,
+  "rank": 6.5,
+  "rank_biggest_first": 6.5,
+  "score": 38.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "cd13a5cf",
+  "intro": "b42e43e3",
+  "path": "examples/flaskr/flaskr/__init__.py",
+  "hunks": 2,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 31,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 24,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "88500f5c",
+  "intro": "932f7d7c",
+  "path": "flask/app.py",
+  "hunks": 12,
+  "rank": 5.5,
+  "rank_biggest_first": 8.5,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 232,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 22,
+    "cf": 11,
+    "t": false
+   }
+  ],
+  "fix": "54c3df60",
+  "intro": "ea5e654e",
+  "path": "docs/conf.py",
+  "hunks": 13,
+  "rank": 5.0,
+  "rank_biggest_first": 9.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 232,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 22,
+    "cf": 11,
+    "t": false
+   }
+  ],
+  "fix": "54c3df60",
+  "intro": "ea5e654e",
+  "path": "docs/conf.py",
+  "hunks": 13,
+  "rank": 5.0,
+  "rank_biggest_first": 9.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "eb67242e",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 17.0,
+    "size": 20,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 11,
+    "cf": 5,
+    "t": false
+   }
+  ],
+  "fix": "7155f11a",
+  "intro": "dbf55de7",
+  "path": "flask/app.py",
+  "hunks": 4,
+  "rank": 4.0,
+  "rank_biggest_first": 3.5,
+  "score": 1.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 7,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "7155f11a",
+  "intro": "b1790cca",
+  "path": "flask/app.py",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 17,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 11,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 34,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 27.5,
+    "size": 35,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 16,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 31.5,
+    "size": 43,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7155f11a",
+  "intro": "f5ec9952",
+  "path": "flask/app.py",
+  "hunks": 14,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 27.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 17,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 11,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 34,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 27.5,
+    "size": 35,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 16,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 31.5,
+    "size": 43,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7155f11a",
+  "intro": "f5ec9952",
+  "path": "flask/app.py",
+  "hunks": 14,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 27.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 38,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "df1dd570",
+  "intro": "76796c32",
+  "path": "flask/app.py",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 38,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "df1dd570",
+  "intro": "76796c32",
+  "path": "flask/app.py",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 38,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "df1dd570",
+  "intro": "76796c32",
+  "path": "flask/app.py",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "df1dd570",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 21.0,
+    "size": 30,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 20,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "0b2556f3",
+  "intro": "9d64ff42",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 21.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 21.0,
+    "size": 30,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 20,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "0b2556f3",
+  "intro": "9d64ff42",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 21.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 21.0,
+    "size": 30,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 20,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "0b2556f3",
+  "intro": "9d64ff42",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 21.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 21.0,
+    "size": 30,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 20,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "0b2556f3",
+  "intro": "9d64ff42",
+  "path": "scripts/flaskext_migrate.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 21.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 21.0,
+    "size": 30,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 0,
+    "size": 20,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "0b2556f3",
+  "intro": "9d64ff42",
+  "path": "scripts/temp.py",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 15.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 21.0,
+    "size": 30,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 0,
+    "size": 20,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "0b2556f3",
+  "intro": "9d64ff42",
+  "path": "scripts/temp.py",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 15.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 21.0,
+    "size": 30,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 0,
+    "size": 20,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "0b2556f3",
+  "intro": "9d64ff42",
+  "path": "scripts/temp.py",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 15.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 21.0,
+    "size": 30,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 19,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 0,
+    "size": 20,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "0b2556f3",
+  "intro": "9d64ff42",
+  "path": "scripts/temp.py",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 15.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 22.0,
+    "size": 24,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "6e46d0cd",
+  "intro": "6ec83e18",
+  "path": "flask/_compat.py",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 22.0,
+    "size": 24,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "6e46d0cd",
+  "intro": "6ec83e18",
+  "path": "flask/_compat.py",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 22.0,
+    "size": 24,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "6e46d0cd",
+  "intro": "6ec83e18",
+  "path": "flask/_compat.py",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "6e46d0cd",
+  "intro": "52fa195d",
+  "path": "flask/_compat.py",
+  "hunks": 3,
+  "rank": 1.5,
+  "rank_biggest_first": 2.0,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.5,
+    "size": 41,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "eaedb932",
+  "intro": "9bee2500",
+  "path": "flask/json/tag.py",
+  "hunks": 10,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 27.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 80,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 38,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 8.0,
+    "size": 8,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 93.0,
+    "size": 160,
+    "cf": 8,
+    "t": false
+   }
+  ],
+  "fix": "c38499bb",
+  "intro": "fb845b90",
+  "path": "flask/cli.py",
+  "hunks": 13,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 26.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 154,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 25,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "a01e8b49",
+  "intro": "3b36bef2",
+  "path": "flask.py",
+  "hunks": 11,
+  "rank": 3.0,
+  "rank_biggest_first": 4.0,
+  "score": 5.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 154,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 25,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "a01e8b49",
+  "intro": "3b36bef2",
+  "path": "flask.py",
+  "hunks": 11,
+  "rank": 3.0,
+  "rank_biggest_first": 4.0,
+  "score": 5.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 154,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 25,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "a01e8b49",
+  "intro": "3b36bef2",
+  "path": "flask.py",
+  "hunks": 11,
+  "rank": 3.0,
+  "rank_biggest_first": 4.0,
+  "score": 5.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 36.0,
+    "size": 72,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 266,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 9,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 34,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "a01e8b49",
+  "intro": "05f36c7f",
+  "path": "flask.py",
+  "hunks": 35,
+  "rank": 10.5,
+  "rank_biggest_first": 16.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 19,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 35,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 187,
+    "cf": 50,
+    "t": false
+   }
+  ],
+  "fix": "e08bcf9f",
+  "intro": "09735369",
+  "path": "flask/ctx.py",
+  "hunks": 16,
+  "rank": 2.0,
+  "rank_biggest_first": 4.0,
+  "score": 26.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 19,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 35,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 187,
+    "cf": 50,
+    "t": false
+   }
+  ],
+  "fix": "e08bcf9f",
+  "intro": "09735369",
+  "path": "flask/ctx.py",
+  "hunks": 16,
+  "rank": 2.0,
+  "rank_biggest_first": 4.0,
+  "score": 26.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 19,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 35,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 187,
+    "cf": 50,
+    "t": false
+   }
+  ],
+  "fix": "e08bcf9f",
+  "intro": "09735369",
+  "path": "flask/ctx.py",
+  "hunks": 16,
+  "rank": 2.0,
+  "rank_biggest_first": 4.0,
+  "score": 26.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 19,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 35,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 187,
+    "cf": 50,
+    "t": false
+   }
+  ],
+  "fix": "e08bcf9f",
+  "intro": "09735369",
+  "path": "flask/ctx.py",
+  "hunks": 16,
+  "rank": 8.5,
+  "rank_biggest_first": 8.5,
+  "score": 5.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "575021c0",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 36.0,
+    "size": 72,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 266,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 9,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 34,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "e409bc79",
+  "intro": "05f36c7f",
+  "path": "flask.py",
+  "hunks": 35,
+  "rank": 23.0,
+  "rank_biggest_first": 29.0,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "6ef45f30",
+  "intro": "0049922f",
+  "path": "flask/helpers.py",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 33.0,
+    "size": 14,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 66.5,
+    "size": 63,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 35.0,
+    "size": 56,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 27,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 7,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 45.5,
+    "size": 49,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 36.5,
+    "size": 31,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 34.5,
+    "size": 29,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 24.5,
+    "size": 49,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 7,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 26,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 33.0,
+    "size": 66,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 23,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 9,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 21,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 18,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 21,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 11,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 25,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 14,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 18,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 44.5,
+    "size": 79,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 46,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 11,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 32.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 23,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.5,
+    "size": 35,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 47,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 7,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 14,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 24.5,
+    "size": 47,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.5,
+    "size": 31,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 22,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 19,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 9,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 30,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 16.0,
+    "size": 26,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 20,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 31,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 12,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 13,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 112,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 20,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 48,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 43.0,
+    "size": 36,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 51.5,
+    "size": 59,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 68.0,
+    "size": 129,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 68.0,
+    "size": 110,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 70.0,
+    "size": 174,
+    "cf": 17,
+    "t": false
+   },
+   {
+    "s": 64.5,
+    "size": 77,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 34.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 18,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 38.0,
+    "size": 28,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 29.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 45.0,
+    "size": 44,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 70.0,
+    "size": 113,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 64.0,
+    "size": 122,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 40.5,
+    "size": 35,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 36,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 70.0,
+    "size": 119,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 41.5,
+    "size": 41,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 68.0,
+    "size": 96,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 44.5,
+    "size": 49,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 70.0,
+    "size": 147,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 70.0,
+    "size": 465,
+    "cf": 27,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 30,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 32.0,
+    "size": 58,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 36.0,
+    "size": 68,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 29.0,
+    "size": 18,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 66.0,
+    "size": 96,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 24.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 25,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 58,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.0,
+    "size": 89,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 63.0,
+    "size": 87,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 20,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 48,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 51.5,
+    "size": 59,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 69.0,
+    "size": 183,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 61.0,
+    "size": 74,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 34.5,
+    "size": 23,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 37.0,
+    "size": 32,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 44.5,
+    "size": 47,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 29.0,
+    "size": 54,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 111.0,
+    "size": 126,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 27,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 28.0,
+    "size": 14,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 36.0,
+    "size": 30,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 33.0,
+    "size": 24,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 74.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 29.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 28.0,
+    "size": 14,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 37.5,
+    "size": 33,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 33.0,
+    "size": 22,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 66.0,
+    "size": 98,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 37.0,
+    "size": 28,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 37.0,
+    "size": 28,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 53.5,
+    "size": 61,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 35.5,
+    "size": 29,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 66.0,
+    "size": 144,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 32.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 28.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 18,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 42,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 32.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 36.0,
+    "size": 22,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 58.0,
+    "size": 64,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 37.0,
+    "size": 26,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "2308cba4",
+  "intro": "025589ee",
+  "path": "flask/cli.py",
+  "hunks": 442,
+  "rank": 33.0,
+  "rank_biggest_first": 18.0,
+  "score": 44.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 17,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 17,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 12.5,
+    "size": 19,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 60.0,
+    "size": 78,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "0ecc6863",
+  "intro": "fda14678",
+  "path": "flask/helpers.py",
+  "hunks": 8,
+  "rank": 3.0,
+  "rank_biggest_first": 3.5,
+  "score": 11.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 118,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 45.0,
+    "size": 236,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 139,
+    "cf": 19,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 32,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 24,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 40,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "9d19b77a",
+  "intro": "4ec7d2a0",
+  "path": "docs/conf.py",
+  "hunks": 15,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 45.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 118,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 45.0,
+    "size": 236,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 139,
+    "cf": 19,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 32,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 24,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 40,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "9d19b77a",
+  "intro": "4ec7d2a0",
+  "path": "docs/conf.py",
+  "hunks": 15,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 45.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 33.5,
+    "size": 57,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 31,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 52.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "a6a7a573",
+  "intro": "ef95998d",
+  "path": "src/flask/app.py",
+  "hunks": 19,
+  "rank": 13.0,
+  "rank_biggest_first": 15.0,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 16.5,
+    "size": 31,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 9.0,
+    "size": 12,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 32,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 18,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "00d6e339",
+  "intro": "153ecbc9",
+  "path": "flask/app.py",
+  "hunks": 7,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 1.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "00d6e339",
+  "intro": "ed16ae21",
+  "path": "flask/app.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "00d6e339",
+  "intro": "ed16ae21",
+  "path": "flask/app.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "00d6e339",
+  "intro": "ed16ae21",
+  "path": "flask/app.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "da514b39",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "da514b39",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 34.0,
+    "size": 60,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 11,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "e4ebbd3f",
+  "intro": "0a339545",
+  "path": "flask/sessions.py",
+  "hunks": 4,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 34.0,
+    "size": 60,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 11,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "e4ebbd3f",
+  "intro": "0a339545",
+  "path": "flask/sessions.py",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 34.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 17,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 20,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 20,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 10,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 12,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.0,
+    "size": 30,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 8,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 15,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 12,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 10,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 13,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 15,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 18,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 16,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 4,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 14,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 10,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 10,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 46,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 12,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 8,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "ccf125bf",
+  "intro": "77237093",
+  "path": "src/flask/sessions.py",
+  "hunks": 274,
+  "rank": 183.5,
+  "rank_biggest_first": 109.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "71e10be2",
+  "intro": "8458cc5c",
+  "path": "flask/helpers.py",
+  "hunks": 14,
+  "rank": 5.5,
+  "rank_biggest_first": 2.0,
+  "score": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "71e10be2",
+  "intro": "8458cc5c",
+  "path": "flask/helpers.py",
+  "hunks": 14,
+  "rank": 7.5,
+  "rank_biggest_first": 4.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "71e10be2",
+  "intro": "8458cc5c",
+  "path": "flask/helpers.py",
+  "hunks": 14,
+  "rank": 7.5,
+  "rank_biggest_first": 4.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "71e10be2",
+  "intro": "8458cc5c",
+  "path": "flask/helpers.py",
+  "hunks": 14,
+  "rank": 7.5,
+  "rank_biggest_first": 4.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 18,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "4f30cb7c",
+  "intro": "448368e2",
+  "path": "flask/cli.py",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 13.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 18,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "4f30cb7c",
+  "intro": "448368e2",
+  "path": "flask/cli.py",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 13.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 18,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "4f30cb7c",
+  "intro": "448368e2",
+  "path": "flask/cli.py",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 13.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 12,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 9,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 347,
+    "cf": 96,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 247,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "fe5f7140",
+  "intro": "3bdb90f0",
+  "path": "flask/cli.py",
+  "hunks": 12,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 12,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 9,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 347,
+    "cf": 96,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 247,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "fe5f7140",
+  "intro": "3bdb90f0",
+  "path": "flask/cli.py",
+  "hunks": 12,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 12,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 9,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 347,
+    "cf": 96,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 247,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "fe5f7140",
+  "intro": "3bdb90f0",
+  "path": "flask/cli.py",
+  "hunks": 12,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c4ec6954",
+  "intro": "098ea0c8",
+  "path": "flask/app.py",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 1.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c4ec6954",
+  "intro": "098ea0c8",
+  "path": "flask/app.py",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 1.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c4ec6954",
+  "intro": "098ea0c8",
+  "path": "flask/cli.py",
+  "hunks": 3,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "65b22926",
+  "intro": "b31f2d9a",
+  "path": "setup.py",
+  "hunks": 2,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "9d899cd6",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 14,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 17,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "1b40b3b5",
+  "intro": "c6316132",
+  "path": "flask/ctx.py",
+  "hunks": 11,
+  "rank": 4.0,
+  "rank_biggest_first": 4.5,
+  "score": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 17,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "94f43601",
+  "intro": "d1649114",
+  "path": "flask/helpers.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 11.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 17,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "94f43601",
+  "intro": "d1649114",
+  "path": "flask/helpers.py",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 11.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 14,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 12.5,
+    "size": 17,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "a71c1678",
+  "intro": "c6316132",
+  "path": "flask/testing.py",
+  "hunks": 11,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 14,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 12.5,
+    "size": 17,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "a71c1678",
+  "intro": "c6316132",
+  "path": "flask/testing.py",
+  "hunks": 11,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 14,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 12.5,
+    "size": 17,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "a71c1678",
+  "intro": "c6316132",
+  "path": "flask/testing.py",
+  "hunks": 11,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 14,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 12.5,
+    "size": 17,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "a71c1678",
+  "intro": "c6316132",
+  "path": "flask/testing.py",
+  "hunks": 11,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 6.5,
+    "size": 7,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 22,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "b49074eb",
+  "intro": "b5069d07",
+  "path": "flask/helpers.py",
+  "hunks": 4,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "fd679638",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "a7f1a21c",
+  "intro": "3d9055b3",
+  "path": "flask/app.py",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 15,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "a7f1a21c",
+  "intro": "992d9be9",
+  "path": "flask/json.py",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 10.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 24.5,
+    "size": 33,
+    "cf": 8,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 23,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "47d7f20d",
+  "intro": "9641f07d",
+  "path": "flask/cli.py",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 24.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 24.5,
+    "size": 33,
+    "cf": 8,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 23,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "47d7f20d",
+  "intro": "9641f07d",
+  "path": "flask/cli.py",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 24.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "de8429ff",
+  "intro": "e1aedecd",
+  "path": "src/flask/testing.py",
+  "hunks": 4,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 6.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 7,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 172,
+    "cf": 45,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.5,
+    "size": 17,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 22,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 2,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 43.0,
+    "size": 110,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 111,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 19,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ea7a1720",
+  "intro": "7a08331a",
+  "path": "flask/wrappers.py",
+  "hunks": 32,
+  "rank": 6.0,
+  "rank_biggest_first": 5.0,
+  "score": 13.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": true
+   }
+  ],
+  "fix": "bcd00e50",
+  "intro": "0207e901",
+  "path": "flask/ctx.py",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.5,
+  "score": 7.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 17,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 20,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 20,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 10,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 12,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.0,
+    "size": 30,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 8,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 15,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 12,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 10,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 13,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 15,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 18,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 16,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 4,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 14,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 10,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 10,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 46,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 12,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 8,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "eb1182a1",
+  "intro": "77237093",
+  "path": "src/flask/sessions.py",
+  "hunks": 274,
+  "rank": 183.5,
+  "rank_biggest_first": 109.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 12,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 9,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 347,
+    "cf": 96,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 247,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "f17ad953",
+  "intro": "3bdb90f0",
+  "path": "flask/cli.py",
+  "hunks": 12,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.5,
+    "size": 27,
+    "cf": 8,
+    "t": true
+   }
+  ],
+  "fix": "f17ad953",
+  "intro": "9eb59b0b",
+  "path": "flask/cli.py",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 21.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 121,
+    "cf": 36,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 992,
+    "cf": 292,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 423,
+    "cf": 106,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 177,
+    "cf": 37,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 38,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 28.0,
+    "size": 38,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 295,
+    "cf": 59,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 103,
+    "cf": 22,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 141,
+    "cf": 41,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 121,
+    "cf": 27,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 117,
+    "cf": 40,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 85.0,
+    "size": 2329,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "f9e9e774",
+  "intro": "4cb6eea8",
+  "path": "flask/testsuite/basic.py",
+  "hunks": 16,
+  "rank": 6.0,
+  "rank_biggest_first": 2.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "f9e9e774",
+  "intro": "9f8a2075",
+  "path": "flask/testsuite/basic.py",
+  "hunks": 55,
+  "rank": 4.0,
+  "rank_biggest_first": 3.0,
+  "score": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "98b155c6",
+  "intro": "dbfd406a",
+  "path": "flask/app.py",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "574e81f9",
+  "intro": "b15ad394",
+  "path": "setup.py",
+  "hunks": 2,
+  "rank": 1.5,
+  "rank_biggest_first": 1.0,
+  "score": 9.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "a45fce84",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "a45fce84",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 37,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 26.5,
+    "size": 37,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 26,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "51a5add8",
+  "intro": "67f4b0f3",
+  "path": "flask.py",
+  "hunks": 13,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 25.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 37,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 26.5,
+    "size": 37,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 26,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "51a5add8",
+  "intro": "67f4b0f3",
+  "path": "flask.py",
+  "hunks": 13,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 25.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "51a5add8",
+  "intro": "693e4449",
+  "path": "flask.py",
+  "hunks": 2,
+  "rank": 1.5,
+  "rank_biggest_first": 1.5,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "51a5add8",
+  "intro": "03148dba",
+  "path": "flask.py",
+  "hunks": 8,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 5.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 32,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 10.0,
+    "size": 12,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "205c943d",
+  "intro": "fbd48867",
+  "path": "flask/ctx.py",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 33.0,
+    "size": 58,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 778,
+    "cf": 149,
+    "t": true
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 26,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 310,
+    "cf": 66,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 151,
+    "cf": 34,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 28,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 10,
+    "t": false
+   }
+  ],
+  "fix": "6d0bbd62",
+  "intro": "d0dc89ea",
+  "path": "flask/app.py",
+  "hunks": 8,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 22.0,
+    "size": 34,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "6d0bbd62",
+  "intro": "90a50f8b",
+  "path": "flask/config.py",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 2,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 2,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 7,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "1a2dc6f2",
+  "intro": "c23a63a1",
+  "path": "flask/cli.py",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 5.0
+ }
+]

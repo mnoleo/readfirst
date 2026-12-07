@@ -1,0 +1,26 @@
+name: ReadFirst
+description: Ranks the parts of a pull request to review first, and posts it to the job summary.
+inputs:
+  coverage:
+    description: Path to coverage.py JSON, LCOV or Cobertura XML (optional)
+    required: false
+    default: ""
+  fail-on:
+    description: "Fail the check if anything at this level is flagged: high, medium, or empty for never"
+    required: false
+    default: ""
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        RF_COV: ${{ inputs.coverage }}
+        RF_FAIL: ${{ inputs.fail-on }}
+        RF_BASE: origin/${{ github.base_ref }}
+      run: |
+        args=(--base "$RF_BASE" --markdown)
+        [ -n "$RF_COV" ] && args+=(--coverage "$RF_COV")
+        [ -n "$RF_FAIL" ] && args+=(--fail-on "$RF_FAIL")
+        set +e
+        python3 "${{ github.action_path }}/readfirst.py" "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+        exit "${PIPESTATUS[0]}"

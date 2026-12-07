@@ -1,0 +1,115 @@
+import os, sys, tempfile, unittest
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import readfirst as rf
+
+
+def diff(path, removed=(), added=(), start=1):
+    body = "".join(f"-{l}\n" for l in removed) + "".join(f"+{l}\n" for l in added)
+    return (f"diff --git a/{path} b/{path}\n--- a/{path}\n+++ b/{path}\n"
+            f"@@ -{start},{len(removed)} +{start},{len(added)} @@\n{body}")
+
+
+def reasons(text, cov=None):
+    return " | ".join(r for i in rf.analyze(text, cov)["items"] for r in i["reasons"])
+
+
+class Tests(unittest.TestCase):
+    def test_removed_assertion(self):
+        self.assertIn("test checks removed", reasons(diff("tests/test_a.py", ["    assert x == 1"], ["    pass"])))
+
+    def test_skip(self):
+        self.assertIn("skipped", reasons(diff("a.test.js", added=["it.skip('x', f)"])))
+
+    def test_secret_and_tls(self):
+        out = reasons(diff("app.py", added=['API_KEY = "abcd1234efgh"', "get(u, verify=False)"]))
+        self.assertIn("secret", out)
+        self.assertIn("switched off", out)
+
+    def test_removed_permission_check(self):
+        self.assertIn("check removed", reasons(diff("views.py", ["@login_required"], ["# open"])))
+
+    def test_kept_permission_check_not_flagged(self):
+        self.assertNotIn("check removed", reasons(diff("views.py", ["@login_required"], ["@login_required  # x"])))
+
+    def test_noise_is_folded(self):
+        r = rf.analyze(diff("package-lock.json", added=["x"]))
+        self.assertEqual((r["items"], r["folded"]), ([], ["package-lock.json"]))
+
+    def test_docs_not_flagged(self):
+        self.assertEqual(reasons(diff("docs/auth.md", added=["eval(x)"])), "")
+
+    def test_content_that_looks_like_headers(self):
+        files = rf.parse_diff(diff("q.sql", ["-- old"], ["++ new", "DROP TABLE users;"]))
+        self.assertEqual(len(files[0]["hunks"][0]["added"]), 2)
+        self.assertEqual(files[0]["hunks"][0]["removed"], ["-- old"])
+
+    def test_untested_lines_flagged(self):
+        cov = {"b.py": (set(), {1, 2}), "a.py": ({1, 2}, set())}
+        text = diff("a.py", added=["x = 1", "y = 2"]) + diff("b.py", added=["x = 1", "y = 2"])
+        items = rf.analyze(text, cov)["items"]
+        self.assertEqual([i["path"] for i in items], ["b.py"])
+        self.assertIn("never ran 2 of 2", items[0]["reasons"][0])
+
+    def test_coverage_formats_agree(self):
+        samples = [
+            '{"files":{"a.py":{"executed_lines":[1],"missing_lines":[2]}}}',
+            "SF:a.py\nDA:1,3\nDA:2,0\nend_of_record\n",
+            '<coverage><class filename="a.py"><lines><line number="1" hits="1"/><line number="2" hits="0"/></lines></class></coverage>',
+        ]
+        for text in samples:
+            with tempfile.NamedTemporaryFile("w", delete=False) as fh:
+                fh.write(text)
+            self.assertEqual(rf.load_coverage(fh.name), {"a.py": ({1}, {2})})
+            os.unlink(fh.name)
+
+
+class OutputTests(unittest.TestCase):
+    PATCH = ("diff --git a/auth.py b/auth.py\n--- a/auth.py\n+++ b/auth.py\n@@ -1,2 +1,1 @@\n"
+             "-@login_required\n def view():\n")
+
+    def test_html_and_fail_on(self):
+        import tempfile, os, io, contextlib
+        d = tempfile.mkdtemp()
+        patch, out = os.path.join(d, "p.diff"), os.path.join(d, "r.html")
+        open(patch, "w").write(self.PATCH)
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = rf.main(["--patch", patch, "--html", out, "--fail-on", "high"])
+        self.assertEqual(code, 1)
+        self.assertIn("HIGH", open(out).read())
+
+
+class ClaimTests(unittest.TestCase):
+    def run_claims(self, claims, *diffs):
+        return rf.analyze("".join(diffs), None, claims)
+
+    def test_tests_claimed_but_none_added(self):
+        r = self.run_claims("Add retry logic and tests", diff("net.py", added=["x = 1"]))
+        self.assertTrue(any("no test lines" in f for f in r["claim_findings"]))
+
+    def test_tests_claimed_and_present(self):
+        r = self.run_claims("Add retry logic and tests", diff("net.py", added=["x = 1"]),
+                            diff("tests/test_net.py", added=["def test_a():", "    assert 1"]))
+        self.assertEqual(r["claim_findings"], [])
+
+    def test_refactor_with_removed_permission_check(self):
+        r = self.run_claims("Refactor auth module, no behavior change",
+                            diff("auth.py", removed=["@login_required"], added=[]))
+        self.assertTrue(any("refactor" in f for f in r["claim_findings"]))
+
+    def test_docs_only_but_code_changed(self):
+        r = self.run_claims("Fix typo", diff("app.py", added=["y = 2"]))
+        self.assertTrue(any("docs-only" in f for f in r["claim_findings"]))
+
+    def test_ghost_file_and_unmentioned_risky_file(self):
+        r = self.run_claims("Update cart.py totals",
+                            diff("settings.py", added=['SECRET_KEY = "abcdefgh12345678"']))
+        self.assertTrue(any("cart.py" in f for f in r["claim_findings"]))
+        self.assertIn("not mentioned in the change summary", r["items"][0]["reasons"])
+
+    def test_no_claims_means_no_section(self):
+        r = rf.analyze(diff("a.py", added=["x=1"]))
+        self.assertFalse(r["claims_checked"])
+
+
+if __name__ == "__main__":
+    unittest.main()

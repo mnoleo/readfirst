@@ -1,0 +1,396 @@
+#!/usr/bin/env python3
+"""ReadFirst: show which parts of a code change to review first."""
+import argparse
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+
+__version__ = "0.4.0"
+
+HUNK_RE = re.compile(r"^@@ -\d+(?:,(\d+))? \+(\d+)(?:,(\d+))? @@")
+NOISE_RE = re.compile(
+    r"(^|/)(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|poetry\.lock|uv\.lock|Cargo\.lock|"
+    r"composer\.lock|Gemfile\.lock|go\.sum)$|\.min\.(js|css)$|\.map$|\.snap$|(^|/)(dist|vendor|node_modules)/")
+TEST_RE = re.compile(r"(^|/)(tests?|__tests__|spec)/|(^|/)test_[^/]*\.py$|_test\.(py|go)$|\.(test|spec)\.[jt]sx?$")
+DOC_RE = re.compile(r"\.(md|mdx|rst|txt|adoc)$")
+CODE_RE = re.compile(r"\.(py|js|jsx|ts|tsx|go|rs|java|kt|rb|php|c|cc|cpp|h|cs|swift|sh|sql)$")
+MANIFEST_RE = re.compile(
+    r"(^|/)(package\.json|requirements[^/]*\.txt|pyproject\.toml|go\.mod|Cargo\.toml|Gemfile|composer\.json|pom\.xml|build\.gradle)$")
+ASSERT_RE = re.compile(r"\bassert\w*\b|\bexpect\s*\(|\bshould\b|t\.(Error|Fatal)")
+SKIP_RE = re.compile(r"@(pytest\.mark\.(skip|xfail)|unittest\.skip)|\b(it|test|describe)\.(skip|only)\b|\bx(it|describe)\s*\(|t\.Skip\(")
+
+# (points, reason, path pattern, added-line pattern, removed-line pattern)
+RULES = [
+    (40, "possible hard-coded secret", None,
+     r"(?i)(api[_-]?key|secret|password|token)\w*\s*[:=]\s*['\"][^'\"\s]{8,}['\"]|AKIA[0-9A-Z]{16}|BEGIN [A-Z ]*PRIVATE KEY", None),
+    (35, "destructive database statement", None,
+     r"(?i)\b(DROP\s+(TABLE|COLUMN|DATABASE)|TRUNCATE\s+TABLE|DELETE\s+FROM\s+\w+\s*;)", None),
+    (30, "security check switched off", None,
+     r"verify\s*=\s*False|rejectUnauthorized\s*:\s*false|InsecureSkipVerify\s*:\s*true|csrf_exempt", None),
+    (25, "runs shell commands or dynamic code", None,
+     r"(?<![\w.])(eval|exec)\s*\(|shell\s*=\s*True|os\.system\(|child_process|dangerouslySetInnerHTML", None),
+    (25, "error silently ignored", None,
+     r"^\s*except[^:]*:\s*pass\b|catch\s*(\([^)]*\))?\s*\{\s*\}", None),
+    (25, "login, permission or payment code",
+     r"(?i)(^|[/_.-])(auth\w*|login|session|permissions?|passwords?|payments?|billing|crypto)([/_.-]|$)", None, None),
+    (20, "database migration", r"(^|/)migrations?/", None, None),
+    (20, "CI or deployment setup", r"(^|/)\.github/workflows/|(^|/)Dockerfile$|\.tf$|docker-compose[^/]*\.ya?ml$", None, None),
+    (20, "permission or access check removed", None, None,
+     r"(?i)\b(is_admin|has_permission|authorize|require_auth|login_required|verify_token|check_access)\w*"),
+]
+
+
+def parse_diff(text):
+    """Turn unified git diff text into a list of files with hunks."""
+    files, cur, hunk = [], None, None
+    new_no, old_left, new_left = 0, 0, 0
+    for line in text.split("\n"):
+        if hunk is not None and (old_left > 0 or new_left > 0):
+            tag, body = line[:1], line[1:]
+            if tag == "+":
+                hunk["added"].append((new_no, body))
+                new_no += 1
+                new_left -= 1
+            elif tag == "-":
+                hunk["removed"].append(body)
+                old_left -= 1
+            elif tag != "\\":
+                new_no += 1
+                old_left -= 1
+                new_left -= 1
+            continue
+        if line.startswith("diff --git "):
+            m = re.match(r'diff --git "?a/(.*?)"? "?b/(.*?)"?$', line)
+            path = m.group(2) if m else line.split()[-1]
+            cur = {"path": path, "hunks": [], "deleted": False, "binary": False}
+            files.append(cur)
+            hunk = None
+        elif cur is None:
+            continue
+        elif line.startswith("deleted file mode"):
+            cur["deleted"] = True
+        elif line.startswith("Binary files") or line.startswith("GIT binary patch"):
+            cur["binary"] = True
+        else:
+            m = HUNK_RE.match(line)
+            if m:
+                old_left = int(m.group(1) if m.group(1) is not None else 1)
+                new_no = int(m.group(2))
+                new_left = int(m.group(3) if m.group(3) is not None else 1)
+                hunk = {"start": new_no, "added": [], "removed": []}
+                cur["hunks"].append(hunk)
+    return files
+
+
+def load_coverage(path):
+    """Return {file: (executed_lines, missed_lines)} from coverage.py JSON, LCOV or Cobertura XML."""
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        text = fh.read()
+    result = {}
+
+    def entry(name):
+        return result.setdefault(name.replace("\\", "/"), (set(), set()))
+
+    start = text.lstrip()[:1]
+    if start == "{":
+        for name, data in json.loads(text)["files"].items():
+            hit, miss = entry(name)
+            hit.update(data.get("executed_lines", []))
+            miss.update(data.get("missing_lines", []))
+    elif start == "<":
+        for cls in ET.fromstring(text).iter("class"):
+            hit, miss = entry(cls.get("filename", ""))
+            for ln in cls.iter("line"):
+                (hit if int(ln.get("hits", 0)) > 0 else miss).add(int(ln.get("number")))
+    else:
+        current = None
+        for line in text.splitlines():
+            if line.startswith("SF:"):
+                current = entry(line[3:])
+            elif line.startswith("DA:") and current:
+                number, hits = line[3:].split(",")[:2]
+                (current[0] if int(hits) > 0 else current[1]).add(int(number))
+    if not result:
+        raise ValueError("no files found in coverage report")
+    return result
+
+
+def match_coverage(coverage, path):
+    if path in coverage:
+        return coverage[path]
+    hits = [k for k in coverage if k.endswith("/" + path) or path.endswith("/" + k)]
+    return coverage[hits[0]] if len(hits) == 1 else None
+
+
+def score_hunk(path, hunk, coverage):
+    added = [t for _, t in hunk["added"]]
+    reasons = []
+    is_test = bool(TEST_RE.search(path))
+    if DOC_RE.search(path) and not MANIFEST_RE.search(path):
+        return 0, []
+    if is_test:
+        lost = sum(bool(ASSERT_RE.search(t)) for t in hunk["removed"])
+        gained = sum(bool(ASSERT_RE.search(t)) for t in added)
+        if lost > gained:
+            reasons.append((45, f"test checks removed ({lost} removed, {gained} added)"))
+        elif lost:
+            reasons.append((20, "existing test checks rewritten"))
+        if any(SKIP_RE.search(t) for t in added):
+            reasons.append((45, "test skipped or narrowed"))
+    else:
+        for points, why, path_re, add_re, del_re in RULES:
+            if ((path_re and re.search(path_re, path))
+                    or (add_re and any(re.search(add_re, t) for t in added))
+                    or (del_re and any(re.search(del_re, t) for t in hunk["removed"])
+                        and not any(re.search(del_re, t) for t in added))):
+                reasons.append((points, why))
+        if MANIFEST_RE.search(path) and added:
+            reasons.append((20, "dependency or package settings changed"))
+        if coverage is not None and CODE_RE.search(path):
+            data = match_coverage(coverage, path)
+            if data is None:
+                if added:
+                    reasons.append((15, "file is not in the coverage report"))
+            else:
+                missed = [n for n, _ in hunk["added"] if n in data[1]]
+                measured = [n for n, _ in hunk["added"] if n in data[0] or n in data[1]]
+                if missed:
+                    share = len(missed) / len(measured)
+                    reasons.append((20 + round(20 * share),
+                                    f"tests never ran {len(missed)} of {len(measured)} new measured lines"))
+    score = sum(p for p, _ in reasons)
+    return score, [why for _, why in sorted(reasons, key=lambda r: -r[0])]
+
+
+LOGIC_RE = re.compile(r"^\s*(if|elif|else|for|while|try|except|catch|switch|case|return|raise|throw|def|function|class)\b|&&|\|\||\bnot\b")
+
+
+def size_signal(hunk):
+    """Bigger, logic-heavy changes break more often. Weights were tuned on one project and
+    checked on two others (see benchmark/)."""
+    size = len(hunk["added"]) + len(hunk["removed"])
+    logic = sum(bool(LOGIC_RE.search(t)) for _, t in hunk["added"])
+    return 0.5 * min(size, 80) + min(logic, 10), size
+
+
+
+def check_claims(claims, files, items):
+    """Compare what the author said they did with what the diff did. Returns a list of findings."""
+    text = claims.lower()
+    findings = []
+    real = [f for f in files if not NOISE_RE.search(f["path"])]
+    paths = [f["path"] for f in real]
+    changed_tests = [p for p in paths if TEST_RE.search(p)]
+    changed_code = [p for p in paths if CODE_RE.search(p) and not TEST_RE.search(p)]
+
+    def mentioned(path):
+        base = path.rsplit("/", 1)[-1].lower()
+        stem = base.rsplit(".", 1)[0]
+        return path.lower() in text or base in text or (len(stem) >= 4 and re.search(r"\b" + re.escape(stem) + r"\b", text))
+
+    if re.search(r"\b(added|add|new|updated|wrote|write)\b[^.\n]{0,40}\btests?\b|\btests? (added|cover|covers)\b", text) \
+            and not any(f for f in real if TEST_RE.search(f["path"]) and any(h["added"] for h in f["hunks"])):
+        findings.append("Summary says tests were added or updated, but no test lines were added.")
+    if re.search(r"\b(refactor\w*|cleanup|clean up|no (functional|behavio\w*) change\w*|rename[sd]?|formatting only|style only)\b", text):
+        risky = [i for i in items if i["score"] >= 40]
+        if risky:
+            top = risky[0]
+            findings.append(f"Summary describes a refactor or cleanup, but the change also trips high-risk rules "
+                            f"(first: {top['path']}: {top['reasons'][0]}).")
+    if re.search(r"\b(docs?[- ]only|documentation only|typo|readme)\b", text) and changed_code:
+        findings.append("Summary suggests a docs-only or typo change, but code files changed: " + ", ".join(changed_code[:4]) + ".")
+    ghosts = []
+    for token in set(re.findall(r"[\w./-]+\.(?:py|js|jsx|ts|tsx|go|rs|java|rb|php|sql|ya?ml|json|toml)\b", claims)):
+        if not any(p == token or p.endswith("/" + token) or token.endswith("/" + p) for p in paths):
+            ghosts.append(token)
+    if ghosts:
+        findings.append("Summary names files that were not changed: " + ", ".join(sorted(ghosts)[:5]) + ".")
+    for item in items:
+        if item["score"] >= 20 and not mentioned(item["path"]):
+            item["reasons"].append("not mentioned in the change summary")
+            item["score"] += 10
+            item["rank"] += 10
+    items.sort(key=lambda i: (-i["rank"], i["path"], i["line"]))
+    return findings
+
+
+def analyze(diff_text, coverage=None, claims=None):
+    items, folded, quiet = [], [], 0
+    for f in parse_diff(diff_text):
+        path = f["path"]
+        if NOISE_RE.search(path):
+            folded.append(path)
+            continue
+        if f["deleted"] and TEST_RE.search(path):
+            items.append({"path": path, "line": 0, "score": 60, "rank": 60, "reasons": ["whole test file deleted"]})
+            continue
+        if f["binary"] or not f["hunks"]:
+            items.append({"path": path, "line": 0, "score": 5, "rank": 5,
+                          "reasons": ["binary, rename or permission change: open it by hand"]})
+            continue
+        for h in f["hunks"]:
+            score, reasons = score_hunk(path, h, coverage)
+            extra, size = size_signal(h)
+            if DOC_RE.search(path) and not MANIFEST_RE.search(path):
+                extra = 0
+            if not reasons and extra >= 10:
+                reasons = [f"large or logic-heavy change ({size} lines)"]
+            if reasons:
+                line = h["added"][0][0] if h["added"] else h["start"]
+                items.append({"path": path, "line": line, "score": score, "rank": score + extra, "reasons": reasons})
+            else:
+                quiet += 1
+    items.sort(key=lambda i: (-i["rank"], i["path"], i["line"]))
+    findings = check_claims(claims, parse_diff(diff_text), items) if claims and claims.strip() else []
+    return {"items": items, "folded": folded, "unflagged_hunks": quiet, "claim_findings": findings,
+            "claims_checked": bool(claims and claims.strip())}
+
+
+def level_of(score):
+    return "HIGH" if score >= 40 else "MEDIUM" if score >= 20 else "LOW"
+
+
+COLORS = {"HIGH": "\033[1;31m", "MEDIUM": "\033[1;33m", "LOW": "\033[2m"}
+
+
+def render_html(result, has_coverage=False):
+    css = ("body{font:15px/1.5 system-ui,sans-serif;max-width:820px;margin:32px auto;padding:0 16px;"
+           "background:#fff;color:#1a1a1a}@media(prefers-color-scheme:dark){body{background:#15161a;color:#e8e8ea}"
+           ".c{border-color:#33353d}}.c{border:1px solid #dcdce0;border-radius:10px;padding:12px 16px;margin:10px 0}"
+           ".t{font:600 12px monospace;padding:2px 8px;border-radius:99px;color:#fff;margin-right:8px}"
+           ".HIGH{background:#c62828}.MEDIUM{background:#b26a00}.LOW{background:#667}code{font-size:14px}"
+           "ul{margin:6px 0 0 18px;padding:0}small{opacity:.7}")
+    body = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
+            "<title>ReadFirst report</title><style>" + css + "</style><h1>ReadFirst</h1>"
+            "<p>Read these parts of the change first, top to bottom.</p>"]
+    if not result["items"]:
+        body.append("<p>No rules matched. This does not mean the change is safe.</p>")
+    for n, it in enumerate(result["items"], 1):
+        lv = level_of(it["score"])
+        where = it["path"] + (f":{it['line']}" if it["line"] else "")
+        lis = "".join(f"<li>{html.escape(r)}</li>" for r in it["reasons"])
+        body.append(f"<div class=c><span class='t {lv}'>{lv}</span><code>{n}. {html.escape(where)}</code><ul>{lis}</ul></div>")
+    foot = [f"{result['unflagged_hunks']} other hunks matched no rule."]
+    if result["folded"]:
+        foot.append("Folded: " + ", ".join(result["folded"]))
+    if not has_coverage:
+        foot.append("No coverage report given, so untested code was not checked.")
+    if result.get("claim_findings"):
+        body.append("<div class=c><b>Summary vs. the actual change</b><ul>" + "".join(
+            f"<li>{html.escape(f)}</li>" for f in result["claim_findings"]) + "</ul></div>")
+    body.append("<p><small>" + html.escape(" ".join(foot)) + "</small></p>")
+    return "".join(body)
+
+
+def render(result, markdown=False, top=15, has_coverage=False, color=False):
+    out = ["# ReadFirst report" if markdown else "ReadFirst", ""]
+    items = result["items"]
+    if not items:
+        out.append("No rules matched. This does NOT mean the change is safe.")
+    for n, item in enumerate(items[:top], 1):
+        where = item["path"] + (f":{item['line']}" if item["line"] else "")
+        level = level_of(item["score"])
+        where = f"`{where}`" if markdown else where
+        tag = f"{COLORS[level]}[{level}]\033[0m" if color else f"[{level}]"
+        out.append(f"{n}. {tag} {where}")
+        out.extend(f"   - {why}" for why in item["reasons"])
+    out.append("")
+    if result.get("claim_findings"):
+        out.append("Summary vs. the actual change:")
+        out.extend(f"   ! {f}" for f in result["claim_findings"])
+        out.append("")
+    elif result.get("claims_checked"):
+        out.append("Summary vs. the actual change: nothing contradicted.")
+        out.append("")
+    if len(items) > top:
+        out.append(f"{len(items) - top} more flagged parts not shown (use --top).")
+    out.append(f"{result['unflagged_hunks']} other hunks matched no rule.")
+    if result["folded"]:
+        out.append("Folded as generated or lock files: " + ", ".join(result["folded"]))
+    if not has_coverage:
+        out.append("No coverage report given, so untested code was not checked (use --coverage).")
+    return "\n".join(out) + "\n"
+
+
+def git(*args):
+    proc = subprocess.run(["git", "-c", "core.quotepath=false", *args], capture_output=True,
+                          text=True, encoding="utf-8", errors="replace")
+    if proc.returncode not in (0, 1) or (proc.returncode == 1 and "--no-index" not in args):
+        raise RuntimeError(proc.stderr.strip() or "git failed")
+    return proc.stdout
+
+
+def collect_diff(base):
+    """Diff of the working tree (including new untracked files) against base."""
+    root = git("rev-parse", "--show-toplevel").strip()
+    os.chdir(root)
+    opts = ["--no-color", "--no-ext-diff", "--no-textconv", "--src-prefix=a/", "--dst-prefix=b/"]
+    ref = git("merge-base", "--", base, "HEAD").strip() if base != "HEAD" else "HEAD"
+    parts = [git("diff", *opts, ref, "--")]
+    for name in git("ls-files", "--others", "--exclude-standard", "-z").split("\0"):
+        if name:
+            parts.append(git("diff", *opts, "--no-index", "--", os.devnull, name))
+    return "".join(parts)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="readfirst", description=__doc__)
+    ap.add_argument("--base", default="HEAD", help="compare against this branch or commit")
+    ap.add_argument("--patch", help="read a diff file instead of asking git ('-' for stdin)")
+    ap.add_argument("--coverage", help="coverage.py JSON, LCOV or Cobertura XML report")
+    ap.add_argument("--markdown", action="store_true", help="output Markdown")
+    ap.add_argument("--json", action="store_true", help="output JSON")
+    ap.add_argument("--claims", metavar="FILE", help="the author's or agent's summary of the change (file or '-'); "
+                    "checked against the diff. With --base, commit messages are used automatically")
+    ap.add_argument("--html", metavar="FILE", help="also write a standalone HTML report to FILE")
+    ap.add_argument("--fail-on", choices=["high", "medium"], help="exit 1 if anything at this level or above is flagged")
+    ap.add_argument("--top", type=int, default=15, help="how many items to show")
+    ap.add_argument("--version", action="version", version=__version__)
+    args = ap.parse_args(argv)
+    try:
+        coverage = None
+        if args.coverage:
+            coverage = load_coverage(os.path.abspath(args.coverage))
+        if args.patch == "-":
+            text = sys.stdin.read()
+        elif args.patch:
+            with open(args.patch, encoding="utf-8", errors="replace") as fh:
+                text = fh.read()
+        else:
+            text = collect_diff(args.base)
+        claims = None
+        if args.claims == "-" and args.patch != "-":
+            claims = sys.stdin.read()
+        elif args.claims and args.claims != "-":
+            with open(args.claims, encoding="utf-8", errors="replace") as fh:
+                claims = fh.read()
+        elif not args.claims and not args.patch and args.base != "HEAD":
+            claims = git("log", "--format=%B", f"{args.base}..HEAD", "--")
+    except (OSError, RuntimeError, ValueError, KeyError, ET.ParseError) as err:
+        print(f"readfirst: {err}", file=sys.stderr)
+        return 2
+    if not text.strip():
+        print("No changes found.")
+        return 0
+    result = analyze(text, coverage, claims)
+    if args.html:
+        with open(args.html, "w", encoding="utf-8") as fh:
+            fh.write(render_html(result, coverage is not None))
+    if args.json:
+        print(json.dumps(result, indent=2))
+    else:
+        color = sys.stdout.isatty() and not args.markdown and "NO_COLOR" not in os.environ
+        print(render(result, args.markdown, args.top, coverage is not None, color), end="")
+    if args.fail_on:
+        floor = 40 if args.fail_on == "high" else 20
+        if any(i["score"] >= floor for i in result["items"]):
+            return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

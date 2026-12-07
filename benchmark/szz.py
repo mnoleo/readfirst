@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Does ReadFirst rank the change that later needed a bug fix near the top?
+
+Method (SZZ-style, approximate): find commits whose message says "fix"; blame the lines the
+fix removed or changed to find the commit that introduced them; run ReadFirst on that
+introducing commit's diff; record where the hunk holding the buggy line landed.
+Usage: python3 szz.py REPO_DIR [max_fixes]
+"""
+import json, os, re, subprocess, sys, random
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import readfirst as rf
+
+def git(repo, *a):
+    p = subprocess.run(["git", "-C", repo, "-c", "core.quotepath=false", *a], capture_output=True,
+                       text=True, encoding="utf-8", errors="replace")
+    return p.stdout if p.returncode == 0 else ""
+
+def old_lines_changed(diff):
+    """{path: [old line numbers removed/changed]} from a -U0 diff."""
+    out, path, old = {}, None, 0
+    for line in diff.split("\n"):
+        if line.startswith("--- a/"):
+            path = line[6:]
+        elif line.startswith("--- "):
+            path = None
+        elif line.startswith("@@"):
+            m = re.match(r"@@ -(\d+)(?:,(\d+))?", line)
+            old, cnt = int(m.group(1)), int(m.group(2) if m.group(2) is not None else 1)
+            if path and cnt:
+                out.setdefault(path, []).extend(range(old, old + cnt))
+    return out
+
+def blame_line(repo, rev, path, n):
+    txt = git(repo, "blame", "--porcelain", "-L", f"{n},{n}", rev, "--", path)
+    m = re.match(r"^([0-9a-f]{40}) (\d+) (\d+)", txt)
+    if not m or txt.split("\n")[0].startswith("^"):
+        return None
+    return m.group(1), int(m.group(2))
+
+def main():
+    repo, cap = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 120
+    random.seed(7)
+    fixes = git(repo, "log", "--no-merges", "-i", "--grep=\\bfix", "--format=%H").split()
+    random.shuffle(fixes)
+    results, seen, used = [], set(), 0
+    for f in fixes:
+        if used >= cap:
+            break
+        d = git(repo, "diff", "-U0", "--no-color", f + "~1", f)
+        ch = {p: l for p, l in old_lines_changed(d).items()
+              if rf.CODE_RE.search(p) and not rf.TEST_RE.search(p)}
+        if not ch or len(ch) > 3:
+            continue
+        used += 1
+        for p, lines in ch.items():
+            for n in lines[:4]:
+                b = blame_line(repo, f + "~1", p, n)
+                if not b or (b[0], p, b[1]) in seen or b[0] == f:
+                    continue
+                seen.add((b[0], p, b[1]))
+                sha, orig = b
+                diff = git(repo, "diff", "--no-color", "--no-ext-diff", sha + "~1", sha)
+                if not diff:
+                    continue
+                files = [x for x in rf.parse_diff(diff) if not rf.NOISE_RE.search(x["path"])]
+                scored = []  # (score, size, path, hunk)
+                CF = re.compile(r"^\s*(if|elif|else|for|while|try|except|catch|switch|case|return|raise|throw|def|function|class)\b|&&|\|\||\bnot\b")
+                for x in files:
+                    for h in x["hunks"]:
+                        s, _ = rf.score_hunk(x["path"], h, None)
+                        extra = 0 if rf.DOC_RE.search(x["path"]) else rf.size_signal(h)[0]
+                        scored.append((s + extra, len(h["added"]) + len(h["removed"]), x["path"], h))
+                target = [t for t in scored if t[2] == p and any(no == orig for no, _ in t[3]["added"])]
+                if not target or len(scored) < 2:
+                    continue
+                s0 = target[0][0]
+                higher = sum(1 for t in scored if t[0] > s0)
+                ties = sum(1 for t in scored if t[0] == s0) - 1
+                rank = 1 + higher + ties / 2          # ties broken at random, so expected position
+                big = sum(1 for t in scored if t[1] > target[0][1]) + 1 + (sum(1 for t in scored if t[1] == target[0][1]) - 1) / 2
+                feats = [{"s": t[0], "size": t[1], "cf": sum(bool(CF.search(x)) for _, x in t[3]["added"]),
+                          "t": t is target[0]} for t in scored]
+                results.append({"hunk_feats": feats, "fix": f[:8], "intro": sha[:8], "path": p, "hunks": len(scored),
+                                "rank": rank, "rank_biggest_first": big, "score": s0})
+    json.dump(results, open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+              f"results_{os.path.basename(repo.rstrip('/'))}.json"), "w"), indent=1)
+    print(os.path.basename(repo), "cases:", len(results))
+
+main()
