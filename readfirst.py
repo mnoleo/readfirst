@@ -15,7 +15,8 @@ HUNK_RE = re.compile(r"^@@ -\d+(?:,(\d+))? \+(\d+)(?:,(\d+))? @@")
 NOISE_RE = re.compile(
     r"(^|/)(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|poetry\.lock|uv\.lock|Cargo\.lock|"
     r"composer\.lock|Gemfile\.lock|go\.sum)$|\.min\.(js|css)$|\.map$|\.snap$|(^|/)(dist|vendor|node_modules)/")
-TEST_RE = re.compile(r"(^|/)(tests?|__tests__|spec)/|(^|/)test_[^/]*\.py$|_test\.(py|go)$|\.(test|spec)\.[jt]sx?$")
+TEST_RE = re.compile(r"(^|/)(tests?|__tests__|spec)/|(^|/)test_[^/]*\.(py|js|jsx|ts|tsx)$|"
+                     r"_test\.(py|js|jsx|ts|tsx|go)$|\.(test|spec)\.[jt]sx?$")
 DOC_RE = re.compile(r"\.(md|mdx|rst|txt|adoc)$")
 CODE_RE = re.compile(r"\.(py|js|jsx|ts|tsx|go|rs|java|kt|rb|php|c|cc|cpp|h|cs|swift|sh|sql)$")
 MANIFEST_RE = re.compile(

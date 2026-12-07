@@ -4,9 +4,9 @@
 Method (SZZ-style, approximate): find commits whose message says "fix"; blame the lines the
 fix removed or changed to find the commit that introduced them; run ReadFirst on that
 introducing commit's diff; record where the hunk holding the buggy line landed.
-Usage: python3 szz.py REPO_DIR [max_fixes]
+Usage: python3 szz.py REPO_DIR [max_fixes] [--extensions .py .js .jsx .ts .tsx]
 """
-import json, os, re, subprocess, sys, random
+import argparse, json, os, re, subprocess, sys, random
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import readfirst as rf
 
@@ -14,6 +14,20 @@ def git(repo, *a):
     p = subprocess.run(["git", "-C", repo, "-c", "core.quotepath=false", *a], capture_output=True,
                        text=True, encoding="utf-8", errors="replace")
     return p.stdout if p.returncode == 0 else ""
+
+def normalize_extension(value):
+    extension = value.strip().lower().lstrip(".")
+    if not extension or not re.fullmatch(r"[a-z0-9]+", extension):
+        raise argparse.ArgumentTypeError("extensions must be simple suffixes such as .py or .tsx")
+    return extension
+
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("repo_dir", help="local Git repository to analyze")
+    parser.add_argument("max_fixes", nargs="?", type=int, default=120)
+    parser.add_argument("--extensions", nargs="+", type=normalize_extension, default=["py"],
+                        metavar="EXT", help="code extensions to include (default: .py)")
+    return parser.parse_args(argv)
 
 def old_lines_changed(diff):
     """{path: [old line numbers removed/changed]} from a -U0 diff."""
@@ -37,8 +51,10 @@ def blame_line(repo, rev, path, n):
         return None
     return m.group(1), int(m.group(2))
 
-def main():
-    repo, cap = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 120
+def main(argv=None):
+    args = parse_args(argv)
+    repo, cap = args.repo_dir, args.max_fixes
+    extensions = set(args.extensions)
     random.seed(7)
     fixes = git(repo, "log", "--no-merges", "-i", "--grep=\\bfix", "--format=%H").split()
     random.shuffle(fixes)
@@ -48,7 +64,8 @@ def main():
             break
         d = git(repo, "diff", "-U0", "--no-color", f + "~1", f)
         ch = {p: l for p, l in old_lines_changed(d).items()
-              if rf.CODE_RE.search(p) and not rf.TEST_RE.search(p)}
+              if rf.CODE_RE.search(p.lower()) and os.path.splitext(p)[1].lower().lstrip(".") in extensions
+              and not rf.TEST_RE.search(p.lower())}
         if not ch or len(ch) > 3:
             continue
         used += 1
@@ -86,4 +103,5 @@ def main():
               f"results_{os.path.basename(repo.rstrip('/'))}.json"), "w"), indent=1)
     print(os.path.basename(repo), "cases:", len(results))
 
-main()
+if __name__ == "__main__":
+    main()

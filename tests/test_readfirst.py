@@ -20,6 +20,23 @@ class Tests(unittest.TestCase):
     def test_skip(self):
         self.assertIn("skipped", reasons(diff("a.test.js", added=["it.skip('x', f)"])))
 
+    def test_javascript_and_typescript_test_filenames(self):
+        for ext in (".js", ".jsx", ".ts", ".tsx"):
+            with self.subTest(extension=ext):
+                path = "src/test_widget" + ext
+                removed = diff(path, ["expect(value).toBe(true)"], ["// expectation removed"])
+                self.assertIn("test checks removed", reasons(removed))
+                skipped = diff(path, added=["it.skip('works', fn)"])
+                self.assertIn("skipped", reasons(skipped))
+
+    def test_javascript_and_typescript_rules_and_package_manifest(self):
+        for ext in (".js", ".jsx", ".ts", ".tsx"):
+            with self.subTest(extension=ext):
+                text = diff("src/widget" + ext, added=['API_KEY = "abcdefgh123456"'])
+                self.assertIn("possible hard-coded secret", reasons(text))
+        self.assertIn("dependency or package settings changed",
+                      reasons(diff("package.json", added=['"dependencies": {"example": "1.0"}'])))
+
     def test_secret_and_tls(self):
         out = reasons(diff("app.py", added=['API_KEY = "abcd1234efgh"', "get(u, verify=False)"]))
         self.assertIn("secret", out)

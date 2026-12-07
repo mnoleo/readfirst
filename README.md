@@ -57,12 +57,12 @@ Removed assertions, skipped tests, deleted test files, removed permission checks
 
 ## Benchmark
 
-On 337 real changes that later needed a bug fix (click, flask, requests), the buggy hunk was in ReadFirst's top 3 **75-81%** of the time, versus about 50% for random order and 71-77% for "biggest change first". The edge over plain size is small on projects it wasn't tuned on. Full method, misses and caveats: [benchmark/BENCHMARK.md](benchmark/BENCHMARK.md).
+On 337 Python changes that later needed a bug fix (click, flask, requests), the buggy hunk was in ReadFirst's top 3 **75-81%** of the time. A separate, unretuned JS/TS run covered 306 cases from Express, React and Vue; ReadFirst ranked the buggy hunk in the top 3 in **68%, 41% and 52%**, respectively, versus **73%, 42% and 49%** for biggest-hunk-first. The results vary and the JS/TS history was shallow. Full method, misses and caveats: [benchmark/BENCHMARK.md](benchmark/BENCHMARK.md).
 
 ## Honest limits
 
 - Rules are heuristics; expect false positives and misses. A low rank is not a safety guarantee.
-- The SZZ-style benchmark is approximate, covers three Python projects, and measures ranking only—not coverage or summary checks.
+- The SZZ-style benchmark is approximate, covers three Python and three JS/TS projects, and measures ranking only—not coverage or summary checks.
 - Coverage input has only been tested with small hand-made examples, not broadly across real projects.
 - Similar tools exist (riskdiff, diff-sentinel, others). ReadFirst focuses on coverage-aware ordering.
 

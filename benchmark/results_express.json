@@ -1,0 +1,9394 @@
+[
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "a1dbb113",
+  "intro": "fd3b4053",
+  "path": "lib/response.js",
+  "hunks": 8,
+  "rank": 1.5,
+  "rank_biggest_first": 1.5,
+  "score": 3.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "9efc29e2",
+  "intro": "a0276c6c",
+  "path": "lib/response.js",
+  "hunks": 11,
+  "rank": 6.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 34,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 34,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "5312a990",
+  "intro": "3387916e",
+  "path": "lib/response.js",
+  "hunks": 9,
+  "rank": 8.0,
+  "rank_biggest_first": 8.0,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 34,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 34,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "5312a990",
+  "intro": "3387916e",
+  "path": "lib/response.js",
+  "hunks": 9,
+  "rank": 7.0,
+  "rank_biggest_first": 8.0,
+  "score": 1.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 34,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 34,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "5312a990",
+  "intro": "3387916e",
+  "path": "lib/response.js",
+  "hunks": 9,
+  "rank": 6.0,
+  "rank_biggest_first": 5.5,
+  "score": 3.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 59,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 70,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 43.0,
+    "size": 66,
+    "cf": 13,
+    "t": true
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "5312a990",
+  "intro": "2a0c35a1",
+  "path": "lib/response.js",
+  "hunks": 10,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 43.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 18,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 14.0,
+    "size": 24,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 28,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 40.5,
+    "size": 61,
+    "cf": 12,
+    "t": false
+   }
+  ],
+  "fix": "ec8daf0e",
+  "intro": "8dc67af6",
+  "path": "lib/router/index.js",
+  "hunks": 7,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 12.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 96,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 49,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 28,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ec8daf0e",
+  "intro": "76e8bfa1",
+  "path": "lib/router/index.js",
+  "hunks": 14,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 48,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 50,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "72891716",
+  "intro": "997a558a",
+  "path": "lib/router/index.js",
+  "hunks": 7,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 31.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 48,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 50,
+    "cf": 6,
+    "t": true
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "72891716",
+  "intro": "997a558a",
+  "path": "lib/router/index.js",
+  "hunks": 7,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 31.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 21,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "3d102798",
+  "intro": "4b26bbde",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 46,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "997a558a",
+  "intro": "1c3bd36b",
+  "path": "lib/application.js",
+  "hunks": 8,
+  "rank": 4.0,
+  "rank_biggest_first": 2.0,
+  "score": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 46,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "997a558a",
+  "intro": "1c3bd36b",
+  "path": "lib/application.js",
+  "hunks": 8,
+  "rank": 4.0,
+  "rank_biggest_first": 2.0,
+  "score": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 46,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "997a558a",
+  "intro": "1c3bd36b",
+  "path": "lib/application.js",
+  "hunks": 8,
+  "rank": 4.0,
+  "rank_biggest_first": 2.0,
+  "score": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 46,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "997a558a",
+  "intro": "1c3bd36b",
+  "path": "lib/router/index.js",
+  "hunks": 8,
+  "rank": 6.0,
+  "rank_biggest_first": 4.0,
+  "score": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 19,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 30,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "0b746953",
+  "intro": "0867302d",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "0b746953",
+  "intro": "a003cfab",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 16.5,
+    "size": 19,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 30,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "0b746953",
+  "intro": "0867302d",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 16.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 16.5,
+    "size": 19,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 30,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "0b746953",
+  "intro": "0867302d",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 16.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 22,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "b7817ab1",
+  "intro": "48940e61",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 15.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 22,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "b7817ab1",
+  "intro": "48940e61",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 15.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 22,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "b7817ab1",
+  "intro": "48940e61",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 15.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 22,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "b7817ab1",
+  "intro": "48940e61",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 15.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 16.0,
+    "size": 32,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "0a48e180",
+  "intro": "8da51108",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 16.0,
+    "size": 32,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "0a48e180",
+  "intro": "8da51108",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 16.0,
+    "size": 32,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "0a48e180",
+  "intro": "8da51108",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 16.0,
+    "size": 32,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "0a48e180",
+  "intro": "8da51108",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "58553394",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "58553394",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "58553394",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "2ccb6cf3",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 4.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "2ccb6cf3",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 4.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 16.5,
+    "size": 31,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 35,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 67.0,
+    "size": 96,
+    "cf": 7,
+    "t": false
+   }
+  ],
+  "fix": "72d35b6b",
+  "intro": "e29fa25b",
+  "path": "lib/utils.js",
+  "hunks": 10,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 120,
+    "cf": 19,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 16,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "631ada0c",
+  "intro": "ec8daf0e",
+  "path": "lib/router/index.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 120,
+    "cf": 19,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 16,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "631ada0c",
+  "intro": "ec8daf0e",
+  "path": "lib/router/index.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 120,
+    "cf": 19,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 16,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "631ada0c",
+  "intro": "ec8daf0e",
+  "path": "lib/router/index.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 120,
+    "cf": 19,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 16,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "631ada0c",
+  "intro": "ec8daf0e",
+  "path": "lib/router/index.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "be478d34",
+  "intro": "5d03d0ea",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 46,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "3e32721e",
+  "intro": "1c3bd36b",
+  "path": "lib/application.js",
+  "hunks": 8,
+  "rank": 4.0,
+  "rank_biggest_first": 2.0,
+  "score": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9a34acf0",
+  "intro": "18e5985b",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 4.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9a34acf0",
+  "intro": "18e5985b",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 4.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9a34acf0",
+  "intro": "18e5985b",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 4.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 59,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 70,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 43.0,
+    "size": 66,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "b326ae89",
+  "intro": "2a0c35a1",
+  "path": "lib/response.js",
+  "hunks": 10,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 32.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 59,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 70,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 43.0,
+    "size": 66,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "b326ae89",
+  "intro": "2a0c35a1",
+  "path": "lib/response.js",
+  "hunks": 10,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 32.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 30,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 11.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "d0e166c3",
+  "intro": "71540147",
+  "path": "lib/response.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 13,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 49.0,
+    "size": 84,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 84,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 36,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "3c1a9643",
+  "intro": "cf41a8f2",
+  "path": "lib/application.js",
+  "hunks": 5,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 8.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 56,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 40,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 48.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 25,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 664,
+    "cf": 31,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 387,
+    "cf": 21,
+    "t": false
+   },
+   {
+    "s": 95.0,
+    "size": 813,
+    "cf": 19,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 441,
+    "cf": 18,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 734,
+    "cf": 33,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 50,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 34,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "9d8223d9",
+  "intro": "121fe998",
+  "path": "lib/request.js",
+  "hunks": 59,
+  "rank": 25.5,
+  "rank_biggest_first": 24.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "dbc61fc1",
+  "intro": "5312a990",
+  "path": "lib/response.js",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 28,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 27,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "996d3192",
+  "intro": "b89a5970",
+  "path": "lib/router/index.js",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 21.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 28,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 27,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "996d3192",
+  "intro": "b89a5970",
+  "path": "lib/router/index.js",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 21.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "d1277239",
+  "intro": "8eb95ae5",
+  "path": "examples/search/index.js",
+  "hunks": 23,
+  "rank": 13.0,
+  "rank_biggest_first": 11.5,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 19.5,
+    "size": 35,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "1150ca72",
+  "intro": "ce3d1fe0",
+  "path": "lib/response.js",
+  "hunks": 6,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 5.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 21,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "7e0afa82",
+  "intro": "b326ae89",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 22,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "18e5985b",
+  "intro": "48940e61",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 15.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.5,
+    "size": 21,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 48.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "18e5985b",
+  "intro": "b43205ca",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 14.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "55869f49",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 38.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "af104384",
+  "path": "lib/application.js",
+  "hunks": 12,
+  "rank": 7.5,
+  "rank_biggest_first": 7.5,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 22.5,
+    "size": 37,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "10502480",
+  "path": "lib/application.js",
+  "hunks": 21,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 22.5,
+    "size": 37,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "10502480",
+  "path": "lib/application.js",
+  "hunks": 21,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "af104384",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 7.5,
+  "rank_biggest_first": 7.5,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "a003cfab",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 6.5,
+  "rank_biggest_first": 6.5,
+  "score": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "4dd97057",
+  "intro": "fd3b4053",
+  "path": "lib/response.js",
+  "hunks": 8,
+  "rank": 7.0,
+  "rank_biggest_first": 8.0,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 7,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 64.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 62.0,
+    "size": 113,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 97,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "8c2fcfcb",
+  "intro": "03dc3671",
+  "path": "lib/response.js",
+  "hunks": 11,
+  "rank": 6.0,
+  "rank_biggest_first": 4.0,
+  "score": 5.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9dd0e7af",
+  "intro": "b2382a73",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9dd0e7af",
+  "intro": "b2382a73",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9dd0e7af",
+  "intro": "b2382a73",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9dd0e7af",
+  "intro": "b2382a73",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.5,
+    "size": 45,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 38,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "cf41a8f2",
+  "intro": "17cea290",
+  "path": "lib/application.js",
+  "hunks": 9,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 27.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.5,
+    "size": 45,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 38,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "cf41a8f2",
+  "intro": "17cea290",
+  "path": "lib/application.js",
+  "hunks": 9,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 27.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 96,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 49,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 28,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "51f52901",
+  "intro": "76e8bfa1",
+  "path": "lib/router/index.js",
+  "hunks": 14,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 49.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 96,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 49,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 28,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "51f52901",
+  "intro": "76e8bfa1",
+  "path": "lib/router/index.js",
+  "hunks": 14,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 49.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 96,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 49,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 28,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "51f52901",
+  "intro": "76e8bfa1",
+  "path": "lib/router/index.js",
+  "hunks": 14,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 49.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 96,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 49,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 28,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "51f52901",
+  "intro": "76e8bfa1",
+  "path": "lib/router/index.js",
+  "hunks": 14,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 49.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "54271f69",
+  "intro": "980d881e",
+  "path": "lib/response.js",
+  "hunks": 5,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 52,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "daf66bed",
+  "intro": "57d3dfd9",
+  "path": "examples/ejs/index.js",
+  "hunks": 7,
+  "rank": 5.0,
+  "rank_biggest_first": 5.0,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "02f3933b",
+  "intro": "56e90e3c",
+  "path": "examples/static-files/public/js/app.js",
+  "hunks": 22,
+  "rank": 13.5,
+  "rank_biggest_first": 11.5,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "0d77305a",
+  "intro": "323c1850",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 4.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "0d77305a",
+  "intro": "323c1850",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 4.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 28.0,
+    "size": 36,
+    "cf": 11,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 27,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 100,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 58.5,
+    "size": 27,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ee90042d",
+  "intro": "fd353515",
+  "path": "lib/router/index.js",
+  "hunks": 9,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 28.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 28.0,
+    "size": 36,
+    "cf": 11,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 27,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 100,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 58.5,
+    "size": 27,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ee90042d",
+  "intro": "fd353515",
+  "path": "lib/router/index.js",
+  "hunks": 9,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 28.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 28.0,
+    "size": 36,
+    "cf": 11,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 27,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 100,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 58.5,
+    "size": 27,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ee90042d",
+  "intro": "fd353515",
+  "path": "lib/router/index.js",
+  "hunks": 9,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 28.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 22,
+    "cf": 6,
+    "t": true
+   }
+  ],
+  "fix": "3b3e1fc3",
+  "intro": "10618ced",
+  "path": "lib/router/layer.js",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 17.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 22,
+    "cf": 6,
+    "t": true
+   }
+  ],
+  "fix": "3b3e1fc3",
+  "intro": "10618ced",
+  "path": "lib/router/layer.js",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 17.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 22,
+    "cf": 6,
+    "t": true
+   }
+  ],
+  "fix": "3b3e1fc3",
+  "intro": "10618ced",
+  "path": "lib/router/layer.js",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 17.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 22,
+    "cf": 6,
+    "t": true
+   }
+  ],
+  "fix": "3b3e1fc3",
+  "intro": "10618ced",
+  "path": "lib/router/layer.js",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 17.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 59,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 70,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 43.0,
+    "size": 66,
+    "cf": 13,
+    "t": true
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "3387916e",
+  "intro": "2a0c35a1",
+  "path": "lib/response.js",
+  "hunks": 10,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 43.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 59,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 70,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 43.0,
+    "size": 66,
+    "cf": 13,
+    "t": true
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "3387916e",
+  "intro": "2a0c35a1",
+  "path": "lib/response.js",
+  "hunks": 10,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 43.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 8.5,
+    "size": 17,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "60e2008d",
+  "intro": "94f10c26",
+  "path": "lib/router/layer.js",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 18,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 24,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 28,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 40.5,
+    "size": 61,
+    "cf": 12,
+    "t": false
+   }
+  ],
+  "fix": "60e2008d",
+  "intro": "8dc67af6",
+  "path": "lib/router/layer.js",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 18.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 18,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 24,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 28,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 40.5,
+    "size": 61,
+    "cf": 12,
+    "t": false
+   }
+  ],
+  "fix": "60e2008d",
+  "intro": "8dc67af6",
+  "path": "lib/router/layer.js",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 18.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 18,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 24,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 28,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 40.5,
+    "size": 61,
+    "cf": 12,
+    "t": false
+   }
+  ],
+  "fix": "60e2008d",
+  "intro": "8dc67af6",
+  "path": "lib/router/layer.js",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 18.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 34,
+    "cf": 5,
+    "t": false
+   }
+  ],
+  "fix": "74beeac0",
+  "intro": "9302acc5",
+  "path": "lib/router/route.js",
+  "hunks": 22,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 7.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.5,
+    "size": 25,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "74beeac0",
+  "intro": "7f26cfca",
+  "path": "lib/router/route.js",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 12.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 22.0,
+    "size": 44,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ede24da9",
+  "intro": "6dea32cd",
+  "path": "examples/multi-router/index.js",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "c24463d8",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 5.0,
+  "rank_biggest_first": 5.0,
+  "score": 5.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "c24463d8",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 5.0,
+  "rank_biggest_first": 5.0,
+  "score": 5.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "82de4de5",
+  "intro": "8eb95ae5",
+  "path": "examples/downloads/index.js",
+  "hunks": 23,
+  "rank": 6.0,
+  "rank_biggest_first": 4.0,
+  "score": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 117,
+    "cf": 15,
+    "t": true
+   },
+   {
+    "s": 48.0,
+    "size": 149,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "2a0c35a1",
+  "intro": "2cb029f8",
+  "path": "lib/response.js",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 117,
+    "cf": 15,
+    "t": true
+   },
+   {
+    "s": 48.0,
+    "size": 149,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "2a0c35a1",
+  "intro": "2cb029f8",
+  "path": "lib/response.js",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 117,
+    "cf": 15,
+    "t": true
+   },
+   {
+    "s": 48.0,
+    "size": 149,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "2a0c35a1",
+  "intro": "2cb029f8",
+  "path": "lib/response.js",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 117,
+    "cf": 15,
+    "t": true
+   },
+   {
+    "s": 48.0,
+    "size": 149,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "2a0c35a1",
+  "intro": "2cb029f8",
+  "path": "lib/response.js",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 59,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 70,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 43.0,
+    "size": 66,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "4b26bbde",
+  "intro": "2a0c35a1",
+  "path": "lib/response.js",
+  "hunks": 10,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 40.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 32.5,
+    "size": 59,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 70,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 43.0,
+    "size": 66,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "4b26bbde",
+  "intro": "2a0c35a1",
+  "path": "lib/response.js",
+  "hunks": 10,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 40.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "76eaa326",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 6.5,
+  "rank_biggest_first": 6.5,
+  "score": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "76eaa326",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 9.0,
+  "rank_biggest_first": 8.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "76eaa326",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 9.0,
+  "rank_biggest_first": 8.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 13.0,
+    "size": 18,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "23a49ff6",
+  "intro": "269dc532",
+  "path": "lib/router/index.js",
+  "hunks": 5,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 10.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c70197ad",
+  "intro": "12c37124",
+  "path": "lib/response.js",
+  "hunks": 19,
+  "rank": 16.0,
+  "rank_biggest_first": 16.0,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c70197ad",
+  "intro": "12c37124",
+  "path": "lib/utils.js",
+  "hunks": 19,
+  "rank": 16.0,
+  "rank_biggest_first": 16.0,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 42.0,
+    "size": 97,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "bbcc1e1f",
+  "intro": "33bb8fc4",
+  "path": "examples/route-separation/index.js",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c087a45b",
+  "intro": "6022567c",
+  "path": "lib/application.js",
+  "hunks": 9,
+  "rank": 7.5,
+  "rank_biggest_first": 7.5,
+  "score": 0.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c087a45b",
+  "intro": "6022567c",
+  "path": "lib/application.js",
+  "hunks": 9,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c087a45b",
+  "intro": "6022567c",
+  "path": "lib/application.js",
+  "hunks": 9,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c087a45b",
+  "intro": "6022567c",
+  "path": "lib/application.js",
+  "hunks": 9,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c087a45b",
+  "intro": "6022567c",
+  "path": "lib/middleware/init.js",
+  "hunks": 9,
+  "rank": 3.0,
+  "rank_biggest_first": 2.0,
+  "score": 3.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c087a45b",
+  "intro": "6022567c",
+  "path": "lib/middleware/init.js",
+  "hunks": 9,
+  "rank": 4.5,
+  "rank_biggest_first": 3.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c087a45b",
+  "intro": "6022567c",
+  "path": "lib/middleware/init.js",
+  "hunks": 9,
+  "rank": 4.5,
+  "rank_biggest_first": 3.5,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 8.0,
+    "size": 16,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "2de6514b",
+  "intro": "d07c0636",
+  "path": "lib/request.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 5.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 48,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 50,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "17cea290",
+  "intro": "997a558a",
+  "path": "lib/application.js",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 27.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 48,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 50,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "17cea290",
+  "intro": "997a558a",
+  "path": "lib/application.js",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 27.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.0,
+    "size": 48,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 50,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 26,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "17cea290",
+  "intro": "997a558a",
+  "path": "lib/application.js",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 27.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 6,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "2e1284be",
+  "intro": "b69b7605",
+  "path": "lib/utils.js",
+  "hunks": 7,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "ae0b630a",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 4.5,
+  "rank_biggest_first": 4.5,
+  "score": 11.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "ae0b630a",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 4.5,
+  "rank_biggest_first": 4.5,
+  "score": 11.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "ae0b630a",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 4.5,
+  "rank_biggest_first": 4.5,
+  "score": 11.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "a479419b",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 38.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "a479419b",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 38.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 38.5,
+    "size": 57,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 14,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "a479419b",
+  "intro": "c6e62030",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 38.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 117,
+    "cf": 15,
+    "t": true
+   },
+   {
+    "s": 48.0,
+    "size": 149,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "f9a0560a",
+  "intro": "2cb029f8",
+  "path": "lib/response.js",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 50.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 20,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "9a3f7ff4",
+  "intro": "54271f69",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 4.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 22.5,
+    "size": 37,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "c9ecf7b6",
+  "intro": "10502480",
+  "path": "lib/application.js",
+  "hunks": 21,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "80f1ea9b",
+  "intro": "fefd7290",
+  "path": "lib/view.js",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 49,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.0,
+    "size": 36,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 29.5,
+    "size": 53,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "6cd404eb",
+  "intro": "2cccbc18",
+  "path": "lib/request.js",
+  "hunks": 10,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 14.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 49,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.0,
+    "size": 36,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 29.5,
+    "size": 53,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "6cd404eb",
+  "intro": "2cccbc18",
+  "path": "lib/request.js",
+  "hunks": 10,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 14.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "6cd404eb",
+  "intro": "fce3d14b",
+  "path": "lib/request.js",
+  "hunks": 4,
+  "rank": 2.5,
+  "rank_biggest_first": 2.5,
+  "score": 1.0
+ }
+]
