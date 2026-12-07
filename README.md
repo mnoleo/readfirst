@@ -1,27 +1,54 @@
 # ReadFirst
 
-AI wrote a big change. ReadFirst tells you what to read first, and checks whether the summary matches what really changed.
+AI wrote a big change. ReadFirst checks whether the summary matches what really changed, flags security risks and removed test checks, then ranks hunks so a human knows what to review first.
 
-### Real run: [Requests commit d88240b](https://github.com/psf/requests/commit/d88240ba449f1c92006102adc475543d5e649ffa)
+### Real run: [pallets/click commit bc32a92](https://github.com/pallets/click/commit/bc32a92cd2ae77afb2352f79ebdf00997f35d333)
 
-Commit message: `Print the type of the password instead of the password itself`
+Commit message: `Refactor pager stream handling; drop text/binary branching`
 
 ````
 # ReadFirst report
-Read these 1 first (about 1 minute; estimate)
+Read these 4 first (about 4 minutes; estimate)
 
-1. [MEDIUM] `requests/auth.py:53`
-   - login, permission or payment code
+1. [HIGH] `tests/test_termui.py:926`
+   - test checks removed (2 removed, 1 added)
    - not mentioned in the change summary
    Preview:
    ```diff
-   -             "problems.".format(password),
-   +             "problems.".format(type(password)),
+   -     """The no-stdout fallback should keep a text-only stream and set ``.color``."""
+   +     """The no-stdout fallback keeps the text stream open and strips ANSI."""
+   -     styled_text = click.style("hello", fg="red")
+   ```
+2. [MEDIUM] `tests/test_termui.py:965`
+   - existing test checks rewritten
+   - not mentioned in the change summary
+   Preview:
+   ```diff
+   -             assert pager is stream
+   +             pager.write("partial")
+   +     assert stream.getvalue() == "partial"
+   ```
+3. [LOW] `src/click/_termui_impl.py:383`
+   - large or logic-heavy change (39 lines)
+   Preview:
+   ```diff
+   - class MaybeStripAnsi(io.TextIOWrapper):
+   -     def __init__(self, stream: t.IO[bytes], *, color: bool, **kwargs: t.Any):
+   -         super().__init__(stream, **kwargs)
+   ```
+4. [LOW] `src/click/_termui_impl.py:465`
+   - large or logic-heavy change (32 lines)
+   Preview:
+   ```diff
+   -     with _pager_contextmanager(color=color) as (stream, encoding, color):
+   -         # Split streams by capabilities rather than the abstract TextIO /
+   -         # BinaryIO annotations: buffered text streams can be unwrapped to bytes,
    ```
 
-Summary vs. the actual change: nothing contradicted.
+Summary vs. the actual change:
+   ! Summary describes a refactor or cleanup, but the change also trips high-risk rules (first: tests/test_termui.py: test checks removed (2 removed, 1 added)).
 
-0 other hunks matched no rule.
+15 other hunks matched no rule.
 No coverage report given, so untested code was not checked (use --coverage).
 ````
 
@@ -57,7 +84,18 @@ Removed assertions, skipped tests, deleted test files, removed permission checks
 
 ## Benchmark
 
-On 337 Python changes that later needed a bug fix (click, flask, requests), the buggy hunk was in ReadFirst's top 3 **75-81%** of the time. A separate, unretuned JS/TS run covered 306 cases from Express, React and Vue; ReadFirst ranked the buggy hunk in the top 3 in **68%, 41% and 52%**, respectively, versus **73%, 42% and 49%** for biggest-hunk-first. The results vary and the JS/TS history was shallow. Full method, misses and caveats: [benchmark/BENCHMARK.md](benchmark/BENCHMARK.md).
+| Language | Project | Cases | Random | Biggest hunk first | ReadFirst |
+|---|---|---:|---:|---:|---:|
+| Python | click (used for tuning) | 130 | 48% | 77% | 81% |
+| Python | flask (held out) | 113 | 51% | 74% | 75% |
+| Python | requests (held out) | 94 | 56% | 71% | 77% |
+| JavaScript/TypeScript | express | 131 | 46% | 73% | 68% |
+| JavaScript/TypeScript | react | 91 | 26% | 42% | 41% |
+| JavaScript/TypeScript | vue | 84 | 47% | 49% | 52% |
+
+On Python projects ReadFirst's ranking beats 'biggest change first' by a few points; on JavaScript projects it is about the same as ordering by size, and worse on Express. The ranking is a size signal; the value is in the checks.
+
+The JavaScript/TypeScript runs used only the last 500 commits of each project. Full method, misses and caveats: [benchmark/BENCHMARK.md](benchmark/BENCHMARK.md).
 
 ## Honest limits
 

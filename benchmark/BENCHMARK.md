@@ -14,7 +14,7 @@
 
 Overall: top 1 is 17% random / 38% biggest-first / 39% ReadFirst.
 
-**JavaScript/TypeScript (held out; no retuning).** The same SZZ procedure and scoring weights were run on 500-commit shallow clones, selecting `.js`, `.jsx`, `.ts`, and `.tsx` files with `python3 szz.py REPO_DIR 120 --extensions .js .jsx .ts .tsx`. Counts below include only cases with at least three hunks.
+**JavaScript/TypeScript (held out; no retuning).** The same SZZ procedure and scoring weights were run using only the last 500 commits of each project (shallow clones), selecting `.js`, `.jsx`, `.ts`, and `.tsx` files with `python3 szz.py REPO_DIR 120 --extensions .js .jsx .ts .tsx`. Counts below include only cases with at least three hunks.
 
 | project | cases | random | biggest hunk first | ReadFirst |
 |---|---|---|---|---|

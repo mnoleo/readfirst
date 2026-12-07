@@ -96,7 +96,7 @@ class OutputTests(unittest.TestCase):
         with open(out, encoding="utf-8") as fh:
             report = fh.read()
         self.assertIn("HIGH", report)
-        self.assertIn("Read these 1 first (about 1 minute; estimate)", report)
+        self.assertIn("Read this first (about 1 minute; estimate)", report)
         self.assertIn("<pre class=preview>- @login_required</pre>", report)
         self.assertIn("@media(prefers-color-scheme:dark)", report)
 
@@ -110,7 +110,7 @@ class OutputTests(unittest.TestCase):
         self.assertEqual(item["changed_lines"], 3)
 
         text = rf.render(result)
-        self.assertIn("Read these 1 first (about 1 minute; estimate)", text)
+        self.assertIn("Read this first (about 1 minute; estimate)", text)
         self.assertIn("      - @login_required", text)
         markdown = rf.render(result, markdown=True)
         self.assertIn("```diff\n   - @login_required\n   + def view():", markdown)
@@ -123,8 +123,14 @@ class OutputTests(unittest.TestCase):
             with contextlib.redirect_stdout(output):
                 rf.main(["--patch", patch_path, "--json"])
         payload = json.loads(output.getvalue())
-        self.assertEqual(payload["header"], "Read these 1 first (about 1 minute; estimate)")
+        self.assertEqual(payload["header"], "Read this first (about 1 minute; estimate)")
         self.assertEqual(payload["items"][0]["preview"], item["preview"])
+
+    def test_report_header_uses_singular_for_one_and_plural_for_more(self):
+        one = rf.report_header([{"changed_lines": 1}])
+        more = rf.report_header([{"changed_lines": 1}, {"changed_lines": 1}])
+        self.assertEqual(one, "Read this first (about 1 minute; estimate)")
+        self.assertEqual(more, "Read these 2 first (about 1 minute; estimate)")
 
     def test_preview_is_limited_to_three_lines_and_100_characters(self):
         text = diff("settings.py", added=[

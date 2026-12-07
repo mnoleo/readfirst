@@ -105,7 +105,9 @@ def report_header(items, top=15):
     changed = sum(item.get("changed_lines", 0) for item in selected)
     minutes = (changed + 29) // 30
     unit = "minute" if minutes == 1 else "minutes"
-    return f"Read these {len(selected)} first (about {minutes} {unit}; estimate)"
+    count = len(selected)
+    subject = "this" if count == 1 else f"these {count}"
+    return f"Read {subject} first (about {minutes} {unit}; estimate)"
 
 
 def load_coverage(path):
