@@ -60,6 +60,14 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 - Coverage input has only been tested with small hand-made examples, not broadly across real projects.
 - Similar tools exist (riskdiff, diff-sentinel, others). ReadFirst focuses on coverage-aware ordering.
 
+## How it compares
+
+- [git-sift](https://pypi.org/project/git-sift/) — an interactive CLI that orders changed files by risk and guides file-by-file review.
+- [triage](https://github.com/Deklonzer/triage) — ranks diff files by risk and indicates where to read carefully or skim.
+- [GroundClaim](https://github.com/sinceaihq/groundclaim) — checks coding-agent claims against Git, test, CI, and deployment evidence.
+- [claimcheck](https://github.com/bugyal/claimcheck) — compares coding-agent claims with a diff and test log, with a diff-anchored changelog.
+- ReadFirst — ranks review hunks and checks whether the author's or AI agent's summary matches the change.
+
 ## Test
 
 ```sh

@@ -11,7 +11,7 @@ import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 
-__version__ = "0.4.0"
+__version__ = "0.5.0"
 
 HUNK_RE = re.compile(r"^@@ -\d+(?:,(\d+))? \+(\d+)(?:,(\d+))? @@")
 NOISE_RE = re.compile(
