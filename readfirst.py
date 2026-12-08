@@ -216,7 +216,8 @@ def check_claims(claims, files, items):
         stem = base.rsplit(".", 1)[0]
         return path.lower() in text or base in text or (len(stem) >= 4 and re.search(r"\b" + re.escape(stem) + r"\b", text))
 
-    if re.search(r"\b(added|add|new|updated|wrote|write)\b[^.\n]{0,40}\btests?\b|\btests? (added|cover|covers)\b", text) \
+    if re.search(r"\b(added|add|updated|update|wrote|write)\b[^.\n]{0,40}\btests?\b"
+                 r"|\btests?\b[^.\n]{0,40}\b(added|add|updated|update|wrote|write)\b", text) \
             and not any(f for f in real if TEST_RE.search(f["path"]) and any(h["added"] for h in f["hunks"])):
         findings.append("Summary says tests were added or updated, but no test lines were added.")
     if re.search(r"\b(refactor\w*|cleanup|clean up|no (functional|behavio\w*) change\w*|rename[sd]?|formatting only|style only)\b", text):
@@ -228,7 +229,11 @@ def check_claims(claims, files, items):
     if re.search(r"\b(docs?[- ]only|documentation only|typo|readme)\b", text) and changed_code:
         findings.append("Summary suggests a docs-only or typo change, but code files changed: " + ", ".join(changed_code[:4]) + ".")
     ghosts = []
-    for token in set(re.findall(r"[\w./-]+\.(?:py|js|jsx|ts|tsx|go|rs|java|rb|php|sql|ya?ml|json|toml)\b", claims)):
+    path_ext = r"(?:py|js|jsx|ts|tsx|go|rs|java|rb|php|sql|ya?ml|json|toml)"
+    action_path = re.compile(
+        r"(?i)\b(?:updated|changed|modified|edited|added|removed|fixed|renamed|"
+        r"refactored|deleted)\s+`?([\w./-]+\." + path_ext + r")\b`?")
+    for token in set(match.group(1) for match in action_path.finditer(claims)):
         if not any(p == token or p.endswith("/" + token) or token.endswith("/" + p) for p in paths):
             ghosts.append(token)
     if ghosts:

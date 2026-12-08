@@ -158,6 +158,11 @@ class ClaimTests(unittest.TestCase):
                             diff("tests/test_net.py", added=["def test_a():", "    assert 1"]))
         self.assertEqual(r["claim_findings"], [])
 
+    def test_bare_tests_mention_is_not_a_tests_added_claim(self):
+        r = self.run_claims("Tests are important; this change adjusts retry handling",
+                            diff("net.py", added=["x = 1"]))
+        self.assertFalse(any("no test lines" in f for f in r["claim_findings"]))
+
     def test_refactor_with_removed_permission_check(self):
         r = self.run_claims("Refactor auth module, no behavior change",
                             diff("auth.py", removed=["@login_required"], added=[]))
@@ -168,10 +173,20 @@ class ClaimTests(unittest.TestCase):
         self.assertTrue(any("docs-only" in f for f in r["claim_findings"]))
 
     def test_ghost_file_and_unmentioned_risky_file(self):
-        r = self.run_claims("Update cart.py totals",
+        r = self.run_claims("Updated cart.py totals",
                             diff("settings.py", added=['SECRET_KEY = "abcdefgh12345678"']))
         self.assertTrue(any("cart.py" in f for f in r["claim_findings"]))
         self.assertIn("not mentioned in the change summary", r["items"][0]["reasons"])
+
+    def test_context_mentions_are_not_ghost_files(self):
+        claims = ("The `test_buffered_messages_drain_after_close_*` test covers this behavior. "
+                  "publish.yml explains how the job runs in the background.")
+        r = self.run_claims(claims, diff("src/buffer.py", added=["x = 1"]))
+        self.assertFalse(any("names files that were not changed" in f for f in r["claim_findings"]))
+
+    def test_action_before_unchanged_file_is_a_ghost_file(self):
+        r = self.run_claims("Updated `cart.py` totals", diff("settings.py", added=["x = 1"]))
+        self.assertTrue(any("cart.py" in f for f in r["claim_findings"]))
 
     def test_no_claims_means_no_section(self):
         r = rf.analyze(diff("a.py", added=["x=1"]))
