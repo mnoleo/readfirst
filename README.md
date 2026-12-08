@@ -32,7 +32,9 @@ Install with `pip install .` or run `python readfirst.py`. ReadFirst uses only t
 
 ## GitHub Action
 
-Use `actions/checkout@v4` with `fetch-depth: 0`, then `mnoleo/readfirst@v0.4.0`. The ranked report is added to the Actions run summary. Set `fail-on: high` only if you want high-risk findings to fail the check.
+Use `actions/checkout@v4` with `fetch-depth: 0`, then `mnoleo/readfirst@main`. The ranked report is added to the Actions run summary. Set `fail-on: high` only if you want high-risk findings to fail the check.
+
+Release tags will be added after the first public release.
 
 ## What it flags
 
@@ -49,7 +51,7 @@ Removed assertions, skipped tests, deleted test files, removed permission checks
 | JavaScript/TypeScript | react | 91 | 26% | 42% | 41% |
 | JavaScript/TypeScript | vue | 84 | 47% | 49% | 52% |
 
-On Python projects ReadFirst's ranking beats 'biggest change first' by a few points; on JavaScript projects it is about the same as ordering by size, and worse on Express. The ranking is a size signal; the value is in the checks.
+Compared with 'biggest hunk first', ReadFirst's ranking is +4 percentage points on click (used for tuning), +1 on flask and +6 on requests (held out). On JavaScript projects it is about the same as ordering by size, and worse on Express. The benchmark measures ranking only; the summary check, test-removal check and security rules are not measured by it.
 
 The JavaScript/TypeScript runs used only the last 500 commits of each project. Full method, misses and caveats: [benchmark/BENCHMARK.md](benchmark/BENCHMARK.md).
 
@@ -58,7 +60,9 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 - Rules are heuristics; expect false positives and misses. A low rank is not a safety guarantee.
 - The SZZ-style benchmark is approximate, covers three Python and three JS/TS projects, and measures ranking only—not coverage or summary checks.
 - Coverage input has only been tested with small hand-made examples, not broadly across real projects.
-- Similar tools exist (riskdiff, diff-sentinel, others). ReadFirst focuses on coverage-aware ordering.
+- The summary check is keyword-based and can raise false alarms or miss claims. Its false alarm rate has not been re-measured on real data since the last fix.
+
+Please open an issue for false alarms or misses.
 
 ## How it compares
 
@@ -74,6 +78,8 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 python -m unittest discover -s tests
 ```
 
+Python 3.9 to 3.13 are tested in CI.
+
 ## License
 
-ReadFirst is source-available under FSL-1.1-MIT, not OSI open source. It is free to use and modify, including at work. It may not be sold or offered as a competing product or service. Each version becomes available under MIT two years after release. See [LICENSE](LICENSE).
+ReadFirst is source-available under FSL-1.1-MIT, not OSI open source. It is free to use and modify, including at work. It may not be sold or offered as a competing product or service. Each version becomes available under MIT two years after release. See [LICENSE](LICENSE). The LICENSE file is the governing text.
