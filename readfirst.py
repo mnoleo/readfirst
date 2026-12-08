@@ -202,7 +202,7 @@ def size_signal(hunk):
 
 
 
-def check_claims(claims, files, items):
+def check_claims(claims, files, items, evidence=None):
     """Compare what the author said they did with what the diff did. Returns a list of findings."""
     text = claims.lower()
     findings = []
@@ -216,18 +216,36 @@ def check_claims(claims, files, items):
         stem = base.rsplit(".", 1)[0]
         return path.lower() in text or base in text or (len(stem) >= 4 and re.search(r"\b" + re.escape(stem) + r"\b", text))
 
+    def location(path):
+        matching = next((f for f in real if f["path"] == path), None)
+        if matching:
+            for hunk in matching["hunks"]:
+                if hunk["added"]:
+                    return f"{path}:{hunk['added'][0][0]}"
+                if hunk["start"]:
+                    return f"{path}:{hunk['start']}"
+        return None
+
+    def add_finding(message, locations=None):
+        findings.append(message)
+        if evidence is not None:
+            evidence.append({"claim": message, "evidence": locations or ["not checkable"]})
+
     if re.search(r"\b(added|add|updated|update|wrote|write)\b[^.\n]{0,40}\btests?\b"
                  r"|\btests?\b[^.\n]{0,40}\b(added|add|updated|update|wrote|write)\b", text) \
             and not any(f for f in real if TEST_RE.search(f["path"]) and any(h["added"] for h in f["hunks"])):
-        findings.append("Summary says tests were added or updated, but no test lines were added.")
+        add_finding("Summary says tests were added or updated, but no test lines were added.")
     if re.search(r"\b(refactor\w*|cleanup|clean up|no (functional|behavio\w*) change\w*|rename[sd]?|formatting only|style only)\b", text):
         risky = [i for i in items if i["score"] >= 40]
         if risky:
             top = risky[0]
-            findings.append(f"Summary describes a refactor or cleanup, but the change also trips high-risk rules "
-                            f"(first: {top['path']}: {top['reasons'][0]}).")
+            add_finding(f"Summary describes a refactor or cleanup, but the change also trips high-risk rules "
+                        f"(first: {top['path']}: {top['reasons'][0]}).",
+                        [f"{top['path']}:{top['line']}"] if top["line"] else None)
     if re.search(r"\b(docs?[- ]only|documentation only|typo|readme)\b", text) and changed_code:
-        findings.append("Summary suggests a docs-only or typo change, but code files changed: " + ", ".join(changed_code[:4]) + ".")
+        locations = [where for path in changed_code[:4] if (where := location(path))]
+        add_finding("Summary suggests a docs-only or typo change, but code files changed: "
+                    + ", ".join(changed_code[:4]) + ".", locations)
     ghosts = []
     path_ext = r"(?:py|js|jsx|ts|tsx|go|rs|java|rb|php|sql|ya?ml|json|toml)"
     action_path = re.compile(
@@ -237,7 +255,7 @@ def check_claims(claims, files, items):
         if not any(p == token or p.endswith("/" + token) or token.endswith("/" + p) for p in paths):
             ghosts.append(token)
     if ghosts:
-        findings.append("Summary names files that were not changed: " + ", ".join(sorted(ghosts)[:5]) + ".")
+        add_finding("Summary names files that were not changed: " + ", ".join(sorted(ghosts)[:5]) + ".")
     for item in items:
         if item["score"] >= 20 and not mentioned(item["path"]):
             item["reasons"].append("not mentioned in the change summary")
@@ -248,7 +266,7 @@ def check_claims(claims, files, items):
 
 
 def analyze(diff_text, coverage=None, claims=None):
-    items, folded, quiet = [], [], 0
+    items, folded, quiet, claim_evidence = [], [], 0, []
     for f in parse_diff(diff_text):
         path = f["path"]
         if NOISE_RE.search(path):
@@ -281,13 +299,29 @@ def analyze(diff_text, coverage=None, claims=None):
             else:
                 quiet += 1
     items.sort(key=lambda i: (-i["rank"], i["path"], i["line"]))
-    findings = check_claims(claims, parse_diff(diff_text), items) if claims and claims.strip() else []
+    findings = check_claims(claims, parse_diff(diff_text), items, claim_evidence) if claims and claims.strip() else []
     return {"items": items, "folded": folded, "unflagged_hunks": quiet, "claim_findings": findings,
-            "claims_checked": bool(claims and claims.strip())}
+            "claim_evidence": claim_evidence, "claims_checked": bool(claims and claims.strip())}
 
 
 def level_of(score):
     return "HIGH" if score >= 40 else "MEDIUM" if score >= 20 else "LOW"
+
+
+def summary_line(result):
+    items = result["items"]
+    high = sum(item["score"] >= 40 for item in items)
+    contradicted = len(result.get("claim_findings", []))
+    omitted = sum(item["score"] >= 20 and "not mentioned in the change summary" in item["reasons"]
+                  for item in items)
+    return (f"{high} high-risk item{'s' if high != 1 else ''}, "
+            f"{contradicted} summary claim{'s' if contradicted != 1 else ''} contradicted, "
+            f"{omitted} risky change{'s' if omitted != 1 else ''} not mentioned in the summary")
+
+
+def unmentioned_items(result):
+    return [item for item in result["items"]
+            if item["score"] >= 20 and "not mentioned in the change summary" in item["reasons"]][:5]
 
 
 COLORS = {"HIGH": "\033[1;31m", "MEDIUM": "\033[1;33m", "LOW": "\033[2m"}
@@ -312,6 +346,7 @@ def render_html(result, has_coverage=False):
     items = result["items"]
     body = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
             "<title>ReadFirst report</title><style>" + css + "</style><h1>ReadFirst</h1>"
+            f"<p class=summary>{html.escape(summary_line(result))}</p>"
             f"<p class=summary>{html.escape(report_header(items, len(items)))}</p>"]
     if not items:
         body.append("<p>No rules matched. This does not mean the change is safe.</p>")
@@ -327,16 +362,25 @@ def render_html(result, has_coverage=False):
         foot.append("Folded: " + ", ".join(result["folded"]))
     if not has_coverage:
         foot.append("No coverage report given, so untested code was not checked.")
+    omitted = unmentioned_items(result) if result.get("claims_checked") else []
+    if omitted:
+        body.append("<div class=c><b>Not mentioned in the summary</b><ul>" + "".join(
+            f"<li><code>{html.escape(i['path'] + (f':{i["line"]}' if i['line'] else ''))}</code> "
+            f"(score {i['score']}): {html.escape('; '.join(i['reasons']))}</li>" for i in omitted)
+                    + "</ul></div>")
     if result.get("claim_findings"):
+        evidence = result.get("claim_evidence", [])
         body.append("<div class=c><b>Summary vs. the actual change</b><ul>" + "".join(
-            f"<li>{html.escape(f)}</li>" for f in result["claim_findings"]) + "</ul></div>")
+            f"<li>{html.escape(f)}<br><small>Evidence: "
+            f"{html.escape('; '.join(evidence[n]['evidence']) if n < len(evidence) else 'not checkable')}</small></li>"
+            for n, f in enumerate(result["claim_findings"])) + "</ul></div>")
     body.append("<p><small>" + html.escape(" ".join(foot)) + "</small></p>")
     return "".join(body)
 
 
 def render(result, markdown=False, top=15, has_coverage=False, color=False):
     items = result["items"]
-    out = ["# ReadFirst report" if markdown else "ReadFirst",
+    out = [summary_line(result), "", "# ReadFirst report" if markdown else "ReadFirst",
            report_header(items, top), ""]
     if not items:
         out.append("No rules matched. This does NOT mean the change is safe.")
@@ -360,13 +404,25 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False):
     out.append("")
     if result.get("claim_findings"):
         out.append("Summary vs. the actual change:")
-        out.extend(f"   ! {f}" for f in result["claim_findings"])
+        evidence = result.get("claim_evidence", [])
+        for n, finding in enumerate(result["claim_findings"]):
+            out.append(f"   ! {finding}")
+            proof = evidence[n]["evidence"] if n < len(evidence) else ["not checkable"]
+            out.append("      Evidence: " + "; ".join(proof))
         out.append("")
     elif result.get("claims_checked"):
         out.append("Summary vs. the actual change: nothing contradicted.")
         out.append("")
     if len(items) > top:
         out.append(f"{len(items) - top} more flagged parts not shown (use --top).")
+    omitted = unmentioned_items(result) if result.get("claims_checked") else []
+    if omitted:
+        out.extend(["", "Not mentioned in the summary"])
+        for item in omitted:
+            where = item["path"] + (f":{item['line']}" if item["line"] else "")
+            details = "; ".join(reason for reason in item["reasons"]
+                                if reason != "not mentioned in the change summary")
+            out.append(f"   - {where} (score {item['score']}): {details}")
     out.append(f"{result['unflagged_hunks']} other hunks matched no rule.")
     if result["folded"]:
         out.append("Folded as generated or lock files: " + ", ".join(result["folded"]))
@@ -442,6 +498,9 @@ def main(argv=None):
     if args.json:
         payload = dict(result)
         payload["header"] = report_header(result["items"], len(result["items"]))
+        payload["summary"] = summary_line(result)
+        if result["claims_checked"]:
+            payload["not_mentioned_in_summary"] = unmentioned_items(result)
         print(json.dumps(payload, indent=2))
     else:
         color = sys.stdout.isatty() and not args.markdown and "NO_COLOR" not in os.environ

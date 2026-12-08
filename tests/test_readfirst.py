@@ -124,7 +124,43 @@ class OutputTests(unittest.TestCase):
                 rf.main(["--patch", patch_path, "--json"])
         payload = json.loads(output.getvalue())
         self.assertEqual(payload["header"], "Read this first (about 1 minute; estimate)")
+        self.assertIn("high-risk item", payload["summary"])
         self.assertEqual(payload["items"][0]["preview"], item["preview"])
+
+    def test_summary_line_evidence_and_five_unmentioned_items(self):
+        import contextlib
+        import io
+        import json
+        patch = "".join(
+            diff(f"module{i}.py", added=[f'API_KEY = "abcdefgh123456{i}"'])
+            for i in range(6))
+        result = rf.analyze(patch, claims="Fix typo in README")
+        text = rf.render(result)
+        markdown = rf.render(result, markdown=True)
+        page = rf.render_html(result)
+
+        self.assertTrue(text.startswith("6 high-risk items, 1 summary claim contradicted, "
+                                        "6 risky changes not mentioned in the summary"))
+        self.assertEqual(text.count("(score 50)"), 5)
+        self.assertIn("Not mentioned in the summary", text)
+        self.assertIn("Evidence: module0.py:1", text)
+        self.assertIn("Not mentioned in the summary", markdown)
+        self.assertIn("Evidence: module0.py:1", page)
+        self.assertEqual(len(result["claim_evidence"][0]["evidence"]), 4)
+
+        with tempfile.TemporaryDirectory() as d:
+            patch_path, claims_path = os.path.join(d, "change.diff"), os.path.join(d, "claims.txt")
+            with open(patch_path, "w", encoding="utf-8") as fh:
+                fh.write(patch)
+            with open(claims_path, "w", encoding="utf-8") as fh:
+                fh.write("Fix typo in README")
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                rf.main(["--patch", patch_path, "--claims", claims_path, "--json"])
+        payload = json.loads(output.getvalue())
+        self.assertEqual(len(payload["not_mentioned_in_summary"]), 5)
+        self.assertEqual(payload["claim_evidence"][0]["evidence"], ["module0.py:1", "module1.py:1",
+                                                                      "module2.py:1", "module3.py:1"])
 
     def test_report_header_uses_singular_for_one_and_plural_for_more(self):
         one = rf.report_header([{"changed_lines": 1}])
@@ -191,6 +227,7 @@ class ClaimTests(unittest.TestCase):
     def test_no_claims_means_no_section(self):
         r = rf.analyze(diff("a.py", added=["x=1"]))
         self.assertFalse(r["claims_checked"])
+        self.assertNotIn("Not mentioned in the summary", rf.render(r))
 
 
 if __name__ == "__main__":

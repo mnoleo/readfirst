@@ -1,6 +1,6 @@
 # ReadFirst
 
-AI wrote a big change. ReadFirst checks whether the summary matches what really changed, flags security risks and removed test checks, then ranks hunks so a human knows what to review first.
+ReadFirst ranks which parts of a code change to review first, and checks whether the author's or AI agent's summary matches what the change really did.
 
 ### Real run: [pallets/click commit bc32a92](https://github.com/pallets/click/commit/bc32a92cd2ae77afb2352f79ebdf00997f35d333)
 
