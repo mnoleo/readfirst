@@ -183,6 +183,90 @@ class OutputTests(unittest.TestCase):
         self.assertIn("#f87171", svg)
         self.assertIn("#4ade80", svg)
 
+    def test_github_annotations_and_sarif_export(self):
+        import contextlib
+        import io
+        import json
+
+        patch_text = diff("src/auth.py", removed=["@login_required"], added=["@public"])
+        with tempfile.TemporaryDirectory() as d:
+            patch_path, sarif_path = os.path.join(d, "change.diff"), os.path.join(d, "report.sarif")
+            with open(patch_path, "w", encoding="utf-8") as fh:
+                fh.write(patch_text)
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                self.assertEqual(rf.main(["--patch", patch_path, "--format", "github"]), 0)
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(rf.main(["--patch", patch_path, "--sarif", sarif_path]), 0)
+            with open(sarif_path, encoding="utf-8") as fh:
+                sarif = json.load(fh)
+
+        self.assertIn("::error file=src/auth.py,line=1,title=ReadFirst HIGH::", output.getvalue())
+        self.assertEqual(sarif["version"], "2.1.0")
+        self.assertEqual(sarif["runs"][0]["tool"]["driver"]["name"], "ReadFirst")
+        result = sarif["runs"][0]["results"][0]
+        self.assertEqual(result["level"], "error")
+        self.assertEqual(result["locations"][0]["physicalLocation"]["artifactLocation"]["uri"], "src/auth.py")
+        self.assertEqual(result["locations"][0]["physicalLocation"]["region"]["startLine"], 1)
+
+
+class ConfigTests(unittest.TestCase):
+    def load_config(self, source):
+        with tempfile.NamedTemporaryFile("w", encoding="utf-8", delete=False) as fh:
+            fh.write(source)
+            path = fh.name
+        try:
+            return rf.load_config(path, required=True)
+        finally:
+            os.unlink(path)
+
+    def test_ignore_paths_sensitive_paths_and_rule_weights(self):
+        config = self.load_config(
+            '{"ignore_paths":["ignored/**"],"sensitive_paths":["^src/critical/"],'
+            '"rule_weights":{"possible hard-coded secret":7,"configured sensitive path":48}}')
+        secret = diff("src/critical/keys.py", added=['API_KEY = "abcdefgh123456"'])
+        result = rf.analyze(secret, config=config)
+        self.assertEqual(result["items"][0]["score"], 55)
+        self.assertIn("configured sensitive path", result["items"][0]["reasons"])
+
+        ignored = rf.analyze(diff("ignored/keys.py", added=['API_KEY = "abcdefgh123456"']),
+                             claims="Updated ignored/keys.py", config=config)
+        self.assertEqual(ignored["items"], [])
+        self.assertEqual(ignored["ignored_paths"], ["ignored/keys.py"])
+        self.assertFalse(any("names files" in finding for finding in ignored["claim_findings"]))
+
+    def test_inline_suppression_only_suppresses_its_hunk(self):
+        patch = (diff("app.py", added=['API_KEY = "abcdefgh123456"', "# readfirst: ignore"]) +
+                 diff("other.py", added=['API_KEY = "abcdefgh123456"']))
+        result = rf.analyze(patch)
+        self.assertEqual(result["suppressed_hunks"], 1)
+        self.assertEqual([item["path"] for item in result["items"]], ["other.py"])
+
+    def test_config_validation_reports_unknown_and_invalid_values(self):
+        for content, message in (
+                ('{"unknown": []}', "unknown config key"),
+                ('{"sensitive_paths":["["]}', "invalid sensitive_paths pattern"),
+                ('{"rule_weights":{"possible hard-coded secret":true}}', "integer from 0 to 100")):
+            with self.subTest(content=content):
+                with self.assertRaisesRegex(ValueError, message):
+                    self.load_config(content)
+
+    def test_cli_prints_a_clear_config_error(self):
+        import contextlib
+        import io
+
+        with tempfile.TemporaryDirectory() as d:
+            patch_path, config_path = os.path.join(d, "change.diff"), os.path.join(d, "config.json")
+            with open(patch_path, "w", encoding="utf-8") as fh:
+                fh.write(diff("app.py", added=["x = 1"]))
+            with open(config_path, "w", encoding="utf-8") as fh:
+                fh.write('{"invalid": true}')
+            errors = io.StringIO()
+            with contextlib.redirect_stderr(errors):
+                code = rf.main(["--patch", patch_path, "--config", config_path])
+        self.assertEqual(code, 2)
+        self.assertIn("unknown config key", errors.getvalue())
+
     def test_summary_line_evidence_and_five_unmentioned_items(self):
         import contextlib
         import io

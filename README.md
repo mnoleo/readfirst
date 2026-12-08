@@ -36,9 +36,33 @@ Use `actions/checkout@v4` with `fetch-depth: 0`, then `mnoleo/readfirst@main`. T
 
 Release tags will be added after the first public release.
 
+To post or update one sticky pull request comment, set `comment: true` on the action. Its comment is identified by a hidden marker and updated on later pushes. The workflow must grant `pull-requests: write`:
+
+```yaml
+permissions:
+  contents: read
+  pull-requests: write
+```
+
 ## What it flags
 
 Removed assertions, skipped tests, deleted test files, removed permission checks, possible hard-coded secrets, destructive SQL, disabled TLS verification, swallowed exceptions, shell/eval, auth/payment paths, migrations, CI/deploy files, dependency manifests, and changed lines not covered by tests. Lock files, minified/vendored/dist files and snapshots are folded away.
+
+## Optional reports and configuration
+
+`readfirst --format github` prints workflow annotations for flagged items. `readfirst --sarif report.sarif` writes SARIF 2.1.0; uploading it to GitHub code scanning may require GitHub Advanced Security on private repositories, depending on the plan.
+
+ReadFirst loads `.readfirst.json` from the repository root when present; `--config FILE` selects a different file. It accepts `ignore_paths` glob patterns, `sensitive_paths` regular expressions, and `rule_weights` overrides keyed by exact rule label. Weights must be integers from 0 to 100. Invalid JSON, keys, patterns, or values are reported as errors. For example:
+
+```json
+{
+  "ignore_paths": ["generated/**"],
+  "sensitive_paths": ["^src/billing/"],
+  "rule_weights": {"possible hard-coded secret": 40}
+}
+```
+
+An added line containing `readfirst: ignore` suppresses findings for its entire hunk.
 
 ## Benchmark
 

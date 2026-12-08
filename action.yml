@@ -9,18 +9,48 @@ inputs:
     description: "Fail the check if anything at this level is flagged: high, medium, or empty for never"
     required: false
     default: ""
+  comment:
+    description: "Create or update one sticky pull request comment with the Markdown report"
+    required: false
+    default: "false"
 runs:
   using: composite
   steps:
-    - shell: bash
+    - id: report
+      shell: bash
       env:
         RF_COV: ${{ inputs.coverage }}
         RF_FAIL: ${{ inputs.fail-on }}
         RF_BASE: origin/${{ github.base_ref }}
+        RF_REPORT: ${{ runner.temp }}/readfirst-report.md
       run: |
         args=(--base "$RF_BASE" --markdown)
         [ -n "$RF_COV" ] && args+=(--coverage "$RF_COV")
         [ -n "$RF_FAIL" ] && args+=(--fail-on "$RF_FAIL")
         set +e
-        python3 "${{ github.action_path }}/readfirst.py" "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
-        exit "${PIPESTATUS[0]}"
+        python3 "${{ github.action_path }}/readfirst.py" "${args[@]}" > "$RF_REPORT"
+        status=$?
+        set -e
+        cat "$RF_REPORT" | tee -a "$GITHUB_STEP_SUMMARY"
+        echo "exit-code=$status" >> "$GITHUB_OUTPUT"
+        exit "$status"
+    - name: Update sticky pull request report
+      if: ${{ always() && inputs.comment == 'true' }}
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        RF_REPORT: ${{ runner.temp }}/readfirst-report.md
+        RF_PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        if [ -z "$RF_PR_NUMBER" ]; then
+          echo "readfirst: comment=true requires a pull_request event." >&2
+          exit 2
+        fi
+        if [ ! -s "$RF_REPORT" ]; then
+          echo "readfirst: Markdown report is missing; cannot post a comment." >&2
+          exit 2
+        fi
+        python3 "${{ github.action_path }}/post_comment.py" \
+          --repository "$GITHUB_REPOSITORY" \
+          --pull-request "$RF_PR_NUMBER" \
+          --body-file "$RF_REPORT"

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """ReadFirst: show which parts of a code change to review first."""
 import argparse
+import fnmatch
 import html
 import json
 import os
@@ -45,6 +46,68 @@ RULES = [
     (20, "permission or access check removed", None, None,
      r"(?i)\b(is_admin|has_permission|authorize|require_auth|login_required|verify_token|check_access)\w*"),
 ]
+
+RULE_WEIGHT_NAMES = {rule[1] for rule in RULES} | {
+    "dependency or package settings changed",
+    "whole test file deleted",
+    "test checks removed",
+    "existing test checks rewritten",
+    "test skipped or narrowed",
+    "file is not in the coverage report",
+    "tests never ran",
+    "configured sensitive path",
+}
+
+
+def empty_config():
+    return {"ignore_paths": [], "sensitive_paths": [], "rule_weights": {}}
+
+
+def load_config(path, required=False):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except FileNotFoundError:
+        if required:
+            raise ValueError(f"config file not found: {path}")
+        return empty_config()
+    except json.JSONDecodeError as err:
+        raise ValueError(f"{path}: invalid JSON at line {err.lineno}, column {err.colno}") from err
+    if not isinstance(data, dict):
+        raise ValueError(f"{path}: config must be a JSON object")
+    unknown = sorted(set(data) - {"ignore_paths", "sensitive_paths", "rule_weights"})
+    if unknown:
+        raise ValueError(f"{path}: unknown config key(s): {', '.join(unknown)}")
+    config = empty_config()
+    for key in ("ignore_paths", "sensitive_paths"):
+        values = data.get(key, [])
+        if not isinstance(values, list) or any(not isinstance(value, str) or not value for value in values):
+            raise ValueError(f"{path}: {key} must be a list of non-empty strings")
+        config[key] = [value.replace("\\", "/") for value in values]
+    for pattern in config["sensitive_paths"]:
+        try:
+            re.compile(pattern, re.IGNORECASE)
+        except re.error as err:
+            raise ValueError(f"{path}: invalid sensitive_paths pattern {pattern!r}: {err}") from err
+    weights = data.get("rule_weights", {})
+    if not isinstance(weights, dict):
+        raise ValueError(f"{path}: rule_weights must be an object")
+    for name, value in weights.items():
+        if name not in RULE_WEIGHT_NAMES:
+            raise ValueError(f"{path}: unknown rule weight {name!r}")
+        if isinstance(value, bool) or not isinstance(value, int) or not 0 <= value <= 100:
+            raise ValueError(f"{path}: weight for {name!r} must be an integer from 0 to 100")
+    config["rule_weights"] = weights
+    return config
+
+
+def is_ignored_path(path, config):
+    path = path.replace("\\", "/")
+    return any(fnmatch.fnmatchcase(path, pattern) for pattern in config["ignore_paths"])
+
+
+def rule_weight(name, default, config):
+    return config["rule_weights"].get(name, default)
 
 
 def parse_diff(text):
@@ -152,7 +215,8 @@ def match_coverage(coverage, path):
     return coverage[hits[0]] if len(hits) == 1 else None
 
 
-def score_hunk(path, hunk, coverage):
+def score_hunk(path, hunk, coverage, config=None):
+    config = config or empty_config()
     added = [t for _, t in hunk["added"]]
     reasons = []
     is_test = bool(TEST_RE.search(path))
@@ -162,31 +226,41 @@ def score_hunk(path, hunk, coverage):
         lost = sum(bool(ASSERT_RE.search(t)) for t in hunk["removed"])
         gained = sum(bool(ASSERT_RE.search(t)) for t in added)
         if lost > gained:
-            reasons.append((45, f"test checks removed ({lost} removed, {gained} added)"))
+            points = rule_weight("test checks removed", 45, config)
+            reasons.append((points, f"test checks removed ({lost} removed, {gained} added)"))
         elif lost:
-            reasons.append((20, "existing test checks rewritten"))
+            points = rule_weight("existing test checks rewritten", 20, config)
+            reasons.append((points, "existing test checks rewritten"))
         if any(SKIP_RE.search(t) for t in added):
-            reasons.append((45, "test skipped or narrowed"))
+            points = rule_weight("test skipped or narrowed", 45, config)
+            reasons.append((points, "test skipped or narrowed"))
     else:
         for points, why, path_re, add_re, del_re in RULES:
             if ((path_re and re.search(path_re, path))
                     or (add_re and any(re.search(add_re, t) for t in added))
                     or (del_re and any(re.search(del_re, t) for t in hunk["removed"])
                         and not any(re.search(del_re, t) for t in added))):
-                reasons.append((points, why))
+                reasons.append((rule_weight(why, points, config), why))
+        if any(re.search(pattern, path, re.IGNORECASE) for pattern in config["sensitive_paths"]):
+            points = rule_weight("configured sensitive path", 25, config)
+            reasons.append((points, "configured sensitive path"))
         if MANIFEST_RE.search(path) and added:
-            reasons.append((20, "dependency or package settings changed"))
+            points = rule_weight("dependency or package settings changed", 20, config)
+            reasons.append((points, "dependency or package settings changed"))
         if coverage is not None and CODE_RE.search(path):
             data = match_coverage(coverage, path)
             if data is None:
                 if added:
-                    reasons.append((15, "file is not in the coverage report"))
+                    points = rule_weight("file is not in the coverage report", 15, config)
+                    reasons.append((points, "file is not in the coverage report"))
             else:
                 missed = [n for n, _ in hunk["added"] if n in data[1]]
                 measured = [n for n, _ in hunk["added"] if n in data[0] or n in data[1]]
                 if missed:
                     share = len(missed) / len(measured)
-                    reasons.append((20 + round(20 * share),
+                    default = 20 + round(20 * share)
+                    points = rule_weight("tests never ran", default, config)
+                    reasons.append((points,
                                     f"tests never ran {len(missed)} of {len(measured)} new measured lines"))
     score = sum(p for p, _ in reasons)
     return score, [why for _, why in sorted(reasons, key=lambda r: -r[0])]
@@ -204,14 +278,17 @@ def size_signal(hunk):
 
 
 
-def check_claims(claims, files, items, evidence=None):
+def check_claims(claims, files, items, evidence=None, config=None):
     """Compare what the author said they did with what the diff did. Returns a list of findings."""
+    config = config or empty_config()
     text = claims.lower()
     findings = []
-    real = [f for f in files if not NOISE_RE.search(f["path"])]
-    paths = [f["path"] for f in real]
-    changed_tests = [p for p in paths if TEST_RE.search(p)]
-    changed_code = [p for p in paths if CODE_RE.search(p) and not TEST_RE.search(p)]
+    all_real = [f for f in files if not NOISE_RE.search(f["path"])]
+    real = [f for f in all_real if not is_ignored_path(f["path"], config)]
+    paths = [f["path"] for f in all_real]
+    check_paths = [f["path"] for f in real]
+    changed_tests = [p for p in check_paths if TEST_RE.search(p)]
+    changed_code = [p for p in check_paths if CODE_RE.search(p) and not TEST_RE.search(p)]
 
     def mentioned(path):
         base = path.rsplit("/", 1)[-1].lower()
@@ -267,17 +344,22 @@ def check_claims(claims, files, items, evidence=None):
     return findings
 
 
-def analyze(diff_text, coverage=None, claims=None):
-    items, folded, quiet, claim_evidence = [], [], 0, []
+def analyze(diff_text, coverage=None, claims=None, config=None):
+    config = config or empty_config()
+    items, folded, quiet, claim_evidence, ignored, suppressed = [], [], 0, [], [], 0
     for f in parse_diff(diff_text):
         path = f["path"]
+        if is_ignored_path(path, config):
+            ignored.append(path)
+            continue
         if NOISE_RE.search(path):
             folded.append(path)
             continue
         if f["deleted"] and TEST_RE.search(path):
             changed = [line for h in f["hunks"] for line in h["changed"]]
             changed_lines = sum(len(h["added"]) + len(h["removed"]) for h in f["hunks"])
-            items.append({"path": path, "line": 0, "score": 60, "rank": 60,
+            deleted_score = rule_weight("whole test file deleted", 60, config)
+            items.append({"path": path, "line": 0, "score": deleted_score, "rank": deleted_score,
                           "reasons": ["whole test file deleted"], "preview": preview_lines(changed),
                           "changed_lines": changed_lines})
             continue
@@ -287,7 +369,10 @@ def analyze(diff_text, coverage=None, claims=None):
                           "preview": [], "changed_lines": 0})
             continue
         for h in f["hunks"]:
-            score, reasons = score_hunk(path, h, coverage)
+            if any("readfirst: ignore" in text.lower() for _, text in h["added"]):
+                suppressed += 1
+                continue
+            score, reasons = score_hunk(path, h, coverage, config)
             extra, size = size_signal(h)
             if DOC_RE.search(path) and not MANIFEST_RE.search(path):
                 extra = 0
@@ -301,9 +386,15 @@ def analyze(diff_text, coverage=None, claims=None):
             else:
                 quiet += 1
     items.sort(key=lambda i: (-i["rank"], i["path"], i["line"]))
-    findings = check_claims(claims, parse_diff(diff_text), items, claim_evidence) if claims and claims.strip() else []
-    return {"items": items, "folded": folded, "unflagged_hunks": quiet, "claim_findings": findings,
-            "claim_evidence": claim_evidence, "claims_checked": bool(claims and claims.strip())}
+    findings = check_claims(claims, parse_diff(diff_text), items, claim_evidence, config) \
+        if claims and claims.strip() else []
+    result = {"items": items, "folded": folded, "unflagged_hunks": quiet, "claim_findings": findings,
+              "claim_evidence": claim_evidence, "claims_checked": bool(claims and claims.strip())}
+    if ignored:
+        result["ignored_paths"] = ignored
+    if suppressed:
+        result["suppressed_hunks"] = suppressed
+    return result
 
 
 def level_of(score):
@@ -431,6 +522,10 @@ def render_html(result, has_coverage=False):
         foot.append("Folded: " + ", ".join(result["folded"]))
     if not has_coverage:
         foot.append("No coverage report given, so untested code was not checked.")
+    if result.get("ignored_paths"):
+        foot.append("Ignored by config: " + ", ".join(result["ignored_paths"]))
+    if result.get("suppressed_hunks"):
+        foot.append(f"{result['suppressed_hunks']} hunk(s) suppressed by readfirst: ignore.")
     omitted = unmentioned_items(result) if result.get("claims_checked") else []
     if omitted:
         body.append("<div class=c><b>Not mentioned in the summary</b><ul>" + "".join(
@@ -497,6 +592,10 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False, widt
     out.append(f"{result['unflagged_hunks']} other hunks matched no rule.")
     if result["folded"]:
         out.append("Folded as generated or lock files: " + ", ".join(result["folded"]))
+    if result.get("ignored_paths"):
+        out.append("Ignored by config: " + ", ".join(result["ignored_paths"]))
+    if result.get("suppressed_hunks"):
+        out.append(f"{result['suppressed_hunks']} hunk(s) suppressed by readfirst: ignore.")
     if not has_coverage:
         out.append("No coverage report given, so untested code was not checked (use --coverage).")
     out.extend(["", "End of ReadFirst report"])
@@ -552,6 +651,56 @@ def git(*args):
     return proc.stdout
 
 
+def github_escape(value, property_value=False):
+    escaped = value.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    if property_value:
+        escaped = escaped.replace(":", "%3A").replace(",", "%2C")
+    return escaped
+
+
+def render_github(result):
+    lines = []
+    for item in result["items"]:
+        level = level_of(item["score"])
+        command = "error" if level == "HIGH" else "warning"
+        path = item["path"].replace("\\", "/")
+        properties = [f"file={github_escape(path, True)}",
+                      f"title={github_escape('ReadFirst ' + level, True)}"]
+        if item["line"] > 0:
+            properties.insert(1, f"line={item['line']}")
+        message = f"[{level}] " + "; ".join(item["reasons"])
+        lines.append(f"::{command} {','.join(properties)}::{github_escape(message)}")
+    return "\n".join(lines) + ("\n" if lines else "")
+
+
+def sarif_rule_id(reason):
+    label = reason.split(" (", 1)[0].lower()
+    return re.sub(r"[^a-z0-9]+", "-", label).strip("-") or "readfirst-finding"
+
+
+def render_sarif(result):
+    rules, seen, findings = [], set(), []
+    levels = {"HIGH": "error", "MEDIUM": "warning", "LOW": "note"}
+    for item in result["items"]:
+        for reason in item["reasons"]:
+            rule_id = sarif_rule_id(reason)
+            if rule_id not in seen:
+                seen.add(rule_id)
+                rules.append({"id": rule_id, "name": reason,
+                              "shortDescription": {"text": reason.split(" (", 1)[0]}})
+            location = {"physicalLocation": {
+                "artifactLocation": {"uri": item["path"].replace("\\", "/")},
+            }}
+            if item["line"] > 0:
+                location["physicalLocation"]["region"] = {"startLine": item["line"]}
+            findings.append({"ruleId": rule_id, "level": levels[level_of(item["score"])],
+                             "message": {"text": reason}, "locations": [location],
+                             "properties": {"score": item["score"]}})
+    return {"$schema": "https://json.schemastore.org/sarif-2.1.0.json", "version": "2.1.0",
+            "runs": [{"tool": {"driver": {"name": "ReadFirst", "version": __version__, "rules": rules}},
+                      "results": findings}]}
+
+
 def collect_diff(base):
     """Diff of the working tree (including new untracked files) against base."""
     root = git("rev-parse", "--show-toplevel").strip()
@@ -570,19 +719,34 @@ def main(argv=None):
     ap.add_argument("--base", default="HEAD", help="compare against this branch or commit")
     ap.add_argument("--patch", help="read a diff file instead of asking git ('-' for stdin)")
     ap.add_argument("--coverage", help="coverage.py JSON, LCOV or Cobertura XML report")
+    ap.add_argument("--config", metavar="FILE", help="config JSON (default: repo-root .readfirst.json if present)")
     ap.add_argument("--markdown", action="store_true", help="output Markdown")
     ap.add_argument("--json", action="store_true", help="output JSON")
+    ap.add_argument("--format", choices=["text", "github"], default="text",
+                    help="primary output format (default: text)")
     ap.add_argument("--claims", metavar="FILE", help="the author's or agent's summary of the change (file or '-'); "
                     "checked against the diff. With --base, commit messages are used automatically")
     ap.add_argument("--html", metavar="FILE", help="also write a standalone HTML report to FILE")
     ap.add_argument("--svg", metavar="FILE", help="also write a standalone terminal-style SVG report to FILE")
+    ap.add_argument("--sarif", metavar="FILE", help="write a SARIF 2.1.0 report to FILE")
     ap.add_argument("--color", choices=["auto", "always", "never"], default="auto",
                     help="color output mode (default: auto; NO_COLOR disables auto color)")
     ap.add_argument("--fail-on", choices=["high", "medium"], help="exit 1 if anything at this level or above is flagged")
     ap.add_argument("--top", type=int, default=15, help="how many items to show")
     ap.add_argument("--version", action="version", version=__version__)
     args = ap.parse_args(argv)
+    if args.format == "github" and (args.json or args.markdown):
+        ap.error("--format github cannot be combined with --json or --markdown")
     try:
+        if args.config:
+            config_path = os.path.abspath(args.config)
+        else:
+            try:
+                root = git("rev-parse", "--show-toplevel").strip()
+            except RuntimeError:
+                root = os.getcwd()
+            config_path = os.path.join(root, ".readfirst.json")
+        config = load_config(config_path, required=bool(args.config))
         coverage = None
         if args.coverage:
             coverage = load_coverage(os.path.abspath(args.coverage))
@@ -607,7 +771,7 @@ def main(argv=None):
     if not text.strip():
         print("No changes found.")
         return 0
-    result = analyze(text, coverage, claims)
+    result = analyze(text, coverage, claims, config)
     try:
         if args.html:
             with open(args.html, "w", encoding="utf-8") as fh:
@@ -615,6 +779,10 @@ def main(argv=None):
         if args.svg:
             with open(args.svg, "w", encoding="utf-8") as fh:
                 fh.write(render_svg(result, args.top, coverage is not None))
+        if args.sarif:
+            with open(args.sarif, "w", encoding="utf-8") as fh:
+                json.dump(render_sarif(result), fh, indent=2)
+                fh.write("\n")
     except OSError as err:
         print(f"readfirst: {err}", file=sys.stderr)
         return 2
@@ -624,6 +792,8 @@ def main(argv=None):
         if result["claims_checked"]:
             payload["not_mentioned_in_summary"] = unmentioned_items(result)
         print(json.dumps(payload, indent=2))
+    elif args.format == "github":
+        print(render_github(result), end="")
     else:
         color = (args.color == "always" or
                  (args.color == "auto" and sys.stdout.isatty() and "NO_COLOR" not in os.environ))
