@@ -434,7 +434,7 @@ def render_html(result, has_coverage=False):
     omitted = unmentioned_items(result) if result.get("claims_checked") else []
     if omitted:
         body.append("<div class=c><b>Not mentioned in the summary</b><ul>" + "".join(
-            f"<li><code>{html.escape(i['path'] + (f':{i["line"]}' if i['line'] else ''))}</code> "
+            f"<li><code>{html.escape(i['path'] + (':' + str(i['line']) if i['line'] else ''))}</code> "
             f"(score {i['score']}): {html.escape('; '.join(i['reasons']))}</li>" for i in omitted)
                     + "</ul></div>")
     if result.get("claim_findings"):
