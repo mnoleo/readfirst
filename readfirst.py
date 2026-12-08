@@ -266,6 +266,175 @@ def score_hunk(path, hunk, coverage, config=None):
     return score, [why for _, why in sorted(reasons, key=lambda r: -r[0])]
 
 
+ANALYZER_NAMES = ("ruff", "bandit", "semgrep", "eslint")
+ANALYZER_POINTS = {"HIGH": 40, "MEDIUM": 20, "LOW": 10}
+
+
+def parse_analyzers(value):
+    if value in ("none", "auto"):
+        return value
+    names = value.split(",")
+    if not names or any(name not in ANALYZER_NAMES for name in names) or len(set(names)) != len(names):
+        raise argparse.ArgumentTypeError("use none, auto, or a comma-separated list of ruff, bandit, semgrep, eslint")
+    return tuple(names)
+
+
+def parse_analyzer_output(tool, text):
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError as err:
+        raise RuntimeError(f"{tool} returned invalid JSON: {err}") from err
+    diagnostics = []
+    if tool == "ruff":
+        if not isinstance(data, list) or not all(isinstance(item, dict) for item in data):
+            raise RuntimeError("ruff JSON output must be a list")
+        for finding in data:
+            location = finding.get("location") or {}
+            diagnostics.append((finding.get("filename"), location.get("row"), finding.get("code"),
+                                finding.get("message"), "MEDIUM"))
+    elif tool == "bandit":
+        if not isinstance(data, dict) or not isinstance(data.get("results", []), list):
+            raise RuntimeError("bandit JSON output must contain a results list")
+        for finding in data.get("results", []):
+            severity = str(finding.get("issue_severity", "MEDIUM")).upper()
+            diagnostics.append((finding.get("filename"), finding.get("line_number"), finding.get("test_id"),
+                                finding.get("issue_text"), severity))
+    elif tool == "semgrep":
+        if not isinstance(data, dict) or not isinstance(data.get("results", []), list):
+            raise RuntimeError("semgrep JSON output must contain a results list")
+        for finding in data.get("results", []):
+            extra = finding.get("extra") or {}
+            severity = str(extra.get("severity", "MEDIUM")).upper()
+            diagnostics.append((finding.get("path"), (finding.get("start") or {}).get("line"),
+                                finding.get("check_id"), extra.get("message"), severity))
+    elif tool == "eslint":
+        if not isinstance(data, list) or not all(isinstance(item, dict) for item in data):
+            raise RuntimeError("eslint JSON output must be a list")
+        for file_result in data:
+            for finding in file_result.get("messages", []):
+                severity = "HIGH" if finding.get("severity") == 2 else "MEDIUM"
+                diagnostics.append((file_result.get("filePath"), finding.get("line"),
+                                    finding.get("ruleId") or "parser", finding.get("message"), severity))
+    else:
+        raise ValueError(f"unknown analyzer: {tool}")
+    return diagnostics
+
+
+def analyzer_severity(value):
+    severity = str(value).upper()
+    if severity in ("CRITICAL", "ERROR", "HIGH"):
+        return "HIGH"
+    if severity in ("LOW", "INFO"):
+        return "LOW"
+    return "MEDIUM"
+
+
+def analyzer_path(name, root):
+    if not isinstance(name, str) or not name:
+        return None
+    normalized = name.replace("\\", os.sep).replace("/", os.sep)
+    if os.path.isabs(normalized):
+        try:
+            relative = os.path.relpath(normalized, root)
+        except ValueError:
+            return None
+        if relative == os.pardir or relative.startswith(os.pardir + os.sep):
+            return None
+    else:
+        relative = normalized
+    return os.path.normpath(relative).replace("\\", "/")
+
+
+def add_analyzer_findings(result, diff_text, tool_outputs, root, config=None):
+    config = config or empty_config()
+    files = parse_diff(diff_text)
+    changed_lines = {}
+    for file_info in files:
+        path = file_info["path"].replace("\\", "/")
+        if is_ignored_path(path, config):
+            continue
+        changed_lines[path] = {
+            line for hunk in file_info["hunks"]
+            if not any("readfirst: ignore" in text.lower() for _, text in hunk["added"])
+            for line, _ in hunk["added"]
+        }
+    for tool, output in tool_outputs.items():
+        for path, line, rule_id, message, severity in parse_analyzer_output(tool, output):
+            relative = analyzer_path(path, root)
+            if (relative not in changed_lines or not isinstance(line, int)
+                    or line not in changed_lines[relative]):
+                continue
+            file_info = next(f for f in files if f["path"].replace("\\", "/") == relative)
+            hunk = next(h for h in file_info["hunks"] if any(number == line for number, _ in h["added"]))
+            first_added = hunk["added"][0][0]
+            item = next((candidate for candidate in result["items"]
+                         if candidate["path"].replace("\\", "/") == relative
+                         and candidate["line"] == first_added), None)
+            if item is None:
+                extra, _ = size_signal(hunk)
+                item = {"path": relative, "line": first_added, "score": 0, "rank": extra,
+                        "reasons": [], "preview": preview_lines(hunk["changed"]),
+                        "changed_lines": len(hunk["added"]) + len(hunk["removed"])}
+                result["items"].append(item)
+                result["unflagged_hunks"] = max(0, result["unflagged_hunks"] - 1)
+            severity = analyzer_severity(severity)
+            points = ANALYZER_POINTS[severity]
+            item["reasons"].append(f"{tool} [{rule_id or 'unknown'}]: {message}")
+            item["score"] += points
+            item["rank"] += points
+    result["items"].sort(key=lambda item: (-item["rank"], item["path"], item["line"]))
+
+
+def run_analyzers(result, diff_text, root, selection, config=None):
+    config = config or empty_config()
+    selected = ANALYZER_NAMES if selection == "auto" else selection
+    file_paths = []
+    for file_info in parse_diff(diff_text):
+        if is_ignored_path(file_info["path"], config):
+            continue
+        if not any(hunk["added"] and
+                   not any("readfirst: ignore" in text.lower() for _, text in hunk["added"])
+                   for hunk in file_info["hunks"]):
+            continue
+        path = os.path.abspath(os.path.join(root, file_info["path"]))
+        try:
+            inside_root = os.path.commonpath([root, path]) == root
+        except ValueError:
+            inside_root = False
+        if inside_root and os.path.isfile(path):
+            file_paths.append(path)
+    outputs, missing, notices = {}, [], []
+    commands = {
+        "ruff": lambda exe: [exe, "check", "--output-format", "json", *file_paths],
+        "bandit": lambda exe: [exe, "-f", "json", *file_paths],
+        "semgrep": lambda exe: [exe, "--json", *file_paths],
+        "eslint": lambda exe: [exe, "-f", "json", *file_paths],
+    }
+    for tool in selected:
+        executable = shutil.which(tool)
+        if executable is None:
+            missing.append(tool)
+            continue
+        if not file_paths:
+            notices.append(f"{tool}: no changed files are available on disk")
+            continue
+        try:
+            process = subprocess.run(commands[tool](executable), cwd=root, capture_output=True,
+                                    text=True, encoding="utf-8", errors="replace", timeout=300)
+        except subprocess.TimeoutExpired as err:
+            raise RuntimeError(f"{tool} timed out after 300 seconds") from err
+        if process.returncode not in (0, 1):
+            detail = process.stderr.strip() or f"exit status {process.returncode}"
+            raise RuntimeError(f"{tool} failed: {detail}")
+        outputs[tool] = process.stdout
+    if outputs:
+        add_analyzer_findings(result, diff_text, outputs, root, config)
+    if missing:
+        notices.append("not found on PATH, skipped: " + ", ".join(missing))
+    if notices:
+        result["analyzer_notices"] = notices
+
+
 LOGIC_RE = re.compile(r"^\s*(if|elif|else|for|while|try|except|catch|switch|case|return|raise|throw|def|function|class)\b|&&|\|\||\bnot\b")
 
 
@@ -526,6 +695,7 @@ def render_html(result, has_coverage=False):
         foot.append("Ignored by config: " + ", ".join(result["ignored_paths"]))
     if result.get("suppressed_hunks"):
         foot.append(f"{result['suppressed_hunks']} hunk(s) suppressed by readfirst: ignore.")
+    foot.extend(result.get("analyzer_notices", []))
     omitted = unmentioned_items(result) if result.get("claims_checked") else []
     if omitted:
         body.append("<div class=c><b>Not mentioned in the summary</b><ul>" + "".join(
@@ -596,6 +766,7 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False, widt
         out.append("Ignored by config: " + ", ".join(result["ignored_paths"]))
     if result.get("suppressed_hunks"):
         out.append(f"{result['suppressed_hunks']} hunk(s) suppressed by readfirst: ignore.")
+    out.extend(result.get("analyzer_notices", []))
     if not has_coverage:
         out.append("No coverage report given, so untested code was not checked (use --coverage).")
     out.extend(["", "End of ReadFirst report"])
@@ -670,6 +841,7 @@ def render_github(result):
             properties.insert(1, f"line={item['line']}")
         message = f"[{level}] " + "; ".join(item["reasons"])
         lines.append(f"::{command} {','.join(properties)}::{github_escape(message)}")
+    lines.extend(f"::notice::{github_escape(notice)}" for notice in result.get("analyzer_notices", []))
     return "\n".join(lines) + ("\n" if lines else "")
 
 
@@ -720,6 +892,8 @@ def main(argv=None):
     ap.add_argument("--patch", help="read a diff file instead of asking git ('-' for stdin)")
     ap.add_argument("--coverage", help="coverage.py JSON, LCOV or Cobertura XML report")
     ap.add_argument("--config", metavar="FILE", help="config JSON (default: repo-root .readfirst.json if present)")
+    ap.add_argument("--analyzers", type=parse_analyzers, default="none", metavar="none|auto|TOOLS",
+                    help="optional local analyzers (default: none)")
     ap.add_argument("--markdown", action="store_true", help="output Markdown")
     ap.add_argument("--json", action="store_true", help="output JSON")
     ap.add_argument("--format", choices=["text", "github"], default="text",
@@ -738,13 +912,13 @@ def main(argv=None):
     if args.format == "github" and (args.json or args.markdown):
         ap.error("--format github cannot be combined with --json or --markdown")
     try:
+        try:
+            root = git("rev-parse", "--show-toplevel").strip()
+        except RuntimeError:
+            root = os.getcwd()
         if args.config:
             config_path = os.path.abspath(args.config)
         else:
-            try:
-                root = git("rev-parse", "--show-toplevel").strip()
-            except RuntimeError:
-                root = os.getcwd()
             config_path = os.path.join(root, ".readfirst.json")
         config = load_config(config_path, required=bool(args.config))
         coverage = None
@@ -772,6 +946,12 @@ def main(argv=None):
         print("No changes found.")
         return 0
     result = analyze(text, coverage, claims, config)
+    if args.analyzers != "none":
+        try:
+            run_analyzers(result, text, root, args.analyzers, config)
+        except (OSError, RuntimeError, ValueError) as err:
+            print(f"readfirst: {err}", file=sys.stderr)
+            return 2
     try:
         if args.html:
             with open(args.html, "w", encoding="utf-8") as fh:

@@ -1,0 +1,9 @@
+[
+  {
+    "filePath": "app.js",
+    "messages": [
+      {"ruleId": "no-eval", "severity": 2, "message": "eval can be harmful", "line": 2},
+      {"ruleId": "no-unused-vars", "severity": 1, "message": "Unused variable", "line": 3}
+    ]
+  }
+]

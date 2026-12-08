@@ -1,0 +1,18 @@
+{
+  "results": [
+    {
+      "issue_severity": "HIGH",
+      "test_id": "B602",
+      "issue_text": "subprocess call with shell=True",
+      "filename": "app.py",
+      "line_number": 2
+    },
+    {
+      "issue_severity": "LOW",
+      "test_id": "B101",
+      "issue_text": "assert used",
+      "filename": "app.py",
+      "line_number": 3
+    }
+  ]
+}

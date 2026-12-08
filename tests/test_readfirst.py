@@ -321,6 +321,83 @@ class ConfigTests(unittest.TestCase):
         self.assertTrue(preview[0].endswith("..."))
 
 
+class AnalyzerTests(unittest.TestCase):
+    FIXTURES = os.path.join(os.path.dirname(__file__), "fixtures", "analyzers")
+
+    def fixture(self, name):
+        with open(os.path.join(self.FIXTURES, name + ".json"), encoding="utf-8") as fh:
+            return fh.read()
+
+    def test_saved_analyzer_outputs_add_changed_line_findings(self):
+        patch = diff("app.py", added=["x = 1", "eval('x')"])
+        patch += diff("app.js", added=["const x = 1;", "eval('x');"])
+        result = rf.analyze(patch)
+        original = {item["path"]: (item["score"], item["rank"], len(item["reasons"]))
+                    for item in result["items"]}
+        outputs = {tool: self.fixture(tool) for tool in rf.ANALYZER_NAMES}
+        with tempfile.TemporaryDirectory() as root:
+            rf.add_analyzer_findings(result, patch, outputs, root)
+
+        py_item = next(item for item in result["items"] if item["path"] == "app.py")
+        js_item = next(item for item in result["items"] if item["path"] == "app.js")
+        self.assertEqual(py_item["score"] - original["app.py"][0], 100)
+        self.assertEqual(py_item["rank"] - original["app.py"][1], 100)
+        self.assertEqual(len(py_item["reasons"]) - original["app.py"][2], 3)
+        self.assertTrue(any("ruff [F821]" in reason for reason in py_item["reasons"]))
+        self.assertTrue(any("bandit [B602]" in reason for reason in py_item["reasons"]))
+        self.assertTrue(any("semgrep [python.security.eval]" in reason for reason in py_item["reasons"]))
+        self.assertEqual(js_item["score"] - original["app.js"][0], 40)
+        self.assertIn("eslint [no-eval]: eval can be harmful", js_item["reasons"])
+        self.assertNotIn("F841", " ".join(py_item["reasons"]))
+        self.assertNotIn("no-unused-vars", " ".join(js_item["reasons"]))
+
+    def test_analyzer_respects_ignored_and_suppressed_hunks(self):
+        patch = diff("app.py", added=["eval('x')", "# readfirst: ignore"])
+        result = rf.analyze(patch)
+        rf.add_analyzer_findings(result, patch, {"ruff": self.fixture("ruff")}, os.getcwd())
+        self.assertFalse(any(reason.startswith("ruff ") for item in result["items"] for reason in item["reasons"]))
+
+        config = {"ignore_paths": ["app.py"], "sensitive_paths": [], "rule_weights": {}}
+        patch = diff("app.py", added=["eval('x')"])
+        result = rf.analyze(patch, config=config)
+        rf.add_analyzer_findings(result, patch, {"ruff": self.fixture("ruff")}, os.getcwd(), config)
+        self.assertFalse(any(reason.startswith("ruff ") for item in result["items"] for reason in item["reasons"]))
+
+    def test_analyzer_selector_and_changed_file_command(self):
+        import subprocess
+        from unittest.mock import patch
+
+        self.assertEqual(rf.parse_analyzers("none"), "none")
+        self.assertEqual(rf.parse_analyzers("ruff,eslint"), ("ruff", "eslint"))
+        with self.assertRaises(rf.argparse.ArgumentTypeError):
+            rf.parse_analyzers("ruff,unknown")
+
+        patch_text = diff("app.py", added=["x = 1", "eval('x')"])
+        with tempfile.TemporaryDirectory() as root:
+            with open(os.path.join(root, "app.py"), "w", encoding="utf-8") as fh:
+                fh.write("x = 1\neval('x')\n")
+            with open(os.path.join(root, "untouched.py"), "w", encoding="utf-8") as fh:
+                fh.write("x = 1\n")
+            result = rf.analyze(patch_text)
+            completed = subprocess.CompletedProcess(["ruff"], 0, self.fixture("ruff"), "")
+            with patch.object(rf.shutil, "which", return_value="ruff"), \
+                    patch.object(rf.subprocess, "run", return_value=completed) as run:
+                rf.run_analyzers(result, patch_text, root, ("ruff",))
+            command = run.call_args.args[0]
+            self.assertEqual([os.path.basename(path) for path in command[4:]], ["app.py"])
+            self.assertEqual(run.call_args.kwargs["cwd"], root)
+
+    def test_missing_analyzers_are_reported_in_output(self):
+        from unittest.mock import patch
+
+        patch_text = diff("app.py", added=["x = 1"])
+        result = rf.analyze(patch_text)
+        with patch.object(rf.shutil, "which", return_value=None):
+            rf.run_analyzers(result, patch_text, os.getcwd(), ("ruff",))
+        self.assertIn("not found on PATH, skipped: ruff", result["analyzer_notices"][0])
+        self.assertIn("not found on PATH, skipped: ruff", rf.render(result))
+
+
 class ClaimTests(unittest.TestCase):
     def run_claims(self, claims, *diffs):
         return rf.analyze("".join(diffs), None, claims)

@@ -52,6 +52,8 @@ Removed assertions, skipped tests, deleted test files, removed permission checks
 
 `readfirst --format github` prints workflow annotations for flagged items. `readfirst --sarif report.sarif` writes SARIF 2.1.0; uploading it to GitHub code scanning may require GitHub Advanced Security on private repositories, depending on the plan.
 
+`--analyzers ruff,bandit,semgrep,eslint` optionally runs the named tools already installed on `PATH`; `auto` selects all four, and `none` is the default. ReadFirst does not install them. Findings are kept only when they point to added lines in changed files. Analyzer behavior and any network use are controlled by each external tool and its configuration; analyzer results have not been measured in the benchmark.
+
 ReadFirst loads `.readfirst.json` from the repository root when present; `--config FILE` selects a different file. It accepts `ignore_paths` glob patterns, `sensitive_paths` regular expressions, and `rule_weights` overrides keyed by exact rule label. Weights must be integers from 0 to 100. Invalid JSON, keys, patterns, or values are reported as errors. For example:
 
 ```json
@@ -83,6 +85,7 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 
 - Rules are heuristics; expect false positives and misses. A low rank is not a safety guarantee.
 - The SZZ-style benchmark is approximate, covers three Python and three JS/TS projects, and measures ranking only—not coverage or summary checks.
+- Optional analyzer results have not been benchmarked; they depend on the installed tool versions and configurations.
 - Coverage input has only been tested with small hand-made examples, not broadly across real projects.
 - The summary check is keyword-based and can raise false alarms or miss claims. Its false alarm rate has not been re-measured on real data since the last fix.
 

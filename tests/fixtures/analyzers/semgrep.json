@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "check_id": "python.security.eval",
+      "path": "app.py",
+      "start": {"line": 2},
+      "extra": {"message": "Use of eval", "severity": "ERROR"}
+    },
+    {
+      "check_id": "python.style.unused",
+      "path": "app.py",
+      "start": {"line": 3},
+      "extra": {"message": "Unused expression", "severity": "WARNING"}
+    }
+  ]
+}
