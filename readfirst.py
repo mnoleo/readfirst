@@ -5,8 +5,10 @@ import html
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
+import unicodedata
 import xml.etree.ElementTree as ET
 
 __version__ = "0.4.0"
@@ -324,7 +326,73 @@ def unmentioned_items(result):
             if item["score"] >= 20 and "not mentioned in the change summary" in item["reasons"]][:5]
 
 
-COLORS = {"HIGH": "\033[1;31m", "MEDIUM": "\033[1;33m", "LOW": "\033[2m"}
+COLORS = {"HIGH": "\033[1;31m", "MEDIUM": "\033[1;33m", "LOW": "\033[90m"}
+DIM = "\033[2m"
+RED = "\033[31m"
+GREEN = "\033[32m"
+RESET = "\033[0m"
+ANSI_RE = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
+
+
+def enable_windows_vt(stream):
+    """Enable ANSI processing on Windows consoles that support virtual terminal mode."""
+    if os.name != "nt" or not stream.isatty():
+        return True
+    import ctypes
+    from ctypes import wintypes
+
+    kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+    kernel32.GetStdHandle.argtypes = [wintypes.DWORD]
+    kernel32.GetStdHandle.restype = wintypes.HANDLE
+    kernel32.GetConsoleMode.argtypes = [wintypes.HANDLE, ctypes.POINTER(wintypes.DWORD)]
+    kernel32.GetConsoleMode.restype = wintypes.BOOL
+    kernel32.SetConsoleMode.argtypes = [wintypes.HANDLE, wintypes.DWORD]
+    kernel32.SetConsoleMode.restype = wintypes.BOOL
+    handle = kernel32.GetStdHandle(wintypes.DWORD(0xFFFFFFF5))
+    mode = wintypes.DWORD()
+    return bool(kernel32.GetConsoleMode(handle, ctypes.byref(mode))
+                and kernel32.SetConsoleMode(handle, mode.value | 0x0004))
+
+
+def terminal_width(stream):
+    return shutil.get_terminal_size((80, 24)).columns if stream.isatty() else None
+
+
+def fit_terminal(lines, width):
+    """Truncate terminal lines without counting ANSI sequences as visible columns."""
+    if not width:
+        return lines
+    result = []
+    for line in lines:
+        visible, count, truncated = [], 0, False
+        for token in re.split(r"(\x1b\[[0-?]*[ -/]*[@-~])", line):
+            if not token:
+                continue
+            if ANSI_RE.fullmatch(token):
+                visible.append(token)
+                continue
+            for char in token:
+                char_width = 0 if unicodedata.combining(char) else (
+                    2 if unicodedata.east_asian_width(char) in ("W", "F") else 1)
+                if count + char_width > width:
+                    truncated = True
+                    break
+                visible.append(char)
+                count += char_width
+            if truncated:
+                break
+        if truncated:
+            while count > max(0, width - 3) and visible:
+                last = visible.pop()
+                if not ANSI_RE.fullmatch(last):
+                    count -= sum(0 if unicodedata.combining(char) else (
+                        2 if unicodedata.east_asian_width(char) in ("W", "F") else 1)
+                        for char in last)
+            visible.extend("." for _ in range(max(0, min(3, width - count))))
+            if any(ANSI_RE.fullmatch(token) and token != RESET for token in visible):
+                visible.append(RESET)
+        result.append("".join(visible))
+    return result
 
 
 def render_html(result, has_coverage=False):
@@ -345,8 +413,9 @@ def render_html(result, has_coverage=False):
            ".LOW{background:#30303e;color:#d0d0e8}.preview{background:#23242a;color:#e8e8ea}}")
     items = result["items"]
     body = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
-            "<title>ReadFirst report</title><style>" + css + "</style><h1>ReadFirst</h1>"
+            "<title>ReadFirst report</title><style>" + css + "</style>"
             f"<p class=summary>{html.escape(summary_line(result))}</p>"
+            "<h1>ReadFirst</h1>"
             f"<p class=summary>{html.escape(report_header(items, len(items)))}</p>"]
     if not items:
         body.append("<p>No rules matched. This does not mean the change is safe.</p>")
@@ -378,17 +447,17 @@ def render_html(result, has_coverage=False):
     return "".join(body)
 
 
-def render(result, markdown=False, top=15, has_coverage=False, color=False):
+def render(result, markdown=False, top=15, has_coverage=False, color=False, width=None):
     items = result["items"]
     out = [summary_line(result), "", "# ReadFirst report" if markdown else "ReadFirst",
-           report_header(items, top), ""]
+           "-" * min(width or 40, 40), report_header(items, top), ""]
     if not items:
         out.append("No rules matched. This does NOT mean the change is safe.")
     for n, item in enumerate(items[:top], 1):
         where = item["path"] + (f":{item['line']}" if item["line"] else "")
         level = level_of(item["score"])
-        where = f"`{where}`" if markdown else where
-        tag = f"{COLORS[level]}[{level}]\033[0m" if color else f"[{level}]"
+        where = f"`{where}`" if markdown else (f"{DIM}{where}{RESET}" if color else where)
+        tag = f"{COLORS[level]}[{level}]{RESET}" if color else f"[{level}]"
         out.append(f"{n}. {tag} {where}")
         out.extend(f"   - {why}" for why in item["reasons"])
         out.append("   Preview:")
@@ -398,7 +467,9 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False):
                 out.extend(f"   {line}" for line in item["preview"])
                 out.append("   ```")
             else:
-                out.extend(f"      {line}" for line in item["preview"])
+                for line in item["preview"]:
+                    shade = RED if color and line.startswith("-") else GREEN if color and line.startswith("+") else ""
+                    out.append(f"      {shade}{line}{RESET}" if shade else f"      {line}")
         else:
             out.append("      (no textual preview available)")
     out.append("")
@@ -428,7 +499,49 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False):
         out.append("Folded as generated or lock files: " + ", ".join(result["folded"]))
     if not has_coverage:
         out.append("No coverage report given, so untested code was not checked (use --coverage).")
-    return "\n".join(out) + "\n"
+    out.extend(["", "End of ReadFirst report"])
+    return "\n".join(fit_terminal(out, width)) + "\n"
+
+
+def render_svg(result, top=15, has_coverage=False):
+    """Render a standalone, terminal-style SVG report."""
+    lines = render(result, top=top, has_coverage=has_coverage, width=120).splitlines()
+    width_chars = min(120, max(80, max((len(line) for line in lines), default=80)))
+    width, line_height = width_chars * 8 + 48, 22
+    height = 64 + len(lines) * line_height
+    palette = {"HIGH": "#f87171", "MEDIUM": "#fbbf24", "LOW": "#9ca3af"}
+    body = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">',
+        "<title id=\"title\">ReadFirst terminal report</title>",
+        '<rect width="100%" height="100%" rx="12" fill="#111318"/>',
+        '<path d="M12 0h' + str(width - 24) + 'a12 12 0 0 1 12 12v30H0V12A12 12 0 0 1 12 0" fill="#252830"/>',
+        '<circle cx="22" cy="21" r="5" fill="#f87171"/>',
+        '<circle cx="42" cy="21" r="5" fill="#fbbf24"/>',
+        '<circle cx="62" cy="21" r="5" fill="#4ade80"/>',
+        '<g font-family="Consolas, Menlo, monospace" font-size="13">',
+    ]
+    for index, line in enumerate(lines):
+        x, y = 24, 58 + index * line_height
+        match = re.match(r"(\d+\. )\[(HIGH|MEDIUM|LOW)\] (.*)", line)
+        if match:
+            prefix, level, path = match.groups()
+            body.append(f'<text x="{x}" y="{y}" fill="#e5e7eb">{html.escape(prefix)}</text>')
+            body.append(f'<text x="{x + len(prefix) * 8}" y="{y}" fill="{palette[level]}">'
+                        f'[{level}]</text>')
+            path_x = x + (len(prefix) + len(level) + 3) * 8
+            body.append(f'<text x="{path_x}" y="{y}" fill="#8b93a1">{html.escape(path)}</text>')
+            continue
+        shade = "#e5e7eb"
+        if line.startswith("      -"):
+            shade = "#f87171"
+        elif line.startswith("      +"):
+            shade = "#4ade80"
+        elif line.startswith("ReadFirst") or line.startswith("End of ReadFirst"):
+            shade = "#93c5fd"
+        body.append(f'<text x="{x}" y="{y}" fill="{shade}">{html.escape(line)}</text>')
+    body.extend(["</g>", "</svg>"])
+    return "\n".join(body)
 
 
 def git(*args):
@@ -462,6 +575,9 @@ def main(argv=None):
     ap.add_argument("--claims", metavar="FILE", help="the author's or agent's summary of the change (file or '-'); "
                     "checked against the diff. With --base, commit messages are used automatically")
     ap.add_argument("--html", metavar="FILE", help="also write a standalone HTML report to FILE")
+    ap.add_argument("--svg", metavar="FILE", help="also write a standalone terminal-style SVG report to FILE")
+    ap.add_argument("--color", choices=["auto", "always", "never"], default="auto",
+                    help="color output mode (default: auto; NO_COLOR disables auto color)")
     ap.add_argument("--fail-on", choices=["high", "medium"], help="exit 1 if anything at this level or above is flagged")
     ap.add_argument("--top", type=int, default=15, help="how many items to show")
     ap.add_argument("--version", action="version", version=__version__)
@@ -492,19 +608,30 @@ def main(argv=None):
         print("No changes found.")
         return 0
     result = analyze(text, coverage, claims)
-    if args.html:
-        with open(args.html, "w", encoding="utf-8") as fh:
-            fh.write(render_html(result, coverage is not None))
+    try:
+        if args.html:
+            with open(args.html, "w", encoding="utf-8") as fh:
+                fh.write(render_html(result, coverage is not None))
+        if args.svg:
+            with open(args.svg, "w", encoding="utf-8") as fh:
+                fh.write(render_svg(result, args.top, coverage is not None))
+    except OSError as err:
+        print(f"readfirst: {err}", file=sys.stderr)
+        return 2
     if args.json:
-        payload = dict(result)
+        payload = {"summary": summary_line(result), **result}
         payload["header"] = report_header(result["items"], len(result["items"]))
-        payload["summary"] = summary_line(result)
         if result["claims_checked"]:
             payload["not_mentioned_in_summary"] = unmentioned_items(result)
         print(json.dumps(payload, indent=2))
     else:
-        color = sys.stdout.isatty() and not args.markdown and "NO_COLOR" not in os.environ
-        print(render(result, args.markdown, args.top, coverage is not None, color), end="")
+        color = (args.color == "always" or
+                 (args.color == "auto" and sys.stdout.isatty() and "NO_COLOR" not in os.environ))
+        color = color and not args.markdown
+        if color:
+            color = enable_windows_vt(sys.stdout)
+        print(render(result, args.markdown, args.top, coverage is not None, color,
+                     terminal_width(sys.stdout) if not args.markdown else None), end="")
     if args.fail_on:
         floor = 40 if args.fail_on == "high" else 20
         if any(i["score"] >= floor for i in result["items"]):

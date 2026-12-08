@@ -6,51 +6,7 @@ ReadFirst ranks which parts of a code change to review first, and checks whether
 
 Commit message: `Refactor pager stream handling; drop text/binary branching`
 
-````
-# ReadFirst report
-Read these 4 first (about 4 minutes; estimate)
-
-1. [HIGH] `tests/test_termui.py:926`
-   - test checks removed (2 removed, 1 added)
-   - not mentioned in the change summary
-   Preview:
-   ```diff
-   -     """The no-stdout fallback should keep a text-only stream and set ``.color``."""
-   +     """The no-stdout fallback keeps the text stream open and strips ANSI."""
-   -     styled_text = click.style("hello", fg="red")
-   ```
-2. [MEDIUM] `tests/test_termui.py:965`
-   - existing test checks rewritten
-   - not mentioned in the change summary
-   Preview:
-   ```diff
-   -             assert pager is stream
-   +             pager.write("partial")
-   +     assert stream.getvalue() == "partial"
-   ```
-3. [LOW] `src/click/_termui_impl.py:383`
-   - large or logic-heavy change (39 lines)
-   Preview:
-   ```diff
-   - class MaybeStripAnsi(io.TextIOWrapper):
-   -     def __init__(self, stream: t.IO[bytes], *, color: bool, **kwargs: t.Any):
-   -         super().__init__(stream, **kwargs)
-   ```
-4. [LOW] `src/click/_termui_impl.py:465`
-   - large or logic-heavy change (32 lines)
-   Preview:
-   ```diff
-   -     with _pager_contextmanager(color=color) as (stream, encoding, color):
-   -         # Split streams by capabilities rather than the abstract TextIO /
-   -         # BinaryIO annotations: buffered text streams can be unwrapped to bytes,
-   ```
-
-Summary vs. the actual change:
-   ! Summary describes a refactor or cleanup, but the change also trips high-risk rules (first: tests/test_termui.py: test checks removed (2 removed, 1 added)).
-
-15 other hunks matched no rule.
-No coverage report given, so untested code was not checked (use --coverage).
-````
+![Terminal-style ReadFirst report for Click commit bc32a92](docs/report.svg)
 
 ## Quick start
 
@@ -72,7 +28,7 @@ readfirst --claims pr.txt
 readfirst --coverage coverage.json
 ```
 
-Install with `pip install .` or run `python readfirst.py`. ReadFirst uses only the Python standard library and runs offline. Reports include up to three changed-line previews per flagged item; `--html report.html` writes a standalone light/dark report.
+Install with `pip install .` or run `python readfirst.py`. ReadFirst uses only the Python standard library and runs offline. Reports include up to three changed-line previews per flagged item. `--html report.html` writes a standalone light/dark report, `--svg report.svg` writes a terminal-style image, and `--color auto|always|never` controls terminal colors. `NO_COLOR` disables automatic colors.
 
 ## GitHub Action
 

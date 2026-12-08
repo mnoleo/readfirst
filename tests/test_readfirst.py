@@ -127,6 +127,62 @@ class OutputTests(unittest.TestCase):
         self.assertIn("high-risk item", payload["summary"])
         self.assertEqual(payload["items"][0]["preview"], item["preview"])
 
+    def test_terminal_colors_width_and_no_color(self):
+        import contextlib
+        import io
+        from unittest.mock import patch
+
+        patch_text = diff("auth.py", removed=["@login_required"], added=["@public"])
+        result = rf.analyze(patch_text)
+        colored = rf.render(result, color=True)
+        self.assertIn("\033[1;31m[HIGH]\033[0m", colored)
+        self.assertIn("\033[2mauth.py:1\033[0m", colored)
+        self.assertIn("\033[31m- @login_required\033[0m", colored)
+        self.assertIn("\033[32m+ @public\033[0m", colored)
+
+        mixed = (diff("package.json", added=['"dependencies": {}']) +
+                 "diff --git a/icon.bin b/icon.bin\nBinary files a/icon.bin and b/icon.bin differ\n")
+        level_output = rf.render(rf.analyze(mixed), color=True)
+        self.assertIn("\033[1;33m[MEDIUM]\033[0m", level_output)
+        self.assertIn("\033[90m[LOW]\033[0m", level_output)
+
+        narrow = rf.render(result, width=30)
+        self.assertTrue(all(len(line) <= 30 for line in narrow.splitlines()))
+
+        class TTY(io.StringIO):
+            def isatty(self):
+                return True
+
+        with tempfile.TemporaryDirectory() as d:
+            patch_path = os.path.join(d, "change.diff")
+            with open(patch_path, "w", encoding="utf-8") as fh:
+                fh.write(patch_text)
+            output = TTY()
+            with patch.dict(os.environ, {"NO_COLOR": "1"}), patch("sys.stdout", output):
+                rf.main(["--patch", patch_path, "--color", "auto"])
+            forced = io.StringIO()
+            with patch("sys.stdout", forced):
+                rf.main(["--patch", patch_path, "--color", "always"])
+        self.assertNotIn("\033[", output.getvalue())
+        self.assertIn("\033[1;31m[HIGH]\033[0m", forced.getvalue())
+
+    def test_svg_is_standalone_xml_and_uses_terminal_colors(self):
+        import contextlib
+        import io
+
+        with tempfile.TemporaryDirectory() as d:
+            patch_path, svg_path = os.path.join(d, "change.diff"), os.path.join(d, "report.svg")
+            with open(patch_path, "w", encoding="utf-8") as fh:
+                fh.write(diff("auth.py", removed=["@login_required"], added=["@public"]))
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(rf.main(["--patch", patch_path, "--svg", svg_path]), 0)
+            with open(svg_path, encoding="utf-8") as fh:
+                svg = fh.read()
+        root = rf.ET.fromstring(svg)
+        self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
+        self.assertIn("#f87171", svg)
+        self.assertIn("#4ade80", svg)
+
     def test_summary_line_evidence_and_five_unmentioned_items(self):
         import contextlib
         import io
