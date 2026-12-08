@@ -65,3 +65,7 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 ```sh
 python -m unittest discover -s tests
 ```
+
+## License
+
+ReadFirst is source-available under FSL-1.1-MIT, not OSI open source. It is free to use and modify, including at work. It may not be sold or offered as a competing product or service. Each version becomes available under MIT two years after release. See [LICENSE](LICENSE).
