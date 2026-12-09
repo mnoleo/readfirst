@@ -59,13 +59,13 @@ Removed assertions, skipped tests, deleted test files, removed permission checks
 | Action `comment: true` | A pull request workflow with `pull-requests: write`. | Off; comment delivery is not benchmarked. |
 | `.readfirst.json` or `--config FILE` | JSON settings for ignored paths, extra sensitive paths, or rule weights. Invalid settings produce an error. | No custom settings by default; not benchmarked. |
 | `readfirst: ignore` on an added line | Nothing; suppresses findings for that hunk. | No suppressions by default; not benchmarked. |
-| `--analyzers none|auto|ruff,bandit,semgrep,eslint` | Any selected analyzer must already be on `PATH`; ReadFirst does not install tools. | `none`; analyzer results have not been benchmarked. |
+| `--analyzers none\|auto\|ruff,bandit,semgrep,eslint` | Any selected analyzer must already be on `PATH`; ReadFirst does not install tools. | `none`; analyzer results have not been benchmarked. |
 | `--history` | A local Git repository with history. | Off; evaluated on Click and five held-out projects with mixed results, so it remains off. |
 | `--verify-tests "COMMAND"` and `--verify-timeout SECONDS` | The project's test command and dependencies. It executes project code in temporary copies and is not a sandbox. | Off; experimental, prototyped on Click and Flask; see [the prototype report](./study/PROTOTYPE_VERIFY.md). |
 
-Configuration accepts `ignore_paths` glob patterns, `sensitive_paths` regular expressions, and `rule_weights` overrides keyed by exact rule label. Weights must be integers from 0 to 100. For example:
-
 ReadFirst loads `.readfirst.json` from the repository root when present; `--config FILE` selects a different file. Analyzer behavior and any network use are controlled by each external tool and its configuration.
+
+Configuration accepts `ignore_paths` glob patterns, `sensitive_paths` regular expressions, and `rule_weights` overrides keyed by exact rule label. Weights must be integers from 0 to 100. For example:
 
 ```json
 {

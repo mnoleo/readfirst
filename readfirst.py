@@ -1239,7 +1239,7 @@ def doctor_command(argv):
     parser = argparse.ArgumentParser(prog="readfirst doctor", description="Check the local ReadFirst setup.")
     parser.parse_args(argv)
     if sys.version_info >= (3, 8):
-        print(f"OK Python {sys.version_info.major}.{sys.version_info.minor} is supported.")
+        print(f"OK Python {sys.version_info.major}.{sys.version_info.minor} (CI tests 3.9-3.13).")
     else:
         message = "Python is older than the supported minimum; install Python 3.8 or newer."
         print("WARN " + message)

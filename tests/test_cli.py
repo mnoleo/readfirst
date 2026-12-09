@@ -57,7 +57,8 @@ class FirstRunTests(unittest.TestCase):
                 report = output.getvalue()
                 self.assertIn("WARN Git was not found", report)
                 self.assertIn("WARN No .readfirst.json found", report)
-                self.assertTrue(report.startswith("OK Python ") or report.startswith("WARN Python "))
+                expected_python = f"OK Python {sys.version_info.major}.{sys.version_info.minor} (CI tests 3.9-3.13)."
+                self.assertIn(expected_python, report)
 
                 with open(".readfirst.json", "w", encoding="utf-8") as config_file:
                     config_file.write(rf.STARTER_CONFIG)
