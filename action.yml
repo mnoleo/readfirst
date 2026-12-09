@@ -30,8 +30,13 @@ runs:
         set +e
         python3 "${{ github.action_path }}/readfirst.py" "${args[@]}" > "$RF_REPORT"
         status=$?
+        python3 "${{ github.action_path }}/readfirst.py" --base "$RF_BASE" --format github
+        annotation_status=$?
         set -e
         cat "$RF_REPORT" | tee -a "$GITHUB_STEP_SUMMARY"
+        if [ "$status" -eq 0 ]; then
+          status=$annotation_status
+        fi
         echo "exit-code=$status" >> "$GITHUB_OUTPUT"
         exit "$status"
     - name: Update sticky pull request report

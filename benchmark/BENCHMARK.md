@@ -39,6 +39,8 @@ The SZZ evaluation computes history at the parent of each change being tested, s
 | react (held out) | 55 | 44% | 44% | 324 | 9 |
 | vue (held out) | 103 | 66% | 63% | 25 | 4 |
 
+These cases differ from the main benchmark table above and the two are not comparable.
+
 On Click, cap 3 produced the highest top-three rate among the tested caps. Cap 1 had a slightly better normalized position. Held out, the aggregate top-three result changed by one case across 600 (405 to 406); project-level results varied, including a decline on Vue. The history option therefore remains off by default. Co-change totals count suggestions across cases, not unique paths; a later-fix match is not proof of causation.
 
 | Click hotspot cap | top 1 | top 3 | normalized position (0=top, .5=random) |
