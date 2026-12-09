@@ -7,9 +7,11 @@ import html
 import json
 import os
 import re
+import shlex
 import shutil
 import subprocess
 import sys
+import tempfile
 import unicodedata
 import xml.etree.ElementTree as ET
 
@@ -153,6 +155,139 @@ def parse_diff(text):
                 hunk = {"start": new_no, "added": [], "removed": [], "changed": []}
                 cur["hunks"].append(hunk)
     return files
+
+
+def diff_hunk_patch(diff_text, path, wanted_line):
+    normalized_path = path.replace("\\", "/")
+    lines = diff_text.splitlines(keepends=True)
+    sections, section = [], []
+    for line in lines:
+        if line.startswith("diff --git ") and section:
+            sections.append(section)
+            section = []
+        section.append(line)
+    if section:
+        sections.append(section)
+    for section in sections:
+        if not section or not section[0].startswith("diff --git "):
+            continue
+        match = re.match(r'diff --git "?a/(.*?)"? "?b/(.*?)"?$', section[0].rstrip("\r\n"))
+        if not match or match.group(2).replace("\\", "/") != normalized_path:
+            continue
+        hunk_starts = [index for index, line in enumerate(section) if line.startswith("@@")]
+        if not hunk_starts:
+            return None
+        preamble = section[:hunk_starts[0]]
+        for index, start in enumerate(hunk_starts):
+            end = hunk_starts[index + 1] if index + 1 < len(hunk_starts) else len(section)
+            chunk = section[start:end]
+            header_match = re.match(r"^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@", chunk[0])
+            if not header_match:
+                continue
+            new_start = int(header_match.group(3))
+            new_line = new_start
+            saw_added = False
+            for diff_line in chunk[1:]:
+                if diff_line.startswith("+") and not diff_line.startswith("+++"):
+                    if new_line == wanted_line:
+                        return "".join(preamble + chunk)
+                    new_line += 1
+                    saw_added = True
+                elif diff_line.startswith(" ") or (not diff_line.startswith("\\")
+                                                     and not diff_line.startswith("-")
+                                                     and not diff_line.startswith("+++")):
+                    new_line += 1
+            if not saw_added and new_start == wanted_line:
+                return "".join(preamble + chunk)
+    return None
+
+
+def run_test_command(command, cwd, timeout):
+    env = os.environ.copy()
+    import_paths = [cwd, os.path.join(cwd, "src")]
+    existing = env.get("PYTHONPATH")
+    if existing:
+        import_paths.append(existing)
+    env["PYTHONPATH"] = os.pathsep.join(import_paths)
+    try:
+        return subprocess.run(command, cwd=cwd, capture_output=True, text=True, encoding="utf-8",
+                              errors="replace", timeout=timeout, env=env)
+    except subprocess.TimeoutExpired:
+        return None
+    except OSError as err:
+        return err
+
+
+def split_test_command(command_text):
+    if os.name == "nt":
+        command_text = re.sub(r"(?<!\\)\\(?=[A-Za-z0-9])", r"\\\\", command_text)
+    return shlex.split(command_text, posix=True)
+
+
+def verify_tests(result, diff_text, root, command_text, timeout=300):
+    try:
+        command = split_test_command(command_text)
+    except ValueError as err:
+        raise ValueError(f"invalid --verify-tests command: {err}") from err
+    if not command:
+        raise ValueError("--verify-tests command must not be empty")
+    selected = [item for item in result["items"] if item["score"] >= 20][:3]
+    if not selected:
+        result["verification"] = []
+        return
+    root = os.path.abspath(root)
+    with tempfile.TemporaryDirectory(prefix="readfirst-verify-") as work:
+        baseline = os.path.join(work, "baseline")
+        try:
+            shutil.copytree(root, baseline)
+        except OSError as err:
+            raise RuntimeError(f"could not copy repository for test baseline: {err}") from err
+        baseline_run = run_test_command(command, baseline, timeout)
+        if baseline_run is None:
+            raise RuntimeError(f"test command timed out after {timeout} seconds on baseline")
+        if isinstance(baseline_run, OSError):
+            raise RuntimeError(f"could not run test command on baseline: {baseline_run}") from baseline_run
+        if baseline_run.returncode:
+            detail = (baseline_run.stdout + "\n" + baseline_run.stderr).strip()[-2000:]
+            raise RuntimeError(f"test command failed on baseline with exit code "
+                               f"{baseline_run.returncode}; no hunk checks were run.\n{detail}")
+        checks = []
+        for index, item in enumerate(selected):
+            entry = {"path": item["path"], "line": item["line"]}
+            patch = diff_hunk_patch(diff_text, item["path"], item["line"])
+            if not patch:
+                entry.update({"result": "inconclusive", "evidence": "could not isolate this diff hunk"})
+                checks.append(entry)
+                continue
+            copy = os.path.join(work, f"change-{index}")
+            try:
+                shutil.copytree(root, copy)
+                reverse = subprocess.run(["git", "-C", copy, "apply", "--reverse"],
+                                         input=patch, capture_output=True, text=True,
+                                         encoding="utf-8", errors="replace", timeout=30)
+            except (OSError, subprocess.TimeoutExpired) as err:
+                entry.update({"result": "inconclusive", "evidence": f"could not reverse-apply hunk: {err}"})
+                checks.append(entry)
+                continue
+            if reverse.returncode:
+                detail = reverse.stderr.strip() or f"exit status {reverse.returncode}"
+                entry.update({"result": "inconclusive", "evidence": f"could not reverse-apply hunk: {detail}"})
+                checks.append(entry)
+                continue
+            run = run_test_command(command, copy, timeout)
+            if run is None:
+                entry.update({"result": "inconclusive", "evidence": f"test command timed out after {timeout} seconds"})
+            elif isinstance(run, OSError):
+                entry.update({"result": "inconclusive", "evidence": f"could not run test command: {run}"})
+            elif run.returncode:
+                entry.update({"result": "a test fails without this change",
+                              "evidence": f"test command exited {run.returncode}: "
+                              f"{(run.stdout + run.stderr).strip()[-1000:]}"})
+            else:
+                entry.update({"result": "no test failed without this change",
+                              "evidence": "test command exited 0"})
+            checks.append(entry)
+        result["verification"] = checks
 
 
 def preview_lines(changed):
@@ -824,6 +959,11 @@ def render_html(result, has_coverage=False):
             f"<li>{html.escape(f)}<br><small>Evidence: "
             f"{html.escape('; '.join(evidence[n]['evidence']) if n < len(evidence) else 'not checkable')}</small></li>"
             for n, f in enumerate(result["claim_findings"])) + "</ul></div>")
+    if result.get("verification"):
+        body.append("<div class=c><b>Experimental test check</b><ul>" + "".join(
+            f"<li><code>{html.escape(item['path'] + (':' + str(item['line']) if item['line'] else ''))}</code>: "
+            f"{html.escape(item['result'])} — {html.escape(item['evidence'])}</li>"
+            for item in result["verification"]) + "</ul></div>")
     body.append("<p><small>" + html.escape(" ".join(foot)) + "</small></p>")
     return "".join(body)
 
@@ -864,6 +1004,12 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False, widt
         out.append("")
     elif result.get("claims_checked"):
         out.append("Summary vs. the actual change: nothing contradicted.")
+        out.append("")
+    if result.get("verification"):
+        out.append("Experimental test check:")
+        for item in result["verification"]:
+            where = item["path"] + (f":{item['line']}" if item["line"] else "")
+            out.append(f"   - {where}: {item['result']} ({item['evidence']})")
         out.append("")
     if len(items) > top:
         out.append(f"{len(items) - top} more flagged parts not shown (use --top).")
@@ -1011,6 +1157,10 @@ def main(argv=None):
     ap.add_argument("--analyzers", type=parse_analyzers, default="none", metavar="none|auto|TOOLS",
                     help="optional local analyzers (default: none)")
     ap.add_argument("--history", action="store_true", help="include local co-change and fix-history signals")
+    ap.add_argument("--verify-tests", metavar="COMMAND",
+                    help="experimental: run this project test command on temporary repository copies")
+    ap.add_argument("--verify-timeout", type=int, default=300,
+                    help="timeout in seconds for each test run (default: 300)")
     ap.add_argument("--markdown", action="store_true", help="output Markdown")
     ap.add_argument("--json", action="store_true", help="output JSON")
     ap.add_argument("--format", choices=["text", "github"], default="text",
@@ -1026,6 +1176,8 @@ def main(argv=None):
     ap.add_argument("--top", type=int, default=15, help="how many items to show")
     ap.add_argument("--version", action="version", version=__version__)
     args = ap.parse_args(argv)
+    if args.verify_timeout <= 0:
+        ap.error("--verify-timeout must be a positive number")
     if args.format == "github" and (args.json or args.markdown):
         ap.error("--format github cannot be combined with --json or --markdown")
     try:
@@ -1072,6 +1224,12 @@ def main(argv=None):
     if args.history:
         try:
             apply_history(result, text, root, config=config)
+        except (OSError, RuntimeError, ValueError) as err:
+            print(f"readfirst: {err}", file=sys.stderr)
+            return 2
+    if args.verify_tests is not None:
+        try:
+            verify_tests(result, text, root, args.verify_tests, args.verify_timeout)
         except (OSError, RuntimeError, ValueError) as err:
             print(f"readfirst: {err}", file=sys.stderr)
             return 2

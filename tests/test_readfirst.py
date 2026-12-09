@@ -464,6 +464,62 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(result["fix_commits"], 1)
 
 
+class VerifyTests(unittest.TestCase):
+    def git(self, root, *args):
+        import subprocess
+        return subprocess.run(["git", "-C", root, *args], check=True, capture_output=True,
+                              text=True).stdout.strip()
+
+    def test_windows_command_paths_preserve_backslashes_and_quotes(self):
+        from unittest.mock import patch
+
+        with patch.object(rf.os, "name", "nt"):
+            self.assertEqual(rf.split_test_command(r"C:\Python\python.exe -m pytest"),
+                             [r"C:\Python\python.exe", "-m", "pytest"])
+            self.assertEqual(rf.split_test_command(
+                r'"C:\Program Files\Python\python.exe" -m pytest'),
+                [r"C:\Program Files\Python\python.exe", "-m", "pytest"])
+
+    def test_reverse_hunk_check_runs_only_in_temporary_copy(self):
+        import shlex
+        import subprocess
+
+        with tempfile.TemporaryDirectory() as root:
+            self.git(root, "init", "-q")
+            self.git(root, "config", "user.email", "readfirst@example.test")
+            self.git(root, "config", "user.name", "ReadFirst Tests")
+            with open(os.path.join(root, "app.py"), "w", encoding="utf-8") as fh:
+                fh.write("def current():\n    return 1\n")
+            with open(os.path.join(root, "test_current.py"), "w", encoding="utf-8") as fh:
+                fh.write("import unittest\nfrom app import current\n\n"
+                         "class CurrentTest(unittest.TestCase):\n"
+                         "    def test_current(self):\n"
+                         "        self.assertEqual(current(), 2)\n")
+            self.git(root, "add", ".")
+            self.git(root, "commit", "-m", "baseline")
+            with open(os.path.join(root, "app.py"), "w", encoding="utf-8") as fh:
+                fh.write('def current():\n    return eval("2")\n')
+            patch_text = subprocess.run(["git", "-C", root, "diff", "--no-color", "HEAD"],
+                                        check=True, capture_output=True, text=True).stdout
+            result = rf.analyze(patch_text)
+            self.assertTrue(result["items"])
+            command = " ".join(shlex.quote(part) for part in
+                               [sys.executable, "-m", "unittest", "test_current"])
+            rf.verify_tests(result, patch_text, root, command, timeout=30)
+
+            self.assertEqual(len(result["verification"]), 1)
+            self.assertEqual(result["verification"][0]["result"], "a test fails without this change")
+            with open(os.path.join(root, "app.py"), encoding="utf-8") as fh:
+                self.assertIn('eval("2")', fh.read())
+
+    def test_baseline_failure_aborts_verification(self):
+        with tempfile.TemporaryDirectory() as root:
+            with self.assertRaisesRegex(RuntimeError, "failed on baseline"):
+                rf.verify_tests({"items": [{"path": "app.py", "line": 1, "score": 40}]},
+                                diff("app.py", added=["eval('x')"]), root,
+                                "python -c \"raise SystemExit(1)\"", timeout=10)
+
+
 class ClaimTests(unittest.TestCase):
     def run_claims(self, claims, *diffs):
         return rf.analyze("".join(diffs), None, claims)

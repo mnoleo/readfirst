@@ -66,6 +66,8 @@ ReadFirst loads `.readfirst.json` from the repository root when present; `--conf
 
 An added line containing `readfirst: ignore` suppresses findings for its entire hunk.
 
+`--verify-tests "COMMAND"` is an experimental, opt-in check. It runs the project's test command on temporary copies, first as a baseline and then with up to three HIGH or MEDIUM hunks reversed. It needs the project's test command and dependencies, executes project code, and leaves the working tree unchanged. It is not a sandbox; use it only with trusted repositories. `--verify-timeout` sets the timeout for each test run (default: 300 seconds). A prototype checked 20 recent commits each in Click and Flask; Requests was skipped after its local baseline failed. See [the prototype report](./study/PROTOTYPE_VERIFY.md).
+
 ## Benchmark
 
 | Language | Project | Cases | Random | Biggest hunk first | ReadFirst |
@@ -86,6 +88,7 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 - Rules are heuristics; expect false positives and misses. A low rank is not a safety guarantee.
 - The SZZ-style benchmark is approximate, covers three Python and three JS/TS projects, and measures ranking only—not coverage or summary checks.
 - Optional analyzer results have not been benchmarked; they depend on the installed tool versions and configurations.
+- The experimental test check has only been prototyped on Click and Flask; one Requests baseline could not pass locally. It is slow and depends on the project's tests and environment.
 - Coverage input has only been tested with small hand-made examples, not broadly across real projects.
 - The summary check is keyword-based and can raise false alarms or miss claims. Its false alarm rate has not been re-measured on real data since the last fix.
 
