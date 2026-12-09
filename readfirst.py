@@ -912,22 +912,34 @@ def fit_terminal(lines, width):
     return result
 
 
-def render_html(result, has_coverage=False):
+def render_html(result, has_coverage=False, color=True):
     css = ("body{font:15px/1.5 system-ui,sans-serif;max-width:820px;margin:32px auto;padding:0 16px;"
            "background:#fff;color:#1a1a1a;color-scheme:light dark}"
            ".summary{font-size:18px;font-weight:650;padding:12px 16px;background:#f2f4f8;"
            "border-left:4px solid #526b9a;border-radius:6px}"
            ".c{border:1px solid #dcdce0;border-radius:10px;padding:12px 16px;margin:10px 0}"
-           ".t{font:600 12px monospace;padding:2px 8px;border-radius:99px;margin-right:8px}"
+           ".item-head{display:grid;grid-template-columns:3ch 9ch minmax(0,1fr);align-items:center;gap:8px}"
+           ".number{color:#626875;text-align:right;font:13px monospace}"
+           ".t{display:inline-block;text-align:center;font:600 12px monospace;"
+           "padding:2px 8px;border-radius:99px}"
            ".HIGH{background:#ffe5e5;color:#8f1010}.MEDIUM{background:#fff0d6;color:#754300}"
            ".LOW{background:#e8e8f0;color:#36364c}code{font-size:14px}"
+           ".removed{color:#b42318}.added{color:#137333}"
            ".preview{font:13px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;"
            "overflow-wrap:anywhere;background:#f4f4f6;border-radius:6px;padding:10px 12px;margin:10px 0 0}"
+           ".report-footer{margin-top:20px;padding-top:12px;border-top:1px solid #dcdce0}"
            "ul{margin:6px 0 0 18px;padding:0}small{opacity:.7}"
            "@media(prefers-color-scheme:dark){body{background:#15161a;color:#e8e8ea}"
            ".c{border-color:#33353d}.summary{background:#242936;border-color:#94aee5}"
            ".HIGH{background:#512525;color:#ffb4b4}.MEDIUM{background:#493514;color:#ffd18a}"
-           ".LOW{background:#30303e;color:#d0d0e8}.preview{background:#23242a;color:#e8e8ea}}")
+           ".LOW{background:#30303e;color:#d0d0e8}.removed{color:#ff8c8c}.added{color:#86efac}"
+           ".preview{background:#23242a;color:#e8e8ea}"
+           ".report-footer{border-color:#33353d}}")
+    if not color:
+        css += (".t.HIGH,.t.MEDIUM,.t.LOW{background:#e5e7eb;color:#27272a}"
+                ".removed,.added{color:inherit}"
+                "@media(prefers-color-scheme:dark){.t.HIGH,.t.MEDIUM,.t.LOW{"
+                "background:#363943;color:#f3f4f6}}")
     items = result["items"]
     body = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
             "<title>ReadFirst report</title><style>" + css + "</style>"
@@ -936,13 +948,18 @@ def render_html(result, has_coverage=False):
             f"<p class=summary>{html.escape(report_header(items, len(items)))}</p>"]
     if not items:
         body.append("<p>No rules matched. This does not mean the change is safe.</p>")
+    number_width = max(1, len(str(min(len(items), 15))))
     for n, it in enumerate(items, 1):
         lv = level_of(it["score"])
         where = it["path"] + (f":{it['line']}" if it["line"] else "")
         lis = "".join(f"<li>{html.escape(r)}</li>" for r in it["reasons"])
-        preview = "\n".join(it["preview"]) or "No textual preview available."
-        body.append(f"<div class=c><span class='t {lv}'>{lv}</span><code>{n}. {html.escape(where)}</code>"
-                    f"<ul>{lis}</ul><pre class=preview>{html.escape(preview)}</pre></div>")
+        preview = "\n".join(
+            f"<span class={('removed' if line.startswith('-') else 'added')}>"
+            f"{html.escape(line)}</span>" if line.startswith(("-", "+")) else html.escape(line)
+            for line in it["preview"]) or "No textual preview available."
+        body.append(f"<div class='c item'><div class=item-head><span class=number>{n:>{number_width}}.</span>"
+                    f"<span class='t {lv}'>{lv}</span><code>{html.escape(where)}</code></div>"
+                    f"<ul>{lis}</ul><pre class=preview>{preview}</pre></div>")
     foot = [f"{result['unflagged_hunks']} other hunks matched no rule."]
     if result["folded"]:
         foot.append("Folded: " + ", ".join(result["folded"]))
@@ -970,7 +987,7 @@ def render_html(result, has_coverage=False):
             f"<li><code>{html.escape(item['path'] + (':' + str(item['line']) if item['line'] else ''))}</code>: "
             f"{html.escape(item['result'])} — {html.escape(item['evidence'])}</li>"
             for item in result["verification"]) + "</ul></div>")
-    body.append("<p><small>" + html.escape(" ".join(foot)) + "</small></p>")
+    body.append("<p class=report-footer><small>" + html.escape(" ".join(foot)) + "</small></p>")
     return "".join(body)
 
 
@@ -980,12 +997,17 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False, widt
            "-" * min(width or 40, 40), report_header(items, top), ""]
     if not items:
         out.append("No rules matched. This does NOT mean the change is safe.")
+    number_width = max(1, len(str(min(len(items), top))))
     for n, item in enumerate(items[:top], 1):
         where = item["path"] + (f":{item['line']}" if item["line"] else "")
         level = level_of(item["score"])
-        where = f"`{where}`" if markdown else (f"{DIM}{where}{RESET}" if color else where)
-        tag = f"{COLORS[level]}[{level}]{RESET}" if color else f"[{level}]"
-        out.append(f"{n}. {tag} {where}")
+        if markdown:
+            out.append(f"{n}. [{level}] `{where}`")
+        else:
+            visible_tag = f"[{level}]"
+            tag = f"{COLORS[level]}{visible_tag}{RESET}" if color else visible_tag
+            location = f"{DIM}{where}{RESET}" if color else where
+            out.append(f"{n:>{number_width}}. {tag}{' ' * (8 - len(visible_tag))} {location}")
         out.extend(f"   - {why}" for why in item["reasons"])
         out.append("   Preview:")
         if item["preview"]:
@@ -1041,43 +1063,52 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False, widt
     return "\n".join(fit_terminal(out, width)) + "\n"
 
 
-def render_svg(result, top=15, has_coverage=False):
+def render_svg(result, top=15, has_coverage=False, color=True):
     """Render a standalone, terminal-style SVG report."""
     lines = render(result, top=top, has_coverage=has_coverage, width=120).splitlines()
     width_chars = min(120, max(80, max((len(line) for line in lines), default=80)))
     width, line_height = width_chars * 8 + 48, 22
     height = 64 + len(lines) * line_height
-    palette = {"HIGH": "#f87171", "MEDIUM": "#fbbf24", "LOW": "#9ca3af"}
+    css = (".window{fill:#111318}.titlebar{fill:#252830}.text{fill:#e5e7eb}"
+           ".brand{fill:#93c5fd}.muted{fill:#8b93a1}.high{fill:#f87171}"
+           ".medium{fill:#fbbf24}.low{fill:#9ca3af}.removed{fill:#f87171}"
+           ".added{fill:#4ade80}.dot1{fill:#f87171}.dot2{fill:#fbbf24}.dot3{fill:#4ade80}"
+           "@media(prefers-color-scheme:light){.window{fill:#fff}.titlebar{fill:#f3f4f6}"
+           ".text{fill:#24262b}.brand{fill:#315f9c}.muted{fill:#596273}.high{fill:#b42318}"
+           ".medium{fill:#9a6700}.low{fill:#5b6472}.removed{fill:#b42318}.added{fill:#137333}}")
+    if not color:
+        css += ".high,.medium,.low,.removed,.added,.dot1,.dot2,.dot3,.brand{fill:#9ca3af}"
     body = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">',
         "<title id=\"title\">ReadFirst terminal report</title>",
-        '<rect width="100%" height="100%" rx="12" fill="#111318"/>',
-        '<path d="M12 0h' + str(width - 24) + 'a12 12 0 0 1 12 12v30H0V12A12 12 0 0 1 12 0" fill="#252830"/>',
-        '<circle cx="22" cy="21" r="5" fill="#f87171"/>',
-        '<circle cx="42" cy="21" r="5" fill="#fbbf24"/>',
-        '<circle cx="62" cy="21" r="5" fill="#4ade80"/>',
+        f"<style>{css}</style>",
+        '<rect class="window" width="100%" height="100%" rx="12"/>',
+        '<path class="titlebar" d="M12 0h' + str(width - 24) + 'a12 12 0 0 1 12 12v30H0V12A12 12 0 0 1 12 0"/>',
+        '<circle class="dot1" cx="22" cy="21" r="5"/>',
+        '<circle class="dot2" cx="42" cy="21" r="5"/>',
+        '<circle class="dot3" cx="62" cy="21" r="5"/>',
         '<g font-family="Consolas, Menlo, monospace" font-size="13">',
     ]
     for index, line in enumerate(lines):
         x, y = 24, 58 + index * line_height
-        match = re.match(r"(\d+\. )\[(HIGH|MEDIUM|LOW)\] (.*)", line)
+        match = re.match(r"(\s*\d+\. )\[(HIGH|MEDIUM|LOW)\]\s+(.*)", line)
         if match:
             prefix, level, path = match.groups()
-            body.append(f'<text x="{x}" y="{y}" fill="#e5e7eb">{html.escape(prefix)}</text>')
-            body.append(f'<text x="{x + len(prefix) * 8}" y="{y}" fill="{palette[level]}">'
+            body.append(f'<text class="text" x="{x}" y="{y}">{html.escape(prefix)}</text>')
+            body.append(f'<text class="{level.lower()}" x="{x + len(prefix) * 8}" y="{y}">'
                         f'[{level}]</text>')
-            path_x = x + (len(prefix) + len(level) + 3) * 8
-            body.append(f'<text x="{path_x}" y="{y}" fill="#8b93a1">{html.escape(path)}</text>')
+            path_x = x + (len(prefix) + 9) * 8
+            body.append(f'<text class="muted" x="{path_x}" y="{y}">{html.escape(path)}</text>')
             continue
-        shade = "#e5e7eb"
-        if line.startswith("      -"):
-            shade = "#f87171"
-        elif line.startswith("      +"):
-            shade = "#4ade80"
+        shade = "text"
+        if color and line.startswith("      -"):
+            shade = "removed"
+        elif color and line.startswith("      +"):
+            shade = "added"
         elif line.startswith("ReadFirst") or line.startswith("End of ReadFirst"):
-            shade = "#93c5fd"
-        body.append(f'<text x="{x}" y="{y}" fill="{shade}">{html.escape(line)}</text>')
+            shade = "brand"
+        body.append(f'<text class="{shade}" x="{x}" y="{y}">{html.escape(line)}</text>')
     body.extend(["</g>", "</svg>"])
     return "\n".join(body)
 
@@ -1368,12 +1399,14 @@ def main(argv=None):
             print(f"readfirst: {err}", file=sys.stderr)
             return 2
     try:
+        report_color = (args.color == "always" or
+                        (args.color == "auto" and "NO_COLOR" not in os.environ))
         if args.html:
             with open(args.html, "w", encoding="utf-8") as fh:
-                fh.write(render_html(result, coverage is not None))
+                fh.write(render_html(result, coverage is not None, report_color))
         if args.svg:
             with open(args.svg, "w", encoding="utf-8") as fh:
-                fh.write(render_svg(result, args.top, coverage is not None))
+                fh.write(render_svg(result, args.top, coverage is not None, report_color))
         if args.sarif:
             with open(args.sarif, "w", encoding="utf-8") as fh:
                 json.dump(render_sarif(result), fh, indent=2)
