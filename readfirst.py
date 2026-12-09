@@ -18,6 +18,8 @@ import xml.etree.ElementTree as ET
 __version__ = "0.6.0"
 
 HUNK_RE = re.compile(r"^@@ -\d+(?:,(\d+))? \+(\d+)(?:,(\d+))? @@")
+LARGE_DIFF_CHARS = 500_000
+LARGE_DIFF_HUNKS = 500
 NOISE_RE = re.compile(
     r"(^|/)(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|poetry\.lock|uv\.lock|Cargo\.lock|"
     r"composer\.lock|Gemfile\.lock|go\.sum)$|\.min\.(js|css)$|\.map$|\.snap$|(^|/)(dist|vendor|node_modules)/")
@@ -78,7 +80,11 @@ def load_config(path, required=False):
         raise ValueError(f"{path}: invalid JSON at line {err.lineno}, column {err.colno}") from err
     if not isinstance(data, dict):
         raise ValueError(f"{path}: config must be a JSON object")
-    unknown = sorted(set(data) - {"ignore_paths", "sensitive_paths", "rule_weights"})
+    comment_keys = {key for key in data if key.startswith("_comment")}
+    invalid_comments = [key for key in comment_keys if not isinstance(data[key], str)]
+    if invalid_comments:
+        raise ValueError(f"{path}: comment keys must have string values")
+    unknown = sorted(set(data) - comment_keys - {"ignore_paths", "sensitive_paths", "rule_weights"})
     if unknown:
         raise ValueError(f"{path}: unknown config key(s): {', '.join(unknown)}")
     config = empty_config()
@@ -1148,32 +1154,117 @@ def collect_diff(base):
     return "".join(parts)
 
 
+STARTER_CONFIG = """{
+  "_comment": "ReadFirst config: use glob patterns for ignored paths, regular expressions for sensitive paths, and exact rule labels for weight overrides.",
+  "ignore_paths": [],
+  "sensitive_paths": [],
+  "rule_weights": {}
+}
+"""
+
+
+def init_command(argv):
+    parser = argparse.ArgumentParser(prog="readfirst init", description="Create a starter .readfirst.json.")
+    parser.parse_args(argv)
+    path = os.path.abspath(".readfirst.json")
+    try:
+        with open(path, "x", encoding="utf-8") as config_file:
+            config_file.write(STARTER_CONFIG)
+    except FileExistsError:
+        print("readfirst: .readfirst.json already exists; it was not changed.", file=sys.stderr)
+        return 1
+    except OSError as err:
+        print(f"readfirst: cannot create .readfirst.json: {err}; check directory permissions.", file=sys.stderr)
+        return 2
+    print("Created .readfirst.json.")
+    return 0
+
+
+def doctor_command(argv):
+    parser = argparse.ArgumentParser(prog="readfirst doctor", description="Check the local ReadFirst setup.")
+    parser.parse_args(argv)
+    if sys.version_info >= (3, 8):
+        print(f"OK Python {sys.version_info.major}.{sys.version_info.minor} is supported.")
+    else:
+        message = "Python is older than the supported minimum; install Python 3.8 or newer."
+        print("WARN " + message)
+
+    git_path = shutil.which("git")
+    if git_path:
+        print("OK Git is available.")
+    else:
+        message = "Git was not found on PATH; install Git to analyze repository changes."
+        print("WARN " + message)
+
+    root = os.getcwd()
+    if git_path:
+        try:
+            root = git("rev-parse", "--show-toplevel").strip()
+        except RuntimeError:
+            pass
+    config_path = os.path.join(root, ".readfirst.json")
+    if not os.path.exists(config_path):
+        message = "No .readfirst.json found; ReadFirst defaults will be used."
+        print("WARN " + message)
+    else:
+        try:
+            load_config(config_path, required=True)
+            print("OK .readfirst.json is valid.")
+        except (OSError, ValueError) as err:
+            message = f".readfirst.json is invalid: {err}; fix it or move it out of the repository."
+            print("WARN " + message)
+    return 0
+
+
+def is_large_diff(text):
+    return len(text) >= LARGE_DIFF_CHARS or text.count("\n@@ ") >= LARGE_DIFF_HUNKS
+
+
 def main(argv=None):
-    ap = argparse.ArgumentParser(prog="readfirst", description=__doc__)
-    ap.add_argument("--base", default="HEAD", help="compare against this branch or commit")
-    ap.add_argument("--patch", help="read a diff file instead of asking git ('-' for stdin)")
-    ap.add_argument("--coverage", help="coverage.py JSON, LCOV or Cobertura XML report")
-    ap.add_argument("--config", metavar="FILE", help="config JSON (default: repo-root .readfirst.json if present)")
-    ap.add_argument("--analyzers", type=parse_analyzers, default="none", metavar="none|auto|TOOLS",
-                    help="optional local analyzers (default: none)")
-    ap.add_argument("--history", action="store_true", help="include local co-change and fix-history signals")
-    ap.add_argument("--verify-tests", metavar="COMMAND",
-                    help="experimental: run this project test command on temporary repository copies")
-    ap.add_argument("--verify-timeout", type=int, default=300,
-                    help="timeout in seconds for each test run (default: 300)")
-    ap.add_argument("--markdown", action="store_true", help="output Markdown")
-    ap.add_argument("--json", action="store_true", help="output JSON")
-    ap.add_argument("--format", choices=["text", "github"], default="text",
-                    help="primary output format (default: text)")
-    ap.add_argument("--claims", metavar="FILE", help="the author's or agent's summary of the change (file or '-'); "
-                    "checked against the diff. With --base, commit messages are used automatically")
-    ap.add_argument("--html", metavar="FILE", help="also write a standalone HTML report to FILE")
-    ap.add_argument("--svg", metavar="FILE", help="also write a standalone terminal-style SVG report to FILE")
-    ap.add_argument("--sarif", metavar="FILE", help="write a SARIF 2.1.0 report to FILE")
-    ap.add_argument("--color", choices=["auto", "always", "never"], default="auto",
-                    help="color output mode (default: auto; NO_COLOR disables auto color)")
-    ap.add_argument("--fail-on", choices=["high", "medium"], help="exit 1 if anything at this level or above is flagged")
-    ap.add_argument("--top", type=int, default=15, help="how many items to show")
+    if argv is None:
+        argv = sys.argv[1:]
+    if argv and argv[0] == "init":
+        return init_command(argv[1:])
+    if argv and argv[0] == "doctor":
+        return doctor_command(argv[1:])
+
+    examples = ("Examples:\n"
+                "  readfirst --base origin/main\n"
+                "  readfirst --claims summary.txt --base origin/main\n"
+                "  readfirst --patch change.diff --json")
+    ap = argparse.ArgumentParser(
+        prog="readfirst",
+        description="Ranks which parts of a code change to review first and checks its summary.",
+        epilog=examples,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    inputs = ap.add_argument_group("Diff input")
+    inputs.add_argument("--base", default="HEAD", help="compare against this branch or commit")
+    inputs.add_argument("--patch", help="read a diff file instead of asking git ('-' for stdin)")
+    inputs.add_argument("--claims", metavar="FILE", help="summary file or '-' (with --base, commit messages are checked)")
+    analysis = ap.add_argument_group("Analysis")
+    analysis.add_argument("--coverage", help="coverage.py JSON, LCOV or Cobertura XML report")
+    analysis.add_argument("--config", metavar="FILE", help="config JSON (default: repo-root .readfirst.json if present)")
+    analysis.add_argument("--analyzers", type=parse_analyzers, default="none", metavar="none|auto|TOOLS",
+                          help="optional local analyzers (default: none)")
+    analysis.add_argument("--history", action="store_true", help="include local co-change and fix-history signals")
+    analysis.add_argument("--verify-tests", metavar="COMMAND",
+                          help="experimental: run this project test command on temporary repository copies")
+    analysis.add_argument("--verify-timeout", type=int, default=300,
+                          help="timeout in seconds for each test run (default: 300)")
+    reports = ap.add_argument_group("Reports")
+    reports.add_argument("--markdown", action="store_true", help="output Markdown")
+    reports.add_argument("--json", action="store_true", help="output JSON")
+    reports.add_argument("--format", choices=["text", "github"], default="text",
+                         help="primary output format (default: text)")
+    reports.add_argument("--html", metavar="FILE", help="also write a standalone HTML report to FILE")
+    reports.add_argument("--svg", metavar="FILE", help="also write a standalone terminal-style SVG report to FILE")
+    reports.add_argument("--sarif", metavar="FILE", help="write a SARIF 2.1.0 report to FILE")
+    reports.add_argument("--color", choices=["auto", "always", "never"], default="auto",
+                         help="color output mode (default: auto; NO_COLOR disables auto color)")
+    reports.add_argument("--fail-on", choices=["high", "medium"],
+                         help="exit 1 if anything at this level or above is flagged")
+    reports.add_argument("--top", type=int, default=15, help="how many items to show")
     ap.add_argument("--version", action="version", version=__version__)
     args = ap.parse_args(argv)
     if args.verify_timeout <= 0:
@@ -1181,36 +1272,79 @@ def main(argv=None):
     if args.format == "github" and (args.json or args.markdown):
         ap.error("--format github cannot be combined with --json or --markdown")
     try:
+        root = os.getcwd()
         try:
             root = git("rev-parse", "--show-toplevel").strip()
+        except FileNotFoundError:
+            if not args.patch:
+                print("readfirst: Git is not installed; install Git or use --patch FILE to analyze a diff.",
+                      file=sys.stderr)
+                return 2
         except RuntimeError:
-            root = os.getcwd()
-        if args.config:
-            config_path = os.path.abspath(args.config)
-        else:
-            config_path = os.path.join(root, ".readfirst.json")
-        config = load_config(config_path, required=bool(args.config))
+            if not args.patch:
+                print("readfirst: not in a Git repository; run inside one or use --patch FILE.",
+                      file=sys.stderr)
+                return 2
+
+        config_path = os.path.abspath(args.config) if args.config else os.path.join(root, ".readfirst.json")
+        try:
+            config = load_config(config_path, required=bool(args.config))
+        except FileNotFoundError:
+            print(f"readfirst: config file '{config_path}' was not found; check --config or omit it to use defaults.",
+                  file=sys.stderr)
+            return 2
+        except ValueError as err:
+            if "config file not found" in str(err):
+                print(f"readfirst: config file '{config_path}' was not found; check --config or omit it to use defaults.",
+                      file=sys.stderr)
+            else:
+                print(f"readfirst: invalid config '{config_path}': {err}; fix its JSON and values.",
+                      file=sys.stderr)
+            return 2
+
         coverage = None
         if args.coverage:
-            coverage = load_coverage(os.path.abspath(args.coverage))
+            try:
+                coverage = load_coverage(os.path.abspath(args.coverage))
+            except OSError as err:
+                print(f"readfirst: cannot read coverage file '{args.coverage}'; check the path and permissions.",
+                      file=sys.stderr)
+                return 2
         if args.patch == "-":
             text = sys.stdin.read()
         elif args.patch:
-            with open(args.patch, encoding="utf-8", errors="replace") as fh:
-                text = fh.read()
+            try:
+                with open(args.patch, encoding="utf-8", errors="replace") as fh:
+                    text = fh.read()
+            except OSError:
+                print(f"readfirst: cannot read patch file '{args.patch}'; check the path and permissions.",
+                      file=sys.stderr)
+                return 2
         else:
-            text = collect_diff(args.base)
+            try:
+                text = collect_diff(args.base)
+            except RuntimeError:
+                print(f"readfirst: cannot compare with base '{args.base}'; fetch it or choose a valid branch or commit.",
+                      file=sys.stderr)
+                return 2
         claims = None
         if args.claims == "-" and args.patch != "-":
             claims = sys.stdin.read()
         elif args.claims and args.claims != "-":
-            with open(args.claims, encoding="utf-8", errors="replace") as fh:
-                claims = fh.read()
+            try:
+                with open(args.claims, encoding="utf-8", errors="replace") as fh:
+                    claims = fh.read()
+            except OSError:
+                print(f"readfirst: cannot read summary file '{args.claims}'; check the path and permissions.",
+                      file=sys.stderr)
+                return 2
         elif not args.claims and not args.patch and args.base != "HEAD":
             claims = git("log", "--format=%B", f"{args.base}..HEAD", "--")
     except (OSError, RuntimeError, ValueError, KeyError, ET.ParseError) as err:
         print(f"readfirst: {err}", file=sys.stderr)
         return 2
+    if is_large_diff(text):
+        print("readfirst: large diff detected; analysis may take a moment.", file=sys.stderr)
     if not text.strip():
         print("No changes found.")
         return 0
