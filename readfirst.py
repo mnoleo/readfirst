@@ -64,6 +64,30 @@ RULE_WEIGHT_NAMES = {rule[1] for rule in RULES} | {
 }
 
 
+def render_rules_markdown():
+    rows = [
+        "# Rule reference",
+        "",
+        "Generated from `RULES` in `readfirst.py`; the test suite checks that this file stays in sync.",
+        "Scores are default points. Configured weights can override them.",
+        "",
+        "| Default points | Rule label | Match source |",
+        "|---:|---|---|",
+    ]
+    for points, name, path_pattern, added_pattern, removed_pattern in RULES:
+        sources = []
+        if path_pattern:
+            sources.append("path regex: `" + path_pattern.replace("|", "&#124;") + "`")
+        if added_pattern:
+            sources.append("added-line regex: `" + added_pattern.replace("|", "&#124;") + "`")
+        if removed_pattern:
+            sources.append("removed-line regex: `" + removed_pattern.replace("|", "&#124;") + "`")
+        if not sources:
+            sources.append("Changed lines")
+        rows.append(f"| {points} | {name} | {'; '.join(sources)} |")
+    return "\n".join(rows) + "\n"
+
+
 def empty_config():
     return {"ignore_paths": [], "sensitive_paths": [], "rule_weights": {}}
 

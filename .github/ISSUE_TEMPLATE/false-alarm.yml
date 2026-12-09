@@ -1,0 +1,47 @@
+name: False alarm or missed finding
+description: Report a false alarm or a change ReadFirst did not flag
+title: "[Finding] "
+labels:
+  - false-alarm
+body:
+  - type: markdown
+    attributes:
+      value: Do not include secrets, private source, or other sensitive information. Redact examples before submitting.
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened?
+      options:
+        - ReadFirst flagged a change that was not risky
+        - ReadFirst did not flag a change I expected it to flag
+        - Other report issue
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ReadFirst version
+      placeholder: Version shown by readfirst --version
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: Explain what you expected ReadFirst to report.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include the rule label or a redacted report excerpt if available.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Redacted reproduction
+      description: Provide the smallest diff or command that demonstrates the issue. Remove sensitive content.
+    validations:
+      required: false

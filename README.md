@@ -30,6 +30,8 @@ readfirst --coverage coverage.json
 
 Install with `pip install .` or run `python readfirst.py`. ReadFirst uses only the Python standard library and runs offline. Reports include up to three changed-line previews per flagged item. `--html report.html` writes a standalone light/dark report, `--svg report.svg` writes a terminal-style image, and `--color auto|always|never` controls terminal colors. `NO_COLOR` disables automatic colors.
 
+For a starter configuration, run `readfirst init`; it will not overwrite an existing `.readfirst.json`. Run `readfirst doctor` to check Python, Git, and configuration status.
+
 ## GitHub Action
 
 Use `actions/checkout@v4` with `fetch-depth: 0`, then `mnoleo/readfirst@main`. The ranked report is added to the Actions run summary. Set `fail-on: high` only if you want high-risk findings to fail the check.
@@ -75,6 +77,8 @@ ReadFirst loads `.readfirst.json` from the repository root when present; `--conf
 
 An added line containing `readfirst: ignore` suppresses findings for its entire hunk. `--verify-timeout` defaults to 300 seconds per test run.
 
+More detail: [rules](docs/rules.md), [configuration](docs/config.md), [CI setup](docs/ci.md), and [troubleshooting](docs/troubleshooting.md).
+
 ## Benchmark
 
 | Language | Project | Cases | Random | Biggest hunk first | ReadFirst |
@@ -103,6 +107,28 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 
 Please open an issue for false alarms or misses.
 
+## FAQ
+
+### Can ReadFirst run outside a Git repository?
+
+Yes. Pass a saved diff with `--patch FILE`. Normal working-tree analysis and `--base` comparisons need a Git repository.
+
+### Does it execute project code?
+
+Normal analysis does not execute changed code. The optional experimental `--verify-tests "COMMAND"` runs the supplied project test command in temporary copies; it is not a sandbox.
+
+### Does ReadFirst send source code elsewhere?
+
+The core runs locally and offline. If you select an external analyzer, its behavior and any network use depend on that tool and its configuration.
+
+### What does an empty report mean?
+
+No configured rule matched the analyzed changes. It does not prove that the changes are safe; see [Honest limits](#honest-limits).
+
+### Where can I report a false alarm or missed finding?
+
+Open a [false alarm or missed finding issue](https://github.com/mnoleo/readfirst/issues/new?template=false-alarm.yml), with sensitive information removed.
+
 ## How it compares
 
 - [git-sift](https://pypi.org/project/git-sift/) — an interactive CLI that orders changed files by risk and guides file-by-file review.
@@ -118,6 +144,8 @@ python -m unittest discover -s tests
 ```
 
 Python 3.9 to 3.13 are tested in CI.
+
+See the [changelog](CHANGELOG.md), [contribution guide](CONTRIBUTING.md), and [security reporting instructions](SECURITY.md).
 
 ## License
 
