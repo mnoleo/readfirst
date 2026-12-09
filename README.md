@@ -48,13 +48,22 @@ permissions:
 
 Removed assertions, skipped tests, deleted test files, removed permission checks, possible hard-coded secrets, destructive SQL, disabled TLS verification, swallowed exceptions, shell/eval, auth/payment paths, migrations, CI/deploy files, dependency manifests, and changed lines not covered by tests. Lock files, minified/vendored/dist files and snapshots are folded away.
 
-## Optional reports and configuration
+## Optional features
 
-`readfirst --format github` prints workflow annotations for flagged items. `readfirst --sarif report.sarif` writes SARIF 2.1.0; uploading it to GitHub code scanning may require GitHub Advanced Security on private repositories, depending on the plan.
+| Option | What it needs | Default and measurement |
+|---|---|---|
+| `--format github` | Nothing beyond ReadFirst; emits workflow annotations. | Off; ranking and annotation output are not separately benchmarked. |
+| `--sarif FILE` | Nothing beyond ReadFirst; writes SARIF 2.1.0. Uploading to GitHub code scanning may require GitHub Advanced Security on private repositories. | Off; not a ranking measure. |
+| Action `comment: true` | A pull request workflow with `pull-requests: write`. | Off; comment delivery is not benchmarked. |
+| `.readfirst.json` or `--config FILE` | JSON settings for ignored paths, extra sensitive paths, or rule weights. Invalid settings produce an error. | No custom settings by default; not benchmarked. |
+| `readfirst: ignore` on an added line | Nothing; suppresses findings for that hunk. | No suppressions by default; not benchmarked. |
+| `--analyzers none|auto|ruff,bandit,semgrep,eslint` | Any selected analyzer must already be on `PATH`; ReadFirst does not install tools. | `none`; analyzer results have not been benchmarked. |
+| `--history` | A local Git repository with history. | Off; evaluated on Click and five held-out projects with mixed results, so it remains off. |
+| `--verify-tests "COMMAND"` and `--verify-timeout SECONDS` | The project's test command and dependencies. It executes project code in temporary copies and is not a sandbox. | Off; experimental, prototyped on Click and Flask; see [the prototype report](./study/PROTOTYPE_VERIFY.md). |
 
-`--analyzers ruff,bandit,semgrep,eslint` optionally runs the named tools already installed on `PATH`; `auto` selects all four, and `none` is the default. ReadFirst does not install them. Findings are kept only when they point to added lines in changed files. Analyzer behavior and any network use are controlled by each external tool and its configuration; analyzer results have not been measured in the benchmark.
+Configuration accepts `ignore_paths` glob patterns, `sensitive_paths` regular expressions, and `rule_weights` overrides keyed by exact rule label. Weights must be integers from 0 to 100. For example:
 
-ReadFirst loads `.readfirst.json` from the repository root when present; `--config FILE` selects a different file. It accepts `ignore_paths` glob patterns, `sensitive_paths` regular expressions, and `rule_weights` overrides keyed by exact rule label. Weights must be integers from 0 to 100. Invalid JSON, keys, patterns, or values are reported as errors. For example:
+ReadFirst loads `.readfirst.json` from the repository root when present; `--config FILE` selects a different file. Analyzer behavior and any network use are controlled by each external tool and its configuration.
 
 ```json
 {
@@ -64,9 +73,7 @@ ReadFirst loads `.readfirst.json` from the repository root when present; `--conf
 }
 ```
 
-An added line containing `readfirst: ignore` suppresses findings for its entire hunk.
-
-`--verify-tests "COMMAND"` is an experimental, opt-in check. It runs the project's test command on temporary copies, first as a baseline and then with up to three HIGH or MEDIUM hunks reversed. It needs the project's test command and dependencies, executes project code, and leaves the working tree unchanged. It is not a sandbox; use it only with trusted repositories. `--verify-timeout` sets the timeout for each test run (default: 300 seconds). A prototype checked 20 recent commits each in Click and Flask; Requests was skipped after its local baseline failed. See [the prototype report](./study/PROTOTYPE_VERIFY.md).
+An added line containing `readfirst: ignore` suppresses findings for its entire hunk. `--verify-timeout` defaults to 300 seconds per test run.
 
 ## Benchmark
 
@@ -87,8 +94,10 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 
 - Rules are heuristics; expect false positives and misses. A low rank is not a safety guarantee.
 - The SZZ-style benchmark is approximate, covers three Python and three JS/TS projects, and measures ranking only—not coverage or summary checks.
+- History signals were evaluated on Click and five held-out projects; held-out results were mixed, so the feature remains off by default. See the separate history table in [BENCHMARK.md](benchmark/BENCHMARK.md).
 - Optional analyzer results have not been benchmarked; they depend on the installed tool versions and configurations.
-- The experimental test check has only been prototyped on Click and Flask; one Requests baseline could not pass locally. It is slow and depends on the project's tests and environment.
+- The experimental test check has only been prototyped on Click and Flask; Requests was skipped after its local baseline failed. It is slow, depends on the project's tests and environment, and a passing run does not prove that no test noticed a change.
+- GitHub annotations, SARIF output, sticky comments, configuration, and inline suppressions have not been measured for ranking accuracy.
 - Coverage input has only been tested with small hand-made examples, not broadly across real projects.
 - The summary check is keyword-based and can raise false alarms or miss claims. Its false alarm rate has not been re-measured on real data since the last fix.
 

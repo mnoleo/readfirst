@@ -26,6 +26,8 @@ Overall: top 1 is 17% random / 38% biggest-first / 39% ReadFirst.
 
 The history option suggests files that changed with a reviewed file at least five times in its last 100 file-affecting commits, excluding files already in the current change. It also adds a capped rank weight for fix-like commits touching that file among the preceding 500 repository commits. The cap of three rank points was selected using Click only.
 
+The experimental test verifier has a separate prototype study in [study/PROTOTYPE_VERIFY.md](../study/PROTOTYPE_VERIFY.md); its test outcomes are not included in the ranking percentages in this document.
+
 The SZZ evaluation computes history at the parent of each change being tested, so later commits cannot affect the signal. Only cases with at least three hunks count. Each project samples up to 120 eligible fix commits. Python uses full-history clones; JavaScript/TypeScript fix commits are selected from the most recent 500 commits, matching the original benchmark window. Held-out projects use unchanged weights.
 
 | project | cases | ReadFirst top 3 | with history (cap 3) top 3 | co-change suggestions | suggestions also touched by later fix |

@@ -1,6 +1,6 @@
 [project]
 name = "readfirst"
-version = "0.5.0"
+version = "0.6.0"
 description = "Ranks code changes for review and checks whether a summary matches the diff."
 readme = "README.md"
 requires-python = ">=3.8"
