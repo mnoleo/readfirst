@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640"
+     role="img" aria-labelledby="title description">
+  <title id="title">ReadFirst</title>
+  <desc id="description">ReadFirst ranks which parts of a code change to review first, and checks whether the author's or AI agent's summary matches what the change really did.</desc>
+  <style>
+    .window { fill: #111318; }
+    .bar { fill: #252830; }
+    .title { fill: #f3f4f6; }
+    .pitch { fill: #cbd5e1; }
+    @media (prefers-color-scheme: light) {
+      .window { fill: #f7f8fa; }
+      .bar { fill: #e6e8ed; }
+      .title { fill: #20242b; }
+      .pitch { fill: #414a59; }
+    }
+  </style>
+  <rect class="window" x="32" y="32" width="1216" height="576" rx="22"/>
+  <path class="bar" d="M54 32h1172a22 22 0 0 1 22 22v48H32V54a22 22 0 0 1 22-22z"/>
+  <circle cx="70" cy="76" r="8" fill="#f87171"/>
+  <circle cx="100" cy="76" r="8" fill="#fbbf24"/>
+  <circle cx="130" cy="76" r="8" fill="#4ade80"/>
+  <text class="title" x="640" y="264" text-anchor="middle"
+        font-family="Consolas, Menlo, monospace" font-size="76" font-weight="600">ReadFirst</text>
+  <text class="pitch" x="640" y="346" text-anchor="middle"
+        font-family="system-ui, sans-serif" font-size="30">
+    <tspan x="640">ReadFirst ranks which parts of a code change to review first,</tspan>
+    <tspan x="640" dy="48">and checks whether the author's or AI agent's summary</tspan>
+    <tspan x="640" dy="48">matches what the change really did.</tspan>
+  </text>
+</svg>
