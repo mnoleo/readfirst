@@ -1,2 +1,2 @@
 def evaluate(source):
-    return eval(source)
+    return exec(source)
