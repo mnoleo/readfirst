@@ -1,0 +1,5870 @@
+[
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c70197ad",
+  "intro": "12c37124",
+  "path": "lib/response.js",
+  "hunks": 19,
+  "rank": 16.0,
+  "rank_biggest_first": 16.0,
+  "score": 0.5,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 7,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 9.5,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "c70197ad",
+  "intro": "12c37124",
+  "path": "lib/utils.js",
+  "hunks": 19,
+  "rank": 16.0,
+  "rank_biggest_first": 16.0,
+  "score": 0.5,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 12,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 9.5,
+  "rank_history_cap_3": 8.0,
+  "rank_history_cap_5": 8.0,
+  "rank_history_cap_10": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 21,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 24,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.5,
+    "size": 29,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 33.5,
+    "size": 65,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "8c2fcfcb",
+  "intro": "566720be",
+  "path": "lib/request.js",
+  "hunks": 15,
+  "rank": 4.0,
+  "rank_biggest_first": 3.0,
+  "score": 14.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 4,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 7,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 64.0,
+    "size": 38,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 62.0,
+    "size": 113,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 97,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "8c2fcfcb",
+  "intro": "03dc3671",
+  "path": "lib/response.js",
+  "hunks": 11,
+  "rank": 6.0,
+  "rank_biggest_first": 4.0,
+  "score": 5.5,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 11,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 39.0,
+    "size": 64,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 18,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 34.5,
+    "size": 65,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "8c2fcfcb",
+  "intro": "b565e258",
+  "path": "lib/response.js",
+  "hunks": 7,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 39.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 39.0,
+    "size": 64,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 18,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 34.5,
+    "size": 65,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "8c2fcfcb",
+  "intro": "b565e258",
+  "path": "lib/response.js",
+  "hunks": 7,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 39.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "9efc29e2",
+  "intro": "a0276c6c",
+  "path": "lib/response.js",
+  "hunks": 11,
+  "rank": 6.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.0,
+  "history_fix_commits": 11,
+  "cochange_recommendations": 9,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 5.5,
+  "rank_history_cap_5": 5.5,
+  "rank_history_cap_10": 5.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 32,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 26,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 22,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 86,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 397,
+    "cf": 47,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 28,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 153,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 86.0,
+    "size": 124,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 18,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 60.0,
+    "size": 30,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 69.0,
+    "size": 48,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 46.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7ec5dd2b",
+  "intro": "f41d09a3",
+  "path": "lib/router/route.js",
+  "hunks": 36,
+  "rank": 5.0,
+  "rank_biggest_first": 3.0,
+  "score": 50.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 32,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 26,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 22,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 86,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 397,
+    "cf": 47,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 28,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 153,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 86.0,
+    "size": 124,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 18,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 60.0,
+    "size": 30,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 69.0,
+    "size": 48,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 46.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7ec5dd2b",
+  "intro": "f41d09a3",
+  "path": "lib/router/route.js",
+  "hunks": 36,
+  "rank": 5.0,
+  "rank_biggest_first": 3.0,
+  "score": 50.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 32,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 26,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 22,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 86,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 397,
+    "cf": 47,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 28,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 153,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 86.0,
+    "size": 124,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 18,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 60.0,
+    "size": 30,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 69.0,
+    "size": 48,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 46.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7ec5dd2b",
+  "intro": "f41d09a3",
+  "path": "lib/router/route.js",
+  "hunks": 36,
+  "rank": 5.0,
+  "rank_biggest_first": 3.0,
+  "score": 50.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 32,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 26,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 22,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 86,
+    "cf": 15,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 22,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 47,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 397,
+    "cf": 47,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 135,
+    "cf": 28,
+    "t": true
+   },
+   {
+    "s": 40.0,
+    "size": 153,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 86.0,
+    "size": 124,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 18,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 60.0,
+    "size": 30,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 69.0,
+    "size": 48,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 46.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7ec5dd2b",
+  "intro": "f41d09a3",
+  "path": "lib/router/route.js",
+  "hunks": 36,
+  "rank": 5.0,
+  "rank_biggest_first": 3.0,
+  "score": 50.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "af104384",
+  "path": "lib/application.js",
+  "hunks": 12,
+  "rank": 7.5,
+  "rank_biggest_first": 7.5,
+  "score": 1.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 8,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.5,
+  "rank_history_cap_3": 8.0,
+  "rank_history_cap_5": 8.5,
+  "rank_history_cap_10": 8.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 22.5,
+    "size": 37,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "10502480",
+  "path": "lib/application.js",
+  "hunks": 21,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 17,
+  "cochange_fix_matches": 3,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 22.5,
+    "size": 37,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 17,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "10502480",
+  "path": "lib/application.js",
+  "hunks": 21,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 22.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 17,
+  "cochange_fix_matches": 3,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "af104384",
+  "path": "lib/response.js",
+  "hunks": 12,
+  "rank": 7.5,
+  "rank_biggest_first": 7.5,
+  "score": 1.0,
+  "history_fix_commits": 12,
+  "cochange_recommendations": 6,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.5,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "246f6f5a",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.5,
+  "history_fix_commits": 18,
+  "cochange_recommendations": 12,
+  "cochange_fix_matches": 2,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 8.0,
+    "size": 14,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 29.5,
+    "size": 57,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "d1277239",
+  "intro": "315e79e9",
+  "path": "examples/search/index.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 29.5,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "d1277239",
+  "intro": "8eb95ae5",
+  "path": "examples/search/index.js",
+  "hunks": 23,
+  "rank": 13.0,
+  "rank_biggest_first": 11.5,
+  "score": 1.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 15.0,
+  "rank_history_cap_3": 15.0,
+  "rank_history_cap_5": 15.0,
+  "rank_history_cap_10": 15.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 8.0,
+    "size": 14,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 29.5,
+    "size": 57,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "d1277239",
+  "intro": "315e79e9",
+  "path": "examples/search/index.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 29.5,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 8.0,
+    "size": 14,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 29.5,
+    "size": 57,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "d1277239",
+  "intro": "315e79e9",
+  "path": "examples/search/index.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 29.5,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 6,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 34,
+    "cf": 5,
+    "t": false
+   }
+  ],
+  "fix": "74beeac0",
+  "intro": "9302acc5",
+  "path": "lib/router/route.js",
+  "hunks": 22,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 7.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 8,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.5,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.5,
+    "size": 25,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "74beeac0",
+  "intro": "7f26cfca",
+  "path": "lib/router/route.js",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 12.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 9,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 25,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 17,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 29,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 34,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 17,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 39.5,
+    "size": 71,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 35.0,
+    "size": 30,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "18e5985b",
+  "intro": "c21226aa",
+  "path": "lib/response.js",
+  "hunks": 19,
+  "rank": 7.0,
+  "rank_biggest_first": 6.5,
+  "score": 13.5,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 5,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 7.0,
+  "rank_history_cap_3": 7.0,
+  "rank_history_cap_5": 7.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.0,
+    "size": 22,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "18e5985b",
+  "intro": "48940e61",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 15.0,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 11,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.5,
+    "size": 21,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 48.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "18e5985b",
+  "intro": "b43205ca",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 1.0,
+  "score": 14.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 12,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 18.5,
+    "size": 33,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 26,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "6b4c4f54",
+  "intro": "f8b954bc",
+  "path": "lib/router/index.js",
+  "hunks": 11,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 18.5,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 7,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "54271f69",
+  "intro": "980d881e",
+  "path": "lib/response.js",
+  "hunks": 5,
+  "rank": 2.5,
+  "rank_biggest_first": 1.0,
+  "score": 2.0,
+  "history_fix_commits": 14,
+  "cochange_recommendations": 10,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.5,
+  "rank_history_cap_3": 2.5,
+  "rank_history_cap_5": 2.5,
+  "rank_history_cap_10": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "89bb531b",
+  "intro": "68352895",
+  "path": "lib/response.js",
+  "hunks": 8,
+  "rank": 7.0,
+  "rank_biggest_first": 5.0,
+  "score": 1.0,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 10,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 7.0,
+  "rank_history_cap_3": 7.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 5.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9dd0e7af",
+  "intro": "b2382a73",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0,
+  "history_fix_commits": 12,
+  "cochange_recommendations": 8,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9dd0e7af",
+  "intro": "b2382a73",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0,
+  "history_fix_commits": 12,
+  "cochange_recommendations": 8,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9dd0e7af",
+  "intro": "b2382a73",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0,
+  "history_fix_commits": 12,
+  "cochange_recommendations": 8,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 12,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9dd0e7af",
+  "intro": "b2382a73",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0,
+  "history_fix_commits": 12,
+  "cochange_recommendations": 8,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 30,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 11.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "d0e166c3",
+  "intro": "71540147",
+  "path": "lib/response.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.0,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 10,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9a34acf0",
+  "intro": "18e5985b",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 4.5,
+  "history_fix_commits": 15,
+  "cochange_recommendations": 11,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9a34acf0",
+  "intro": "18e5985b",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 4.5,
+  "history_fix_commits": 15,
+  "cochange_recommendations": 11,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 7,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 7,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 13.5,
+    "size": 25,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "9a34acf0",
+  "intro": "18e5985b",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 4.5,
+  "history_fix_commits": 15,
+  "cochange_recommendations": 11,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 25,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 15,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 17,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 19.5,
+    "size": 29,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 34,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 20.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 17,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 39.5,
+    "size": 71,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 35.0,
+    "size": 30,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "9a34acf0",
+  "intro": "c21226aa",
+  "path": "lib/response.js",
+  "hunks": 19,
+  "rank": 7.0,
+  "rank_biggest_first": 6.5,
+  "score": 13.5,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 5,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 7.0,
+  "rank_history_cap_3": 7.0,
+  "rank_history_cap_5": 7.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 30,
+    "cf": 12,
+    "t": true
+   },
+   {
+    "s": 11.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 22,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "f275e87d",
+  "intro": "71540147",
+  "path": "lib/response.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.0,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 10,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 25.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "82de4de5",
+  "intro": "8eb95ae5",
+  "path": "examples/downloads/index.js",
+  "hunks": 23,
+  "rank": 6.0,
+  "rank_biggest_first": 4.0,
+  "score": 2.5,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 5,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 19,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 30,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "da4d763f",
+  "intro": "0867302d",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 0.5,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 11,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 8.5,
+    "size": 15,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "da4d763f",
+  "intro": "a003cfab",
+  "path": "lib/response.js",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.0,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 9,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 16.5,
+    "size": 19,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 30,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "da4d763f",
+  "intro": "0867302d",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 16.5,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 11,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 16.5,
+    "size": 19,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 9.0,
+    "size": 16,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 30,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "da4d763f",
+  "intro": "0867302d",
+  "path": "lib/response.js",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 16.5,
+  "history_fix_commits": 13,
+  "cochange_recommendations": 11,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "a003cfab",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 6.5,
+  "rank_biggest_first": 6.5,
+  "score": 9.0,
+  "history_fix_commits": 18,
+  "cochange_recommendations": 12,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.5,
+  "rank_history_cap_3": 6.5,
+  "rank_history_cap_5": 6.5,
+  "rank_history_cap_10": 6.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 92,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 121,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 51.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 85.0,
+    "size": 171,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ae265a90",
+  "intro": "cec0c06a",
+  "path": "lib/request.js",
+  "hunks": 28,
+  "rank": 25.0,
+  "rank_biggest_first": 22.0,
+  "score": 1.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 5,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 23.5,
+  "rank_history_cap_3": 23.5,
+  "rank_history_cap_5": 23.5,
+  "rank_history_cap_10": 23.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 8,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 92,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 121,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 63.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 51.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 85.0,
+    "size": 171,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ae265a90",
+  "intro": "cec0c06a",
+  "path": "lib/request.js",
+  "hunks": 28,
+  "rank": 25.0,
+  "rank_biggest_first": 22.0,
+  "score": 1.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 5,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 23.5,
+  "rank_history_cap_3": 23.5,
+  "rank_history_cap_5": 23.5,
+  "rank_history_cap_10": 23.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "ae265a90",
+  "intro": "4e2677fe",
+  "path": "lib/request.js",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 2.5,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 120,
+    "cf": 19,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 16,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "631ada0c",
+  "intro": "ec8daf0e",
+  "path": "lib/router/index.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0,
+  "history_fix_commits": 10,
+  "cochange_recommendations": 13,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 120,
+    "cf": 19,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 16,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "631ada0c",
+  "intro": "ec8daf0e",
+  "path": "lib/router/index.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0,
+  "history_fix_commits": 10,
+  "cochange_recommendations": 13,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 120,
+    "cf": 19,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 16,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "631ada0c",
+  "intro": "ec8daf0e",
+  "path": "lib/router/index.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0,
+  "history_fix_commits": 10,
+  "cochange_recommendations": 13,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 120,
+    "cf": 19,
+    "t": true
+   },
+   {
+    "s": 11.5,
+    "size": 23,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 12.0,
+    "size": 16,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 15,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "631ada0c",
+  "intro": "ec8daf0e",
+  "path": "lib/router/index.js",
+  "hunks": 6,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0,
+  "history_fix_commits": 10,
+  "cochange_recommendations": 13,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 49,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.0,
+    "size": 36,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 29.5,
+    "size": 53,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "6cd404eb",
+  "intro": "2cccbc18",
+  "path": "lib/request.js",
+  "hunks": 10,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 14.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 13,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 49,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 20.0,
+    "size": 36,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 29.5,
+    "size": 53,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "6cd404eb",
+  "intro": "2cccbc18",
+  "path": "lib/request.js",
+  "hunks": 10,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 14.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 13,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "6cd404eb",
+  "intro": "fce3d14b",
+  "path": "lib/request.js",
+  "hunks": 4,
+  "rank": 2.5,
+  "rank_biggest_first": 2.5,
+  "score": 1.0,
+  "history_fix_commits": 7,
+  "cochange_recommendations": 16,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.5,
+  "rank_history_cap_3": 2.5,
+  "rank_history_cap_5": 2.5,
+  "rank_history_cap_10": 2.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "58553394",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.5,
+  "history_fix_commits": 18,
+  "cochange_recommendations": 12,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "58553394",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.5,
+  "history_fix_commits": 18,
+  "cochange_recommendations": 12,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 11.5,
+    "size": 19,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 12,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 18,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 13,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 41,
+    "cf": 5,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.0,
+    "size": 14,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 22,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "58553394",
+  "intro": "bb53b20d",
+  "path": "lib/response.js",
+  "hunks": 27,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 25.5,
+  "history_fix_commits": 18,
+  "cochange_recommendations": 12,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 56,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 40,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 48.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 12.5,
+    "size": 25,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 664,
+    "cf": 31,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 387,
+    "cf": 21,
+    "t": false
+   },
+   {
+    "s": 95.0,
+    "size": 813,
+    "cf": 19,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 441,
+    "cf": 18,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 734,
+    "cf": 33,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.0,
+    "size": 50,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 22.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 23.0,
+    "size": 34,
+    "cf": 6,
+    "t": false
+   }
+  ],
+  "fix": "9d8223d9",
+  "intro": "121fe998",
+  "path": "lib/request.js",
+  "hunks": 59,
+  "rank": 25.5,
+  "rank_biggest_first": 24.5,
+  "score": 2.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 10,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 25.0,
+  "rank_history_cap_3": 24.0,
+  "rank_history_cap_5": 33.0,
+  "rank_history_cap_10": 40.0
+ }
+]

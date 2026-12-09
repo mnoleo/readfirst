@@ -398,6 +398,72 @@ class AnalyzerTests(unittest.TestCase):
         self.assertIn("not found on PATH, skipped: ruff", rf.render(result))
 
 
+class HistoryTests(unittest.TestCase):
+    def git(self, root, *args):
+        import subprocess
+        subprocess.run(["git", "-C", root, *args], check=True, capture_output=True, text=True)
+
+    def commit(self, root, message):
+        self.git(root, "add", ".")
+        self.git(root, "commit", "-m", message)
+        return self.git_output(root, "rev-parse", "HEAD")
+
+    def git_output(self, root, *args):
+        import subprocess
+        return subprocess.run(["git", "-C", root, *args], check=True, capture_output=True,
+                              text=True).stdout.strip()
+
+    def test_cochange_threshold_hotspots_and_as_of_revision(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.git(root, "init", "-q")
+            self.git(root, "config", "user.email", "readfirst@example.test")
+            self.git(root, "config", "user.name", "ReadFirst Tests")
+            with open(os.path.join(root, "a.py"), "w", encoding="utf-8") as fh:
+                fh.write("value = 0\n")
+            self.commit(root, "Initial files")
+
+            for index in range(5):
+                if index == 0:
+                    with open(os.path.join(root, "b.py"), "w", encoding="utf-8") as fh:
+                        fh.write("value = 0\n")
+                for name in ("a.py", "b.py"):
+                    with open(os.path.join(root, name), "a", encoding="utf-8") as fh:
+                        fh.write(f"value = {index + 1}\n")
+                self.commit(root, f"Fix paired behavior {index}")
+
+            with open(os.path.join(root, "a.py"), "a", encoding="utf-8") as fh:
+                fh.write("value = 6\n")
+            target = self.commit(root, "Fix target file")
+            before = rf.history_for_path(root, target + "^", "a.py")
+            after = rf.history_for_path(root, target, "a.py")
+            self.assertEqual(before["cochanges"], {"b.py": 5})
+            self.assertEqual(before["fix_commits"], 5)
+            self.assertEqual(after["fix_commits"], 6)
+
+            patch = diff("a.py", added=['API_KEY = "abcdefgh123456"'])
+            result = rf.analyze(patch)
+            initial_rank = result["items"][0]["rank"]
+            rf.apply_history(result, patch, root, target + "^")
+            self.assertEqual(result["items"][0]["rank"], initial_rank + 3)
+            self.assertTrue(any("usually changes together with b.py, not changed here" in reason
+                                for item in result["items"] for reason in item["reasons"]))
+            self.assertTrue(any("touched by 5 fix commits" in reason
+                                for item in result["items"] for reason in item["reasons"]))
+
+    def test_hotspots_only_count_fixes_in_last_500_repository_commits(self):
+        from unittest.mock import patch
+
+        old_fix, recent_fix = "1" * 40, "2" * 40
+        path_history = f"{old_fix}\x1fFix old behavior\n{recent_fix}\x1fFix recent behavior\n"
+        repository_history = f"{recent_fix}\x1fFix recent behavior\n"
+        changed_files = f"COMMIT:{old_fix}\na.py\nCOMMIT:{recent_fix}\na.py\n"
+        with tempfile.TemporaryDirectory() as root:
+            with patch.object(rf, "_git_history",
+                              side_effect=[path_history, repository_history, changed_files]):
+                result = rf.history_for_path(root, "parent", "a.py")
+        self.assertEqual(result["fix_commits"], 1)
+
+
 class ClaimTests(unittest.TestCase):
     def run_claims(self, claims, *diffs):
         return rf.analyze("".join(diffs), None, claims)

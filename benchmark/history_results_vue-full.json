@@ -1,0 +1,5672 @@
+[
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 18.5,
+    "size": 37,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 21,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 21.5,
+    "size": 35,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 24.0,
+    "size": 40,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "21738b52",
+  "intro": "a4440c01",
+  "path": "packages/compiler-sfc/src/compileTemplate.ts",
+  "hunks": 11,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 10.5,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 14,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "34a0ded4",
+  "intro": "99009eee",
+  "path": "packages/compiler-core/src/transforms/vFor.ts",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 11.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 14,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "34a0ded4",
+  "intro": "99009eee",
+  "path": "packages/compiler-core/src/transforms/vFor.ts",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 11.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 14,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "34a0ded4",
+  "intro": "99009eee",
+  "path": "packages/compiler-core/src/transforms/vFor.ts",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 11.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 9,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 14,
+    "cf": 4,
+    "t": true
+   }
+  ],
+  "fix": "34a0ded4",
+  "intro": "99009eee",
+  "path": "packages/compiler-core/src/transforms/vFor.ts",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 11.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 28.0,
+    "size": 52,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "f5b3bf26",
+  "intro": "7f299439",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0,
+  "history_fix_commits": 10,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 28.0,
+    "size": 52,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "f5b3bf26",
+  "intro": "7f299439",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0,
+  "history_fix_commits": 10,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 14.0,
+    "size": 28,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 27.5,
+    "size": 55,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 21,
+    "cf": 7,
+    "t": true
+   },
+   {
+    "s": 9.0,
+    "size": 10,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "718f782b",
+  "intro": "ef82a267",
+  "path": "packages/shared/src/looseEqual.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 17.5,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 45.0,
+    "size": 84,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 11.0,
+    "size": 14,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "79b80b7a",
+  "intro": "5300ead5",
+  "path": "packages/runtime-core/src/apiAsyncComponent.ts",
+  "hunks": 5,
+  "rank": 5.0,
+  "rank_biggest_first": 4.5,
+  "score": 0.5,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 5.0,
+  "rank_history_cap_3": 5.0,
+  "rank_history_cap_5": 5.0,
+  "rank_history_cap_10": 5.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 45.0,
+    "size": 84,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 14,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "79b80b7a",
+  "intro": "5300ead5",
+  "path": "packages/runtime-core/src/apiAsyncComponent.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 11.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 24.5,
+    "size": 47,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 14.0,
+    "size": 20,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 1.5,
+    "size": 1,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "bbadb238",
+  "intro": "024cf06d",
+  "path": "packages/runtime-core/src/hydration.ts",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 14.0,
+  "history_fix_commits": 5,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 45.0,
+    "size": 80,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 22,
+    "cf": 2,
+    "t": true
+   }
+  ],
+  "fix": "6cda71d4",
+  "intro": "702284f6",
+  "path": "packages/runtime-core/src/apiSetupHelpers.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 13.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 9.0,
+    "size": 18,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 10,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 15,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "6eaecc14",
+  "intro": "24684647",
+  "path": "packages/runtime-dom/src/directives/vModel.ts",
+  "hunks": 4,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 3.5,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 26.0,
+    "size": 48,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "6eaecc14",
+  "intro": "eb89e935",
+  "path": "packages/runtime-dom/src/directives/vModel.ts",
+  "hunks": 4,
+  "rank": 3.5,
+  "rank_biggest_first": 3.5,
+  "score": 1.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.5,
+  "rank_history_cap_3": 3.5,
+  "rank_history_cap_5": 3.5,
+  "rank_history_cap_10": 3.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 208,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 42,
+    "cf": 9,
+    "t": true
+   }
+  ],
+  "fix": "a47af770",
+  "intro": "2dbcea8f",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 30.0,
+  "history_fix_commits": 19,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 208,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 42,
+    "cf": 9,
+    "t": true
+   }
+  ],
+  "fix": "a47af770",
+  "intro": "2dbcea8f",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 30.0,
+  "history_fix_commits": 19,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 208,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 42,
+    "cf": 9,
+    "t": true
+   }
+  ],
+  "fix": "a47af770",
+  "intro": "2dbcea8f",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 30.0,
+  "history_fix_commits": 19,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 208,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 30.0,
+    "size": 42,
+    "cf": 9,
+    "t": true
+   }
+  ],
+  "fix": "a47af770",
+  "intro": "2dbcea8f",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 30.0,
+  "history_fix_commits": 19,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 56,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "0243a792",
+  "intro": "dc4dd594",
+  "path": "packages/runtime-dom/src/components/TransitionGroup.ts",
+  "hunks": 4,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 4.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 56,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "0243a792",
+  "intro": "dc4dd594",
+  "path": "packages/runtime-dom/src/components/TransitionGroup.ts",
+  "hunks": 4,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 4.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 56,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "0243a792",
+  "intro": "dc4dd594",
+  "path": "packages/runtime-dom/src/components/TransitionGroup.ts",
+  "hunks": 4,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 4.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 56,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "0243a792",
+  "intro": "dc4dd594",
+  "path": "packages/runtime-dom/src/components/TransitionGroup.ts",
+  "hunks": 4,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 4.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 25,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "b8543dcf",
+  "intro": "38577161",
+  "path": "packages/compiler-core/src/errors.ts",
+  "hunks": 5,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.5,
+  "rank_history_cap_5": 3.5,
+  "rank_history_cap_10": 3.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 25,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "b8543dcf",
+  "intro": "38577161",
+  "path": "packages/compiler-core/src/errors.ts",
+  "hunks": 5,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.5,
+  "rank_history_cap_5": 3.5,
+  "rank_history_cap_10": 3.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 25,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "b8543dcf",
+  "intro": "38577161",
+  "path": "packages/compiler-core/src/errors.ts",
+  "hunks": 5,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.5,
+  "rank_history_cap_5": 3.5,
+  "rank_history_cap_10": 3.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 25,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "b8543dcf",
+  "intro": "38577161",
+  "path": "packages/compiler-core/src/transforms/transformVBindShorthand.ts",
+  "hunks": 5,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 1.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 3.5,
+  "rank_history_cap_5": 3.5,
+  "rank_history_cap_10": 3.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 25,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "b8543dcf",
+  "intro": "38577161",
+  "path": "packages/compiler-core/src/transforms/transformVBindShorthand.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 25,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "b8543dcf",
+  "intro": "38577161",
+  "path": "packages/compiler-core/src/transforms/transformVBindShorthand.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 25,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "b8543dcf",
+  "intro": "38577161",
+  "path": "packages/compiler-core/src/transforms/transformVBindShorthand.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 48.0,
+    "size": 207,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 31.0,
+    "size": 42,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "06bea732",
+  "intro": "fbaa7941",
+  "path": "packages/runtime-core/src/hmr.ts",
+  "hunks": 4,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.5,
+  "history_fix_commits": 4,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 48.0,
+    "size": 207,
+    "cf": 8,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 31.0,
+    "size": 42,
+    "cf": 11,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "06bea732",
+  "intro": "fbaa7941",
+  "path": "packages/runtime-core/src/hmr.ts",
+  "hunks": 4,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 31.0,
+  "history_fix_commits": 4,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 94,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 194,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 42.0,
+    "size": 64,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 45.0,
+    "size": 100,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 106,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "584beb12",
+  "intro": "32b44f19",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 7.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 94,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 194,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 42.0,
+    "size": 64,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 45.0,
+    "size": 100,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 106,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "584beb12",
+  "intro": "32b44f19",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 7.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 94,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 194,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 42.0,
+    "size": 64,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 45.0,
+    "size": 100,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 106,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "584beb12",
+  "intro": "32b44f19",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 7.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 94,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 194,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 42.0,
+    "size": 64,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 45.0,
+    "size": 100,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 106,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "584beb12",
+  "intro": "32b44f19",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 7.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 303,
+    "cf": 36,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 82,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 8,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "a14aa0bd",
+  "intro": "0326ed8d",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 11,
+  "rank": 5.5,
+  "rank_biggest_first": 5.5,
+  "score": 1.0,
+  "history_fix_commits": 16,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.5,
+  "rank_history_cap_3": 4.5,
+  "rank_history_cap_5": 4.5,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 42.5,
+    "size": 73,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "fb9b45ce",
+  "intro": "6e1814aa",
+  "path": "packages/runtime-core/src/hydration.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0,
+  "history_fix_commits": 9,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 42.5,
+    "size": 73,
+    "cf": 6,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.0,
+    "size": 10,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "fb9b45ce",
+  "intro": "6e1814aa",
+  "path": "packages/runtime-core/src/hydration.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 8.0,
+  "history_fix_commits": 9,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "da6690ca",
+  "intro": "a4708f32",
+  "path": "packages/server-renderer/src/helpers/ssrRenderAttrs.ts",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 3.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 23.0,
+    "size": 36,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 32,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 7,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 21,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 149,
+    "cf": 20,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "090b2e3a",
+  "intro": "95c33560",
+  "path": "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+  "hunks": 12,
+  "rank": 6.5,
+  "rank_biggest_first": 5.0,
+  "score": 7.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 7.5,
+  "rank_history_cap_3": 7.5,
+  "rank_history_cap_5": 7.5,
+  "rank_history_cap_10": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 23.0,
+    "size": 36,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 32,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 7,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 21,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 149,
+    "cf": 20,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "090b2e3a",
+  "intro": "95c33560",
+  "path": "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+  "hunks": 12,
+  "rank": 6.5,
+  "rank_biggest_first": 5.0,
+  "score": 7.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 7.5,
+  "rank_history_cap_3": 7.5,
+  "rank_history_cap_5": 7.5,
+  "rank_history_cap_10": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 23.0,
+    "size": 36,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 17.0,
+    "size": 32,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 7,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 4,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 17.5,
+    "size": 21,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 149,
+    "cf": 20,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 10,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "090b2e3a",
+  "intro": "95c33560",
+  "path": "packages/compiler-sfc/src/template/transformAssetUrl.ts",
+  "hunks": 12,
+  "rank": 6.5,
+  "rank_biggest_first": 5.0,
+  "score": 7.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 7.5,
+  "rank_history_cap_3": 7.5,
+  "rank_history_cap_5": 7.5,
+  "rank_history_cap_10": 7.5
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 114,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 15.5,
+    "size": 23,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "35c36088",
+  "intro": "7e554bf8",
+  "path": "packages/runtime-core/src/component.ts",
+  "hunks": 9,
+  "rank": 9.0,
+  "rank_biggest_first": 9.0,
+  "score": 0.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 9.0,
+  "rank_history_cap_3": 8.0,
+  "rank_history_cap_5": 5.0,
+  "rank_history_cap_10": 5.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 114,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 23,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "35c36088",
+  "intro": "7e554bf8",
+  "path": "packages/runtime-core/src/component.ts",
+  "hunks": 9,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 15.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 114,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 23,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "35c36088",
+  "intro": "7e554bf8",
+  "path": "packages/runtime-core/src/component.ts",
+  "hunks": 9,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 15.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 114,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 23,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "35c36088",
+  "intro": "7e554bf8",
+  "path": "packages/runtime-core/src/component.ts",
+  "hunks": 9,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 15.5,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 114,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 23,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "35c36088",
+  "intro": "7e554bf8",
+  "path": "packages/runtime-core/src/components/KeepAlive.ts",
+  "hunks": 9,
+  "rank": 5.5,
+  "rank_biggest_first": 7.0,
+  "score": 2.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 5.5,
+  "rank_history_cap_3": 6.5,
+  "rank_history_cap_5": 8.0,
+  "rank_history_cap_10": 8.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 114,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 23,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "35c36088",
+  "intro": "7e554bf8",
+  "path": "packages/runtime-core/src/helpers/renderSlot.ts",
+  "hunks": 9,
+  "rank": 7.5,
+  "rank_biggest_first": 7.0,
+  "score": 1.0,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 7.5,
+  "rank_history_cap_3": 9.0,
+  "rank_history_cap_5": 9.0,
+  "rank_history_cap_10": 9.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 114,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 23,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "35c36088",
+  "intro": "7e554bf8",
+  "path": "packages/runtime-core/src/helpers/renderSlot.ts",
+  "hunks": 9,
+  "rank": 4.0,
+  "rank_biggest_first": 5.0,
+  "score": 2.5,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 5.0,
+  "rank_history_cap_5": 7.0,
+  "rank_history_cap_10": 7.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 47.0,
+    "size": 114,
+    "cf": 7,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 15.5,
+    "size": 23,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "35c36088",
+  "intro": "7e554bf8",
+  "path": "packages/runtime-core/src/helpers/renderSlot.ts",
+  "hunks": 9,
+  "rank": 4.0,
+  "rank_biggest_first": 5.0,
+  "score": 2.5,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 5.0,
+  "rank_history_cap_5": 7.0,
+  "rank_history_cap_10": 7.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "3cee79ad",
+  "intro": "cde2c067",
+  "path": "packages/compiler-core/src/parser.ts",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 3.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 11,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "ddc132d7",
+  "intro": "d9d4d4e1",
+  "path": "packages/runtime-core/src/helpers/renderSlot.ts",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 8.5,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 11,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "ddc132d7",
+  "intro": "d9d4d4e1",
+  "path": "packages/runtime-core/src/helpers/renderSlot.ts",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 8.5,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 11,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "ddc132d7",
+  "intro": "d9d4d4e1",
+  "path": "packages/runtime-core/src/helpers/renderSlot.ts",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 8.5,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 9.5,
+    "size": 19,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 13.5,
+    "size": 21,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 34.5,
+    "size": 59,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "ddc132d7",
+  "intro": "e7659bea",
+  "path": "vitest.config.ts",
+  "hunks": 6,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 5.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.5,
+  "rank_history_cap_3": 5.0,
+  "rank_history_cap_5": 5.0,
+  "rank_history_cap_10": 5.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 6.5,
+    "size": 11,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 25.5,
+    "size": 49,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 8.5,
+    "size": 13,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.0,
+    "size": 10,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "942d307f",
+  "intro": "4b479db6",
+  "path": "packages/runtime-dom/src/components/Transition.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 2.5,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 146,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 202,
+    "cf": 27,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 31,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "5dc27ca6",
+  "intro": "c82b6621",
+  "path": "packages/reactivity/src/collectionHandlers.ts",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 146,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 202,
+    "cf": 27,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 31,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "5dc27ca6",
+  "intro": "c82b6621",
+  "path": "packages/reactivity/src/collectionHandlers.ts",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 146,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 202,
+    "cf": 27,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 31,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "5dc27ca6",
+  "intro": "c82b6621",
+  "path": "packages/reactivity/src/collectionHandlers.ts",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 9,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 40.0,
+    "size": 146,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 202,
+    "cf": 27,
+    "t": true
+   },
+   {
+    "s": 16.5,
+    "size": 31,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "5dc27ca6",
+  "intro": "c82b6621",
+  "path": "packages/reactivity/src/collectionHandlers.ts",
+  "hunks": 4,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 50.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 9,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 6.0,
+    "size": 12,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "302c47a4",
+  "intro": "3b561db4",
+  "path": "packages/reactivity/src/reactive.ts",
+  "hunks": 4,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "b39e0329",
+  "intro": "5725222a",
+  "path": "packages/runtime-core/src/vnode.ts",
+  "hunks": 2,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 2.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 398,
+    "cf": 36,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 9,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "4ab865a8",
+  "intro": "fb9b45ce",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 7.5,
+  "history_fix_commits": 11,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 398,
+    "cf": 36,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 9,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "4ab865a8",
+  "intro": "fb9b45ce",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 7.5,
+  "history_fix_commits": 11,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 398,
+    "cf": 36,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 9,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "4ab865a8",
+  "intro": "fb9b45ce",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 7,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 7.5,
+  "history_fix_commits": 11,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 94,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 194,
+    "cf": 13,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 42.0,
+    "size": 64,
+    "cf": 10,
+    "t": true
+   },
+   {
+    "s": 45.0,
+    "size": 100,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 11,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 106,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "6a61f445",
+  "intro": "32b44f19",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 10,
+  "rank": 4.0,
+  "rank_biggest_first": 5.0,
+  "score": 42.0,
+  "history_fix_commits": 6,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "0516c432",
+  "intro": "747f57e9",
+  "path": "packages/runtime-core/src/apiSetupHelpers.ts",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 7.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "0516c432",
+  "intro": "747f57e9",
+  "path": "packages/runtime-core/src/apiSetupHelpers.ts",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 7.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "0516c432",
+  "intro": "747f57e9",
+  "path": "packages/runtime-core/src/apiSetupHelpers.ts",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 7.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 5,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 14,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "0516c432",
+  "intro": "747f57e9",
+  "path": "packages/runtime-core/src/apiSetupHelpers.ts",
+  "hunks": 5,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 7.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 13.0,
+    "size": 24,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 34,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "d7bcd858",
+  "intro": "00978f7d",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 19.0,
+  "history_fix_commits": 5,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 13.0,
+    "size": 24,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 34,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "d7bcd858",
+  "intro": "00978f7d",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 19.0,
+  "history_fix_commits": 5,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 13.0,
+    "size": 24,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 34,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "d7bcd858",
+  "intro": "00978f7d",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 19.0,
+  "history_fix_commits": 5,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 13.0,
+    "size": 24,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 19.0,
+    "size": 34,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "d7bcd858",
+  "intro": "00978f7d",
+  "path": "packages/runtime-core/src/components/Teleport.ts",
+  "hunks": 3,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 19.0,
+  "history_fix_commits": 5,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 37.0,
+    "size": 66,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7824fe4a",
+  "intro": "64accc75",
+  "path": "packages/compiler-ssr/src/transforms/ssrTransformElement.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 6.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 37.0,
+    "size": 66,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7824fe4a",
+  "intro": "64accc75",
+  "path": "packages/compiler-ssr/src/transforms/ssrTransformElement.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 6.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 37.0,
+    "size": 66,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7824fe4a",
+  "intro": "64accc75",
+  "path": "packages/compiler-ssr/src/transforms/ssrTransformElement.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 6.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 37.0,
+    "size": 66,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 5.5,
+    "size": 11,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "7824fe4a",
+  "intro": "64accc75",
+  "path": "packages/compiler-ssr/src/transforms/ssrTransformElement.ts",
+  "hunks": 5,
+  "rank": 2.0,
+  "rank_biggest_first": 3.0,
+  "score": 6.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 1,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 15,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "d943612e",
+  "intro": "5dc27ca6",
+  "path": "packages/reactivity/src/collectionHandlers.ts",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 10.5,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 6.5,
+    "size": 13,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 10.5,
+    "size": 15,
+    "cf": 3,
+    "t": true
+   }
+  ],
+  "fix": "d943612e",
+  "intro": "5dc27ca6",
+  "path": "packages/reactivity/src/collectionHandlers.ts",
+  "hunks": 2,
+  "rank": 1.0,
+  "rank_biggest_first": 1.0,
+  "score": 10.5,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 1.0,
+  "rank_history_cap_3": 1.0,
+  "rank_history_cap_5": 1.0,
+  "rank_history_cap_10": 1.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 16,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "ad19e7da",
+  "intro": "9438cc54",
+  "path": "packages/runtime-core/src/helpers/renderList.ts",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 11.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 16,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "ad19e7da",
+  "intro": "9438cc54",
+  "path": "packages/runtime-core/src/helpers/renderList.ts",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 11.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 16,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "ad19e7da",
+  "intro": "9438cc54",
+  "path": "packages/runtime-core/src/helpers/renderList.ts",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 11.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 16,
+    "cf": 3,
+    "t": true
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "ad19e7da",
+  "intro": "9438cc54",
+  "path": "packages/runtime-core/src/helpers/renderList.ts",
+  "hunks": 6,
+  "rank": 2.0,
+  "rank_biggest_first": 2.5,
+  "score": 11.0,
+  "history_fix_commits": 1,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 16,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "ad19e7da",
+  "intro": "9438cc54",
+  "path": "packages/server-renderer/src/helpers/ssrRenderList.ts",
+  "hunks": 6,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 4.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 16,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "ad19e7da",
+  "intro": "9438cc54",
+  "path": "packages/server-renderer/src/helpers/ssrRenderList.ts",
+  "hunks": 6,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 4.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 16,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "ad19e7da",
+  "intro": "9438cc54",
+  "path": "packages/server-renderer/src/helpers/ssrRenderList.ts",
+  "hunks": 6,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 4.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 12.0,
+    "size": 20,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 11.0,
+    "size": 16,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 10.0,
+    "size": 16,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "ad19e7da",
+  "intro": "9438cc54",
+  "path": "packages/server-renderer/src/helpers/ssrRenderList.ts",
+  "hunks": 6,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 4.0,
+  "history_fix_commits": 0,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.0,
+    "size": 6,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 43.0,
+    "size": 101,
+    "cf": 3,
+    "t": false
+   }
+  ],
+  "fix": "ff350142",
+  "intro": "3190b179",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 4,
+  "rank": 3.5,
+  "rank_biggest_first": 3.5,
+  "score": 1.0,
+  "history_fix_commits": 12,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.5,
+  "rank_history_cap_3": 3.5,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 444,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 125,
+    "cf": 16,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 35.5,
+    "size": 51,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 64,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "1dc8cdf9",
+  "intro": "f7d08114",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 6.0,
+  "history_fix_commits": 15,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 444,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 125,
+    "cf": 16,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 35.5,
+    "size": 51,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 64,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "1dc8cdf9",
+  "intro": "f7d08114",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 6.0,
+  "history_fix_commits": 15,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 444,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 125,
+    "cf": 16,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 35.5,
+    "size": 51,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 64,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "1dc8cdf9",
+  "intro": "f7d08114",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 6.0,
+  "history_fix_commits": 15,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 444,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 125,
+    "cf": 16,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": true
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 35.5,
+    "size": 51,
+    "cf": 10,
+    "t": false
+   },
+   {
+    "s": 41.0,
+    "size": 64,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "1dc8cdf9",
+  "intro": "f7d08114",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 10,
+  "rank": 6.0,
+  "rank_biggest_first": 6.0,
+  "score": 6.0,
+  "history_fix_commits": 15,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 6.0,
+  "rank_history_cap_3": 6.0,
+  "rank_history_cap_5": 6.0,
+  "rank_history_cap_10": 6.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 116,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 36.0,
+    "size": 62,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 28,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "1dc8cdf9",
+  "intro": "06bea732",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 7,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 18.0,
+  "history_fix_commits": 22,
+  "cochange_recommendations": 4,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 116,
+    "cf": 12,
+    "t": false
+   },
+   {
+    "s": 36.0,
+    "size": 62,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 18.0,
+    "size": 28,
+    "cf": 4,
+    "t": true
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 2,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "1dc8cdf9",
+  "intro": "06bea732",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 7,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 18.0,
+  "history_fix_commits": 22,
+  "cochange_recommendations": 4,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 24.5,
+    "size": 41,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "ae4bd94b",
+  "intro": "450a8a8e",
+  "path": "packages/reactivity/src/watch.ts",
+  "hunks": 2,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 2.5,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 24.5,
+    "size": 41,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "ae4bd94b",
+  "intro": "450a8a8e",
+  "path": "packages/reactivity/src/watch.ts",
+  "hunks": 2,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 2.5,
+  "history_fix_commits": 2,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 56.5,
+    "size": 73,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 142,
+    "cf": 11,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 3,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 7,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 26.5,
+    "size": 35,
+    "cf": 9,
+    "t": true
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   }
+  ],
+  "fix": "1bb28d01",
+  "intro": "0d2357e6",
+  "path": "packages/reactivity/src/ref.ts",
+  "hunks": 8,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 26.5,
+  "history_fix_commits": 4,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 398,
+    "cf": 36,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 9,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "2b9a0bbb",
+  "intro": "fb9b45ce",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 7,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 3.5,
+  "history_fix_commits": 16,
+  "cochange_recommendations": 2,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 398,
+    "cf": 36,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 9,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "2b9a0bbb",
+  "intro": "fb9b45ce",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 7,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 3.5,
+  "history_fix_commits": 16,
+  "cochange_recommendations": 2,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 398,
+    "cf": 36,
+    "t": false
+   },
+   {
+    "s": 7.5,
+    "size": 9,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 7.0,
+    "size": 8,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": true
+   }
+  ],
+  "fix": "2b9a0bbb",
+  "intro": "fb9b45ce",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 7,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 3.5,
+  "history_fix_commits": 16,
+  "cochange_recommendations": 2,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 50.0,
+    "size": 205,
+    "cf": 16,
+    "t": false
+   },
+   {
+    "s": 4.0,
+    "size": 8,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 2.0,
+    "size": 4,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 3.5,
+    "size": 5,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 1.5,
+    "size": 3,
+    "cf": 0,
+    "t": true
+   }
+  ],
+  "fix": "2b9a0bbb",
+  "intro": "5dda1920",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 5,
+  "rank": 5.0,
+  "rank_biggest_first": 5.0,
+  "score": 1.5,
+  "history_fix_commits": 17,
+  "cochange_recommendations": 2,
+  "cochange_fix_matches": 1,
+  "rank_history_cap_1": 5.0,
+  "rank_history_cap_3": 5.0,
+  "rank_history_cap_5": 5.0,
+  "rank_history_cap_10": 5.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 49.0,
+    "size": 444,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 50.0,
+    "size": 125,
+    "cf": 16,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 6.0,
+    "size": 8,
+    "cf": 2,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 6,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 9.5,
+    "size": 13,
+    "cf": 3,
+    "t": false
+   },
+   {
+    "s": 35.5,
+    "size": 51,
+    "cf": 10,
+    "t": true
+   },
+   {
+    "s": 41.0,
+    "size": 64,
+    "cf": 9,
+    "t": false
+   },
+   {
+    "s": 0.5,
+    "size": 1,
+    "cf": 0,
+    "t": false
+   }
+  ],
+  "fix": "13c67bd8",
+  "intro": "f7d08114",
+  "path": "packages/runtime-core/src/components/Suspense.ts",
+  "hunks": 10,
+  "rank": 4.0,
+  "rank_biggest_first": 4.0,
+  "score": 35.5,
+  "history_fix_commits": 15,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 4.0,
+  "rank_history_cap_3": 4.0,
+  "rank_history_cap_5": 4.0,
+  "rank_history_cap_10": 4.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 29.0,
+    "size": 50,
+    "cf": 4,
+    "t": false
+   },
+   {
+    "s": 2.5,
+    "size": 3,
+    "cf": 1,
+    "t": true
+   },
+   {
+    "s": 13.0,
+    "size": 18,
+    "cf": 4,
+    "t": false
+   }
+  ],
+  "fix": "836af0e5",
+  "intro": "a7513a1a",
+  "path": "packages/runtime-core/src/hydration.ts",
+  "hunks": 3,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 2.5,
+  "history_fix_commits": 7,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 44.0,
+    "size": 78,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": true
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": false
+   }
+  ],
+  "fix": "6e1814aa",
+  "intro": "da7ad5e3",
+  "path": "packages/runtime-core/src/hydration.ts",
+  "hunks": 3,
+  "rank": 3.0,
+  "rank_biggest_first": 3.0,
+  "score": 1.0,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 3.0,
+  "rank_history_cap_3": 3.0,
+  "rank_history_cap_5": 3.0,
+  "rank_history_cap_10": 3.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 44.0,
+    "size": 78,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": true
+   }
+  ],
+  "fix": "6e1814aa",
+  "intro": "da7ad5e3",
+  "path": "packages/runtime-core/src/hydration.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.5,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 44.0,
+    "size": 78,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": true
+   }
+  ],
+  "fix": "6e1814aa",
+  "intro": "da7ad5e3",
+  "path": "packages/runtime-core/src/hydration.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.5,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 44.0,
+    "size": 78,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 1.0,
+    "size": 2,
+    "cf": 0,
+    "t": false
+   },
+   {
+    "s": 4.5,
+    "size": 5,
+    "cf": 2,
+    "t": true
+   }
+  ],
+  "fix": "6e1814aa",
+  "intro": "da7ad5e3",
+  "path": "packages/runtime-core/src/hydration.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 4.5,
+  "history_fix_commits": 3,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ },
+ {
+  "hunk_feats": [
+   {
+    "s": 45.0,
+    "size": 95,
+    "cf": 5,
+    "t": false
+   },
+   {
+    "s": 3.0,
+    "size": 4,
+    "cf": 1,
+    "t": false
+   },
+   {
+    "s": 13.0,
+    "size": 14,
+    "cf": 6,
+    "t": true
+   }
+  ],
+  "fix": "b5abf8c2",
+  "intro": "f5b3bf26",
+  "path": "packages/runtime-core/src/renderer.ts",
+  "hunks": 3,
+  "rank": 2.0,
+  "rank_biggest_first": 2.0,
+  "score": 13.0,
+  "history_fix_commits": 14,
+  "cochange_recommendations": 0,
+  "cochange_fix_matches": 0,
+  "rank_history_cap_1": 2.0,
+  "rank_history_cap_3": 2.0,
+  "rank_history_cap_5": 2.0,
+  "rank_history_cap_10": 2.0
+ }
+]

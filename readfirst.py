@@ -2,6 +2,7 @@
 """ReadFirst: show which parts of a code change to review first."""
 import argparse
 import fnmatch
+import functools
 import html
 import json
 import os
@@ -268,6 +269,121 @@ def score_hunk(path, hunk, coverage, config=None):
 
 ANALYZER_NAMES = ("ruff", "bandit", "semgrep", "eslint")
 ANALYZER_POINTS = {"HIGH": 40, "MEDIUM": 20, "LOW": 10}
+HISTORY_HOTSPOT_CAP = 3
+FIX_MESSAGE_RE = re.compile(r"\bfix", re.IGNORECASE)
+
+
+def _git_history(root, *args, input_text=None):
+    env = os.environ.copy()
+    env["GIT_NO_LAZY_FETCH"] = "1"
+    try:
+        process = subprocess.run(["git", "-C", root, "-c", "core.quotepath=false", *args],
+                                 input=input_text, capture_output=True, text=True,
+                                 encoding="utf-8", errors="replace", timeout=120, env=env)
+    except (OSError, subprocess.TimeoutExpired) as err:
+        raise RuntimeError(f"Git history query failed: {err}") from err
+    if process.returncode:
+        detail = process.stderr.strip() or f"exit status {process.returncode}"
+        raise RuntimeError(f"Git history query failed: {detail}")
+    return process.stdout
+
+
+@functools.lru_cache(maxsize=128)
+def _recent_fix_commits(root, before_ref):
+    log = _git_history(root, "log", "-n", "500", "--format=%H%x1f%s", before_ref)
+    commits = set()
+    for line in log.splitlines():
+        if "\x1f" in line:
+            commit, message = line.split("\x1f", 1)
+            if FIX_MESSAGE_RE.search(message):
+                commits.add(commit)
+    return frozenset(commits)
+
+
+@functools.lru_cache(maxsize=4096)
+def history_for_path(root, before_ref, path):
+    root = os.path.abspath(root)
+    absolute = os.path.abspath(os.path.join(root, path))
+    try:
+        if os.path.commonpath([root, absolute]) != root:
+            return {"cochanges": {}, "fix_commits": 0}
+    except ValueError:
+        return {"cochanges": {}, "fix_commits": 0}
+    relative = os.path.relpath(absolute, root).replace("\\", "/")
+    log = _git_history(root, "log", "--follow", "-n", "500",
+                       "--format=%H%x1f%s", before_ref, "--", relative)
+    commits = []
+    for line in log.splitlines():
+        if "\x1f" in line:
+            commit, message = line.split("\x1f", 1)
+            commits.append((commit, message))
+    recent_fixes = _recent_fix_commits(root, before_ref)
+    fix_commits = sum(commit in recent_fixes for commit, _ in commits)
+    cochange_commits = commits[:100]
+    changed = {}
+    if cochange_commits:
+        stdin = "".join(commit + "\n" for commit, _ in cochange_commits)
+        output = _git_history(root, "diff-tree", "--stdin", "--root", "-r", "-m",
+                              "--name-only", "--format=COMMIT:%H", input_text=stdin)
+        current = None
+        for line in output.splitlines():
+            if line.startswith("COMMIT:"):
+                current = line[7:]
+                changed.setdefault(current, set())
+            elif current and line:
+                changed[current].add(line.replace("\\", "/"))
+    counts = {}
+    for commit, _ in cochange_commits:
+        for other in changed.get(commit, ()):
+            if other != relative:
+                counts[other] = counts.get(other, 0) + 1
+    return {"cochanges": {name: count for name, count in counts.items() if count >= 5},
+            "fix_commits": fix_commits}
+
+
+def apply_history(result, diff_text, root, before_ref="HEAD", config=None):
+    config = config or empty_config()
+    files = parse_diff(diff_text)
+    all_changed = {file_info["path"].replace("\\", "/") for file_info in files}
+    for file_info in files:
+        path = file_info["path"].replace("\\", "/")
+        if is_ignored_path(path, config) or NOISE_RE.search(path):
+            continue
+        hunks = [hunk for hunk in file_info["hunks"]
+                 if not any("readfirst: ignore" in text.lower() for _, text in hunk["added"])]
+        if not hunks:
+            continue
+        signal = history_for_path(root, before_ref, path)
+        cochanges = sorted(
+            ((name, count) for name, count in signal["cochanges"].items()
+             if name not in all_changed and not is_ignored_path(name, config)),
+            key=lambda pair: (-pair[1], pair[0]))
+        fix_commits = signal["fix_commits"]
+        items = [item for item in result["items"] if item["path"].replace("\\", "/") == path]
+        if not items and not cochanges and not fix_commits:
+            continue
+        if not items:
+            hunk = hunks[0]
+            line = hunk["added"][0][0] if hunk["added"] else hunk["start"]
+            extra, _ = size_signal(hunk)
+            if DOC_RE.search(path) and not MANIFEST_RE.search(path):
+                extra = 0
+            items = [{"path": path, "line": line, "score": 0, "rank": extra, "reasons": [],
+                      "preview": preview_lines(hunk["changed"]),
+                      "changed_lines": len(hunk["added"]) + len(hunk["removed"])}]
+            result["items"].append(items[0])
+            result["unflagged_hunks"] = max(0, result["unflagged_hunks"] - 1)
+        if cochanges:
+            items[0]["reasons"].extend(
+                f"usually changes together with {name}, not changed here" for name, _ in cochanges)
+        if fix_commits:
+            points = min(fix_commits, HISTORY_HOTSPOT_CAP)
+            reason = f"touched by {fix_commits} fix commits in the last 500 commits"
+            for item in items:
+                item["rank"] += points
+                if reason not in item["reasons"]:
+                    item["reasons"].append(reason)
+    result["items"].sort(key=lambda item: (-item["rank"], item["path"], item["line"]))
 
 
 def parse_analyzers(value):
@@ -894,6 +1010,7 @@ def main(argv=None):
     ap.add_argument("--config", metavar="FILE", help="config JSON (default: repo-root .readfirst.json if present)")
     ap.add_argument("--analyzers", type=parse_analyzers, default="none", metavar="none|auto|TOOLS",
                     help="optional local analyzers (default: none)")
+    ap.add_argument("--history", action="store_true", help="include local co-change and fix-history signals")
     ap.add_argument("--markdown", action="store_true", help="output Markdown")
     ap.add_argument("--json", action="store_true", help="output JSON")
     ap.add_argument("--format", choices=["text", "github"], default="text",
@@ -949,6 +1066,12 @@ def main(argv=None):
     if args.analyzers != "none":
         try:
             run_analyzers(result, text, root, args.analyzers, config)
+        except (OSError, RuntimeError, ValueError) as err:
+            print(f"readfirst: {err}", file=sys.stderr)
+            return 2
+    if args.history:
+        try:
+            apply_history(result, text, root, config=config)
         except (OSError, RuntimeError, ValueError) as err:
             print(f"readfirst: {err}", file=sys.stderr)
             return 2
