@@ -97,7 +97,7 @@ class OutputTests(unittest.TestCase):
             report = fh.read()
         self.assertIn("HIGH", report)
         self.assertIn("Read this first (about 1 minute; estimate)", report)
-        self.assertIn("<pre class=preview>- @login_required</pre>", report)
+        self.assertIn("<pre class=preview><span class=removed>- @login_required</span></pre>", report)
         self.assertIn("@media(prefers-color-scheme:dark)", report)
 
     def test_text_markdown_and_json_previews_and_estimate(self):
@@ -128,7 +128,6 @@ class OutputTests(unittest.TestCase):
         self.assertEqual(payload["items"][0]["preview"], item["preview"])
 
     def test_terminal_colors_width_and_no_color(self):
-        import contextlib
         import io
         from unittest.mock import patch
 
@@ -182,6 +181,43 @@ class OutputTests(unittest.TestCase):
         self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
         self.assertIn("#f87171", svg)
         self.assertIn("#4ade80", svg)
+
+    def test_html_and_svg_color_mode_and_theme_support(self):
+        import contextlib
+        import io
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as d:
+            patch_path = os.path.join(d, "change.diff")
+            html_path, svg_path = os.path.join(d, "report.html"), os.path.join(d, "report.svg")
+            with open(patch_path, "w", encoding="utf-8") as fh:
+                fh.write(diff("auth.py", removed=["@login_required"], added=["@public"]))
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(rf.main(["--patch", patch_path, "--html", html_path, "--svg", svg_path,
+                                          "--color", "never"]), 0)
+            with open(html_path, encoding="utf-8") as fh:
+                html_report = fh.read()
+            with open(svg_path, encoding="utf-8") as fh:
+                svg_report = fh.read()
+
+            with patch.dict(os.environ, {"NO_COLOR": "1"}), contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(rf.main(["--patch", patch_path, "--html", html_path, "--svg", svg_path]), 0)
+            with open(html_path, encoding="utf-8") as fh:
+                no_color_html = fh.read()
+            with open(svg_path, encoding="utf-8") as fh:
+                no_color_svg = fh.read()
+
+        self.assertIn(".item-head{display:grid", html_report)
+        self.assertIn("@media(prefers-color-scheme:dark)", html_report)
+        self.assertIn(".t.HIGH,.t.MEDIUM,.t.LOW{background:#e5e7eb", html_report)
+        svg_root = rf.ET.fromstring(svg_report)
+        self.assertEqual(svg_root.tag, "{http://www.w3.org/2000/svg}svg")
+        self.assertIn("@media(prefers-color-scheme:light)", svg_report)
+        self.assertIn(".high,.medium,.low,.removed,.added,.dot1,.dot2,.dot3,.brand{fill:#9ca3af}",
+                      svg_report)
+        self.assertIn(".t.HIGH,.t.MEDIUM,.t.LOW{background:#e5e7eb", no_color_html)
+        self.assertIn(".high,.medium,.low,.removed,.added,.dot1,.dot2,.dot3,.brand{fill:#9ca3af}",
+                      no_color_svg)
 
     def test_github_annotations_and_sarif_export(self):
         import contextlib

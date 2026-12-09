@@ -18,6 +18,8 @@ import xml.etree.ElementTree as ET
 __version__ = "0.6.0"
 
 HUNK_RE = re.compile(r"^@@ -\d+(?:,(\d+))? \+(\d+)(?:,(\d+))? @@")
+LARGE_DIFF_CHARS = 500_000
+LARGE_DIFF_HUNKS = 500
 NOISE_RE = re.compile(
     r"(^|/)(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|poetry\.lock|uv\.lock|Cargo\.lock|"
     r"composer\.lock|Gemfile\.lock|go\.sum)$|\.min\.(js|css)$|\.map$|\.snap$|(^|/)(dist|vendor|node_modules)/")
@@ -62,6 +64,30 @@ RULE_WEIGHT_NAMES = {rule[1] for rule in RULES} | {
 }
 
 
+def render_rules_markdown():
+    rows = [
+        "# Rule reference",
+        "",
+        "Generated from `RULES` in `readfirst.py`; the test suite checks that this file stays in sync.",
+        "Scores are default points. Configured weights can override them.",
+        "",
+        "| Default points | Rule label | Match source |",
+        "|---:|---|---|",
+    ]
+    for points, name, path_pattern, added_pattern, removed_pattern in RULES:
+        sources = []
+        if path_pattern:
+            sources.append("path regex: `" + path_pattern.replace("|", "&#124;") + "`")
+        if added_pattern:
+            sources.append("added-line regex: `" + added_pattern.replace("|", "&#124;") + "`")
+        if removed_pattern:
+            sources.append("removed-line regex: `" + removed_pattern.replace("|", "&#124;") + "`")
+        if not sources:
+            sources.append("Changed lines")
+        rows.append(f"| {points} | {name} | {'; '.join(sources)} |")
+    return "\n".join(rows) + "\n"
+
+
 def empty_config():
     return {"ignore_paths": [], "sensitive_paths": [], "rule_weights": {}}
 
@@ -78,7 +104,11 @@ def load_config(path, required=False):
         raise ValueError(f"{path}: invalid JSON at line {err.lineno}, column {err.colno}") from err
     if not isinstance(data, dict):
         raise ValueError(f"{path}: config must be a JSON object")
-    unknown = sorted(set(data) - {"ignore_paths", "sensitive_paths", "rule_weights"})
+    comment_keys = {key for key in data if key.startswith("_comment")}
+    invalid_comments = [key for key in comment_keys if not isinstance(data[key], str)]
+    if invalid_comments:
+        raise ValueError(f"{path}: comment keys must have string values")
+    unknown = sorted(set(data) - comment_keys - {"ignore_paths", "sensitive_paths", "rule_weights"})
     if unknown:
         raise ValueError(f"{path}: unknown config key(s): {', '.join(unknown)}")
     config = empty_config()
@@ -906,22 +936,34 @@ def fit_terminal(lines, width):
     return result
 
 
-def render_html(result, has_coverage=False):
+def render_html(result, has_coverage=False, color=True):
     css = ("body{font:15px/1.5 system-ui,sans-serif;max-width:820px;margin:32px auto;padding:0 16px;"
            "background:#fff;color:#1a1a1a;color-scheme:light dark}"
            ".summary{font-size:18px;font-weight:650;padding:12px 16px;background:#f2f4f8;"
            "border-left:4px solid #526b9a;border-radius:6px}"
            ".c{border:1px solid #dcdce0;border-radius:10px;padding:12px 16px;margin:10px 0}"
-           ".t{font:600 12px monospace;padding:2px 8px;border-radius:99px;margin-right:8px}"
+           ".item-head{display:grid;grid-template-columns:3ch 9ch minmax(0,1fr);align-items:center;gap:8px}"
+           ".number{color:#626875;text-align:right;font:13px monospace}"
+           ".t{display:inline-block;text-align:center;font:600 12px monospace;"
+           "padding:2px 8px;border-radius:99px}"
            ".HIGH{background:#ffe5e5;color:#8f1010}.MEDIUM{background:#fff0d6;color:#754300}"
            ".LOW{background:#e8e8f0;color:#36364c}code{font-size:14px}"
+           ".removed{color:#b42318}.added{color:#137333}"
            ".preview{font:13px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;"
            "overflow-wrap:anywhere;background:#f4f4f6;border-radius:6px;padding:10px 12px;margin:10px 0 0}"
+           ".report-footer{margin-top:20px;padding-top:12px;border-top:1px solid #dcdce0}"
            "ul{margin:6px 0 0 18px;padding:0}small{opacity:.7}"
            "@media(prefers-color-scheme:dark){body{background:#15161a;color:#e8e8ea}"
            ".c{border-color:#33353d}.summary{background:#242936;border-color:#94aee5}"
            ".HIGH{background:#512525;color:#ffb4b4}.MEDIUM{background:#493514;color:#ffd18a}"
-           ".LOW{background:#30303e;color:#d0d0e8}.preview{background:#23242a;color:#e8e8ea}}")
+           ".LOW{background:#30303e;color:#d0d0e8}.removed{color:#ff8c8c}.added{color:#86efac}"
+           ".preview{background:#23242a;color:#e8e8ea}"
+           ".report-footer{border-color:#33353d}}")
+    if not color:
+        css += (".t.HIGH,.t.MEDIUM,.t.LOW{background:#e5e7eb;color:#27272a}"
+                ".removed,.added{color:inherit}"
+                "@media(prefers-color-scheme:dark){.t.HIGH,.t.MEDIUM,.t.LOW{"
+                "background:#363943;color:#f3f4f6}}")
     items = result["items"]
     body = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
             "<title>ReadFirst report</title><style>" + css + "</style>"
@@ -930,13 +972,18 @@ def render_html(result, has_coverage=False):
             f"<p class=summary>{html.escape(report_header(items, len(items)))}</p>"]
     if not items:
         body.append("<p>No rules matched. This does not mean the change is safe.</p>")
+    number_width = max(1, len(str(min(len(items), 15))))
     for n, it in enumerate(items, 1):
         lv = level_of(it["score"])
         where = it["path"] + (f":{it['line']}" if it["line"] else "")
         lis = "".join(f"<li>{html.escape(r)}</li>" for r in it["reasons"])
-        preview = "\n".join(it["preview"]) or "No textual preview available."
-        body.append(f"<div class=c><span class='t {lv}'>{lv}</span><code>{n}. {html.escape(where)}</code>"
-                    f"<ul>{lis}</ul><pre class=preview>{html.escape(preview)}</pre></div>")
+        preview = "\n".join(
+            f"<span class={('removed' if line.startswith('-') else 'added')}>"
+            f"{html.escape(line)}</span>" if line.startswith(("-", "+")) else html.escape(line)
+            for line in it["preview"]) or "No textual preview available."
+        body.append(f"<div class='c item'><div class=item-head><span class=number>{n:>{number_width}}.</span>"
+                    f"<span class='t {lv}'>{lv}</span><code>{html.escape(where)}</code></div>"
+                    f"<ul>{lis}</ul><pre class=preview>{preview}</pre></div>")
     foot = [f"{result['unflagged_hunks']} other hunks matched no rule."]
     if result["folded"]:
         foot.append("Folded: " + ", ".join(result["folded"]))
@@ -964,7 +1011,7 @@ def render_html(result, has_coverage=False):
             f"<li><code>{html.escape(item['path'] + (':' + str(item['line']) if item['line'] else ''))}</code>: "
             f"{html.escape(item['result'])} — {html.escape(item['evidence'])}</li>"
             for item in result["verification"]) + "</ul></div>")
-    body.append("<p><small>" + html.escape(" ".join(foot)) + "</small></p>")
+    body.append("<p class=report-footer><small>" + html.escape(" ".join(foot)) + "</small></p>")
     return "".join(body)
 
 
@@ -974,12 +1021,17 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False, widt
            "-" * min(width or 40, 40), report_header(items, top), ""]
     if not items:
         out.append("No rules matched. This does NOT mean the change is safe.")
+    number_width = max(1, len(str(min(len(items), top))))
     for n, item in enumerate(items[:top], 1):
         where = item["path"] + (f":{item['line']}" if item["line"] else "")
         level = level_of(item["score"])
-        where = f"`{where}`" if markdown else (f"{DIM}{where}{RESET}" if color else where)
-        tag = f"{COLORS[level]}[{level}]{RESET}" if color else f"[{level}]"
-        out.append(f"{n}. {tag} {where}")
+        if markdown:
+            out.append(f"{n}. [{level}] `{where}`")
+        else:
+            visible_tag = f"[{level}]"
+            tag = f"{COLORS[level]}{visible_tag}{RESET}" if color else visible_tag
+            location = f"{DIM}{where}{RESET}" if color else where
+            out.append(f"{n:>{number_width}}. {tag}{' ' * (8 - len(visible_tag))} {location}")
         out.extend(f"   - {why}" for why in item["reasons"])
         out.append("   Preview:")
         if item["preview"]:
@@ -1035,43 +1087,52 @@ def render(result, markdown=False, top=15, has_coverage=False, color=False, widt
     return "\n".join(fit_terminal(out, width)) + "\n"
 
 
-def render_svg(result, top=15, has_coverage=False):
+def render_svg(result, top=15, has_coverage=False, color=True):
     """Render a standalone, terminal-style SVG report."""
     lines = render(result, top=top, has_coverage=has_coverage, width=120).splitlines()
     width_chars = min(120, max(80, max((len(line) for line in lines), default=80)))
     width, line_height = width_chars * 8 + 48, 22
     height = 64 + len(lines) * line_height
-    palette = {"HIGH": "#f87171", "MEDIUM": "#fbbf24", "LOW": "#9ca3af"}
+    css = (".window{fill:#111318}.titlebar{fill:#252830}.text{fill:#e5e7eb}"
+           ".brand{fill:#93c5fd}.muted{fill:#8b93a1}.high{fill:#f87171}"
+           ".medium{fill:#fbbf24}.low{fill:#9ca3af}.removed{fill:#f87171}"
+           ".added{fill:#4ade80}.dot1{fill:#f87171}.dot2{fill:#fbbf24}.dot3{fill:#4ade80}"
+           "@media(prefers-color-scheme:light){.window{fill:#fff}.titlebar{fill:#f3f4f6}"
+           ".text{fill:#24262b}.brand{fill:#315f9c}.muted{fill:#596273}.high{fill:#b42318}"
+           ".medium{fill:#9a6700}.low{fill:#5b6472}.removed{fill:#b42318}.added{fill:#137333}}")
+    if not color:
+        css += ".high,.medium,.low,.removed,.added,.dot1,.dot2,.dot3,.brand{fill:#9ca3af}"
     body = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">',
         "<title id=\"title\">ReadFirst terminal report</title>",
-        '<rect width="100%" height="100%" rx="12" fill="#111318"/>',
-        '<path d="M12 0h' + str(width - 24) + 'a12 12 0 0 1 12 12v30H0V12A12 12 0 0 1 12 0" fill="#252830"/>',
-        '<circle cx="22" cy="21" r="5" fill="#f87171"/>',
-        '<circle cx="42" cy="21" r="5" fill="#fbbf24"/>',
-        '<circle cx="62" cy="21" r="5" fill="#4ade80"/>',
+        f"<style>{css}</style>",
+        '<rect class="window" width="100%" height="100%" rx="12"/>',
+        '<path class="titlebar" d="M12 0h' + str(width - 24) + 'a12 12 0 0 1 12 12v30H0V12A12 12 0 0 1 12 0"/>',
+        '<circle class="dot1" cx="22" cy="21" r="5"/>',
+        '<circle class="dot2" cx="42" cy="21" r="5"/>',
+        '<circle class="dot3" cx="62" cy="21" r="5"/>',
         '<g font-family="Consolas, Menlo, monospace" font-size="13">',
     ]
     for index, line in enumerate(lines):
         x, y = 24, 58 + index * line_height
-        match = re.match(r"(\d+\. )\[(HIGH|MEDIUM|LOW)\] (.*)", line)
+        match = re.match(r"(\s*\d+\. )\[(HIGH|MEDIUM|LOW)\]\s+(.*)", line)
         if match:
             prefix, level, path = match.groups()
-            body.append(f'<text x="{x}" y="{y}" fill="#e5e7eb">{html.escape(prefix)}</text>')
-            body.append(f'<text x="{x + len(prefix) * 8}" y="{y}" fill="{palette[level]}">'
+            body.append(f'<text class="text" x="{x}" y="{y}">{html.escape(prefix)}</text>')
+            body.append(f'<text class="{level.lower()}" x="{x + len(prefix) * 8}" y="{y}">'
                         f'[{level}]</text>')
-            path_x = x + (len(prefix) + len(level) + 3) * 8
-            body.append(f'<text x="{path_x}" y="{y}" fill="#8b93a1">{html.escape(path)}</text>')
+            path_x = x + (len(prefix) + 9) * 8
+            body.append(f'<text class="muted" x="{path_x}" y="{y}">{html.escape(path)}</text>')
             continue
-        shade = "#e5e7eb"
-        if line.startswith("      -"):
-            shade = "#f87171"
-        elif line.startswith("      +"):
-            shade = "#4ade80"
+        shade = "text"
+        if color and line.startswith("      -"):
+            shade = "removed"
+        elif color and line.startswith("      +"):
+            shade = "added"
         elif line.startswith("ReadFirst") or line.startswith("End of ReadFirst"):
-            shade = "#93c5fd"
-        body.append(f'<text x="{x}" y="{y}" fill="{shade}">{html.escape(line)}</text>')
+            shade = "brand"
+        body.append(f'<text class="{shade}" x="{x}" y="{y}">{html.escape(line)}</text>')
     body.extend(["</g>", "</svg>"])
     return "\n".join(body)
 
@@ -1148,32 +1209,117 @@ def collect_diff(base):
     return "".join(parts)
 
 
+STARTER_CONFIG = """{
+  "_comment": "ReadFirst config: use glob patterns for ignored paths, regular expressions for sensitive paths, and exact rule labels for weight overrides.",
+  "ignore_paths": [],
+  "sensitive_paths": [],
+  "rule_weights": {}
+}
+"""
+
+
+def init_command(argv):
+    parser = argparse.ArgumentParser(prog="readfirst init", description="Create a starter .readfirst.json.")
+    parser.parse_args(argv)
+    path = os.path.abspath(".readfirst.json")
+    try:
+        with open(path, "x", encoding="utf-8") as config_file:
+            config_file.write(STARTER_CONFIG)
+    except FileExistsError:
+        print("readfirst: .readfirst.json already exists; it was not changed.", file=sys.stderr)
+        return 1
+    except OSError as err:
+        print(f"readfirst: cannot create .readfirst.json: {err}; check directory permissions.", file=sys.stderr)
+        return 2
+    print("Created .readfirst.json.")
+    return 0
+
+
+def doctor_command(argv):
+    parser = argparse.ArgumentParser(prog="readfirst doctor", description="Check the local ReadFirst setup.")
+    parser.parse_args(argv)
+    if sys.version_info >= (3, 8):
+        print(f"OK Python {sys.version_info.major}.{sys.version_info.minor} (CI tests 3.9-3.13).")
+    else:
+        message = "Python is older than the supported minimum; install Python 3.8 or newer."
+        print("WARN " + message)
+
+    git_path = shutil.which("git")
+    if git_path:
+        print("OK Git is available.")
+    else:
+        message = "Git was not found on PATH; install Git to analyze repository changes."
+        print("WARN " + message)
+
+    root = os.getcwd()
+    if git_path:
+        try:
+            root = git("rev-parse", "--show-toplevel").strip()
+        except RuntimeError:
+            pass
+    config_path = os.path.join(root, ".readfirst.json")
+    if not os.path.exists(config_path):
+        message = "No .readfirst.json found; ReadFirst defaults will be used."
+        print("WARN " + message)
+    else:
+        try:
+            load_config(config_path, required=True)
+            print("OK .readfirst.json is valid.")
+        except (OSError, ValueError) as err:
+            message = f".readfirst.json is invalid: {err}; fix it or move it out of the repository."
+            print("WARN " + message)
+    return 0
+
+
+def is_large_diff(text):
+    return len(text) >= LARGE_DIFF_CHARS or text.count("\n@@ ") >= LARGE_DIFF_HUNKS
+
+
 def main(argv=None):
-    ap = argparse.ArgumentParser(prog="readfirst", description=__doc__)
-    ap.add_argument("--base", default="HEAD", help="compare against this branch or commit")
-    ap.add_argument("--patch", help="read a diff file instead of asking git ('-' for stdin)")
-    ap.add_argument("--coverage", help="coverage.py JSON, LCOV or Cobertura XML report")
-    ap.add_argument("--config", metavar="FILE", help="config JSON (default: repo-root .readfirst.json if present)")
-    ap.add_argument("--analyzers", type=parse_analyzers, default="none", metavar="none|auto|TOOLS",
-                    help="optional local analyzers (default: none)")
-    ap.add_argument("--history", action="store_true", help="include local co-change and fix-history signals")
-    ap.add_argument("--verify-tests", metavar="COMMAND",
-                    help="experimental: run this project test command on temporary repository copies")
-    ap.add_argument("--verify-timeout", type=int, default=300,
-                    help="timeout in seconds for each test run (default: 300)")
-    ap.add_argument("--markdown", action="store_true", help="output Markdown")
-    ap.add_argument("--json", action="store_true", help="output JSON")
-    ap.add_argument("--format", choices=["text", "github"], default="text",
-                    help="primary output format (default: text)")
-    ap.add_argument("--claims", metavar="FILE", help="the author's or agent's summary of the change (file or '-'); "
-                    "checked against the diff. With --base, commit messages are used automatically")
-    ap.add_argument("--html", metavar="FILE", help="also write a standalone HTML report to FILE")
-    ap.add_argument("--svg", metavar="FILE", help="also write a standalone terminal-style SVG report to FILE")
-    ap.add_argument("--sarif", metavar="FILE", help="write a SARIF 2.1.0 report to FILE")
-    ap.add_argument("--color", choices=["auto", "always", "never"], default="auto",
-                    help="color output mode (default: auto; NO_COLOR disables auto color)")
-    ap.add_argument("--fail-on", choices=["high", "medium"], help="exit 1 if anything at this level or above is flagged")
-    ap.add_argument("--top", type=int, default=15, help="how many items to show")
+    if argv is None:
+        argv = sys.argv[1:]
+    if argv and argv[0] == "init":
+        return init_command(argv[1:])
+    if argv and argv[0] == "doctor":
+        return doctor_command(argv[1:])
+
+    examples = ("Examples:\n"
+                "  readfirst --base origin/main\n"
+                "  readfirst --claims summary.txt --base origin/main\n"
+                "  readfirst --patch change.diff --json")
+    ap = argparse.ArgumentParser(
+        prog="readfirst",
+        description="Ranks which parts of a code change to review first and checks its summary.",
+        epilog=examples,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    inputs = ap.add_argument_group("Diff input")
+    inputs.add_argument("--base", default="HEAD", help="compare against this branch or commit")
+    inputs.add_argument("--patch", help="read a diff file instead of asking git ('-' for stdin)")
+    inputs.add_argument("--claims", metavar="FILE", help="summary file or '-' (with --base, commit messages are checked)")
+    analysis = ap.add_argument_group("Analysis")
+    analysis.add_argument("--coverage", help="coverage.py JSON, LCOV or Cobertura XML report")
+    analysis.add_argument("--config", metavar="FILE", help="config JSON (default: repo-root .readfirst.json if present)")
+    analysis.add_argument("--analyzers", type=parse_analyzers, default="none", metavar="none|auto|TOOLS",
+                          help="optional local analyzers (default: none)")
+    analysis.add_argument("--history", action="store_true", help="include local co-change and fix-history signals")
+    analysis.add_argument("--verify-tests", metavar="COMMAND",
+                          help="experimental: run this project test command on temporary repository copies")
+    analysis.add_argument("--verify-timeout", type=int, default=300,
+                          help="timeout in seconds for each test run (default: 300)")
+    reports = ap.add_argument_group("Reports")
+    reports.add_argument("--markdown", action="store_true", help="output Markdown")
+    reports.add_argument("--json", action="store_true", help="output JSON")
+    reports.add_argument("--format", choices=["text", "github"], default="text",
+                         help="primary output format (default: text)")
+    reports.add_argument("--html", metavar="FILE", help="also write a standalone HTML report to FILE")
+    reports.add_argument("--svg", metavar="FILE", help="also write a standalone terminal-style SVG report to FILE")
+    reports.add_argument("--sarif", metavar="FILE", help="write a SARIF 2.1.0 report to FILE")
+    reports.add_argument("--color", choices=["auto", "always", "never"], default="auto",
+                         help="color output mode (default: auto; NO_COLOR disables auto color)")
+    reports.add_argument("--fail-on", choices=["high", "medium"],
+                         help="exit 1 if anything at this level or above is flagged")
+    reports.add_argument("--top", type=int, default=15, help="how many items to show")
     ap.add_argument("--version", action="version", version=__version__)
     args = ap.parse_args(argv)
     if args.verify_timeout <= 0:
@@ -1181,36 +1327,79 @@ def main(argv=None):
     if args.format == "github" and (args.json or args.markdown):
         ap.error("--format github cannot be combined with --json or --markdown")
     try:
+        root = os.getcwd()
         try:
             root = git("rev-parse", "--show-toplevel").strip()
+        except FileNotFoundError:
+            if not args.patch:
+                print("readfirst: Git is not installed; install Git or use --patch FILE to analyze a diff.",
+                      file=sys.stderr)
+                return 2
         except RuntimeError:
-            root = os.getcwd()
-        if args.config:
-            config_path = os.path.abspath(args.config)
-        else:
-            config_path = os.path.join(root, ".readfirst.json")
-        config = load_config(config_path, required=bool(args.config))
+            if not args.patch:
+                print("readfirst: not in a Git repository; run inside one or use --patch FILE.",
+                      file=sys.stderr)
+                return 2
+
+        config_path = os.path.abspath(args.config) if args.config else os.path.join(root, ".readfirst.json")
+        try:
+            config = load_config(config_path, required=bool(args.config))
+        except FileNotFoundError:
+            print(f"readfirst: config file '{config_path}' was not found; check --config or omit it to use defaults.",
+                  file=sys.stderr)
+            return 2
+        except ValueError as err:
+            if "config file not found" in str(err):
+                print(f"readfirst: config file '{config_path}' was not found; check --config or omit it to use defaults.",
+                      file=sys.stderr)
+            else:
+                print(f"readfirst: invalid config '{config_path}': {err}; fix its JSON and values.",
+                      file=sys.stderr)
+            return 2
+
         coverage = None
         if args.coverage:
-            coverage = load_coverage(os.path.abspath(args.coverage))
+            try:
+                coverage = load_coverage(os.path.abspath(args.coverage))
+            except OSError as err:
+                print(f"readfirst: cannot read coverage file '{args.coverage}'; check the path and permissions.",
+                      file=sys.stderr)
+                return 2
         if args.patch == "-":
             text = sys.stdin.read()
         elif args.patch:
-            with open(args.patch, encoding="utf-8", errors="replace") as fh:
-                text = fh.read()
+            try:
+                with open(args.patch, encoding="utf-8", errors="replace") as fh:
+                    text = fh.read()
+            except OSError:
+                print(f"readfirst: cannot read patch file '{args.patch}'; check the path and permissions.",
+                      file=sys.stderr)
+                return 2
         else:
-            text = collect_diff(args.base)
+            try:
+                text = collect_diff(args.base)
+            except RuntimeError:
+                print(f"readfirst: cannot compare with base '{args.base}'; fetch it or choose a valid branch or commit.",
+                      file=sys.stderr)
+                return 2
         claims = None
         if args.claims == "-" and args.patch != "-":
             claims = sys.stdin.read()
         elif args.claims and args.claims != "-":
-            with open(args.claims, encoding="utf-8", errors="replace") as fh:
-                claims = fh.read()
+            try:
+                with open(args.claims, encoding="utf-8", errors="replace") as fh:
+                    claims = fh.read()
+            except OSError:
+                print(f"readfirst: cannot read summary file '{args.claims}'; check the path and permissions.",
+                      file=sys.stderr)
+                return 2
         elif not args.claims and not args.patch and args.base != "HEAD":
             claims = git("log", "--format=%B", f"{args.base}..HEAD", "--")
     except (OSError, RuntimeError, ValueError, KeyError, ET.ParseError) as err:
         print(f"readfirst: {err}", file=sys.stderr)
         return 2
+    if is_large_diff(text):
+        print("readfirst: large diff detected; analysis may take a moment.", file=sys.stderr)
     if not text.strip():
         print("No changes found.")
         return 0
@@ -1234,12 +1423,14 @@ def main(argv=None):
             print(f"readfirst: {err}", file=sys.stderr)
             return 2
     try:
+        report_color = (args.color == "always" or
+                        (args.color == "auto" and "NO_COLOR" not in os.environ))
         if args.html:
             with open(args.html, "w", encoding="utf-8") as fh:
-                fh.write(render_html(result, coverage is not None))
+                fh.write(render_html(result, coverage is not None, report_color))
         if args.svg:
             with open(args.svg, "w", encoding="utf-8") as fh:
-                fh.write(render_svg(result, args.top, coverage is not None))
+                fh.write(render_svg(result, args.top, coverage is not None, report_color))
         if args.sarif:
             with open(args.sarif, "w", encoding="utf-8") as fh:
                 json.dump(render_sarif(result), fh, indent=2)
