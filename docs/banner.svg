@@ -19,11 +19,11 @@
   <circle cx="64" cy="58" r="7" fill="#f87171"/>
   <circle cx="91" cy="58" r="7" fill="#fbbf24"/>
   <circle cx="118" cy="58" r="7" fill="#4ade80"/>
-  <text class="title" x="640" y="163" text-anchor="middle"
+  <text class="title" x="640" y="183" text-anchor="middle"
         font-family="Consolas, Menlo, monospace" font-size="54" font-weight="600">ReadFirst</text>
-  <text class="pitch" x="640" y="220" text-anchor="middle"
+  <text class="pitch" x="640" y="240" text-anchor="middle"
         font-family="system-ui, sans-serif" font-size="23">
-    <tspan x="640">ReadFirst ranks which parts of a code change to review first, and checks</tspan>
+    <tspan x="640">Ranks which parts of a code change to review first, and checks</tspan>
     <tspan x="640" dy="34">whether the author's or AI agent's summary matches what the change really did.</tspan>
   </text>
 </svg>

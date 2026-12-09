@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import readfirst as rf
 
-PITCH = ("ReadFirst ranks which parts of a code change to review first, and checks whether the "
+PITCH = ("Ranks which parts of a code change to review first, and checks whether the "
          "author's or AI agent's summary matches what the change really did.")
 SVG = "{http://www.w3.org/2000/svg}"
 
