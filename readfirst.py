@@ -35,7 +35,9 @@ SKIP_RE = re.compile(r"@(pytest\.mark\.(skip|xfail)|unittest\.skip)|\b(it|test|d
 # (points, reason, path pattern, added-line pattern, removed-line pattern)
 RULES = [
     (40, "possible hard-coded secret", None,
-     r"(?i)(api[_-]?key|secret|password|token)\w*\s*[:=]\s*['\"][^'\"\s]{8,}['\"]|AKIA[0-9A-Z]{16}|BEGIN [A-Z ]*PRIVATE KEY", None),
+     r"(?i)(api[_-]?key|secret|password|token)\w*\s*[:=]\s*['\"][^'\"\s]{8,}['\"]|AKIA[0-9A-Z]{16}|BEGIN [A-Z ]*PRIVATE KEY"
+     r"|\b(ghp|gho|ghs|ghu)_[A-Za-z0-9]{36}\b|\bgithub_pat_\w{40,}|\bsk-(proj-|ant-)?[A-Za-z0-9_-]{20,}"
+     r"|\bAIza[0-9A-Za-z_-]{35}\b|\bxox[abprs]-[0-9A-Za-z-]{10,}|\bsb_secret_[0-9A-Za-z_-]{10,}", None),
     (35, "destructive database statement", None,
      r"(?i)\b(DROP\s+(TABLE|COLUMN|DATABASE)|TRUNCATE\s+TABLE|DELETE\s+FROM\s+\w+\s*;)", None),
     (30, "security check switched off", None,
@@ -43,7 +45,8 @@ RULES = [
     (25, "runs shell commands or dynamic code", None,
      r"(?<![\w.])(eval|exec)\s*\(|shell\s*=\s*True|os\.system\(|child_process|dangerouslySetInnerHTML", None),
     (25, "error silently ignored", None,
-     r"^\s*except[^:]*:\s*pass\b|catch\s*(\([^)]*\))?\s*\{\s*\}", None),
+     r"^\s*except[^:]*:\s*pass\b|catch\s*(\([^)]*\))?\s*\{\s*\}"
+     r"|\.catch\(\s*(async\s+)?(function\s*\w*\s*\([^)]*\)|\([^)]*\)\s*=>|\w+\s*=>)\s*\{\s*\}\s*\)", None),
     (25, "login, permission or payment code",
      r"(?i)(^|[/_.-])(auth\w*|login|session|permissions?|passwords?|payments?|billing|crypto)([/_.-]|$)", None, None),
     (20, "database migration", r"(^|/)migrations?/", None, None),

@@ -10,6 +10,8 @@ Commit message: `Refactor pager stream handling; drop text/binary branching`
 
 ## Quick start
 
+**Install.** Clone this repository and run `pip install .` inside it, or skip installing and run `python path/to/readfirst.py` from inside the project you want to check. Python 3.9 or newer and Git are needed; `readfirst doctor` checks both.
+
 **First, check the summary against the diff.** Check commit messages automatically:
 
 ```sh
@@ -28,7 +30,7 @@ readfirst --claims pr.txt
 readfirst --coverage coverage.json
 ```
 
-Install with `pip install .` or run `python readfirst.py`. ReadFirst uses only the Python standard library and runs offline. Reports include up to three changed-line previews per flagged item. `--html report.html` writes a standalone light/dark report, `--svg report.svg` writes a terminal-style image, and `--color auto|always|never` controls terminal colors. `NO_COLOR` disables automatic colors.
+ReadFirst uses only the Python standard library and runs offline. Reports include up to three changed-line previews per flagged item. `--html report.html` writes a standalone light/dark report, `--svg report.svg` writes a terminal-style image, and `--color auto|always|never` controls terminal colors. `NO_COLOR` disables automatic colors.
 
 For a starter configuration, run `readfirst init`; it will not overwrite an existing `.readfirst.json`. Run `readfirst doctor` to check Python, Git, and configuration status.
 
@@ -97,7 +99,7 @@ The JavaScript/TypeScript runs used only the last 500 commits of each project. F
 ## Honest limits
 
 - Rules are heuristics; expect false positives and misses. A low rank is not a safety guarantee.
-- The SZZ-style benchmark is approximate, covers three Python and three JS/TS projects, and measures ranking only—not coverage or summary checks.
+- The SZZ-style benchmark (it finds later commits that fixed a bug and traces the fixed lines back to the change that introduced them, then asks whether ReadFirst ranked that change near the top) is approximate, covers three Python and three JS/TS projects, and measures ranking only—not coverage or summary checks.
 - History signals were evaluated on Click and five held-out projects; held-out results were mixed, so the feature remains off by default. See the separate history table in [BENCHMARK.md](benchmark/BENCHMARK.md).
 - Optional analyzer results have not been benchmarked; they depend on the installed tool versions and configurations.
 - The experimental test check has only been prototyped on Click and Flask; Requests was skipped after its local baseline failed. It is slow, depends on the project's tests and environment, and a passing run does not prove that no test noticed a change.

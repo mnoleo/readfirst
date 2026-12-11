@@ -42,6 +42,27 @@ class Tests(unittest.TestCase):
         self.assertIn("secret", out)
         self.assertIn("switched off", out)
 
+    def test_common_token_formats_flagged_as_secrets(self):
+        samples = ["const t = 'ghp_" + "a" * 36 + "'",
+                   "key: sk-proj-" + "b" * 24,
+                   "url = '?key=AIza" + "c" * 35 + "'",
+                   "SLACK = 'xoxb-1234567890-abcdef'",
+                   "SUPA = 'sb_secret_" + "d" * 20 + "'"]
+        for line in samples:
+            with self.subTest(line=line[:12]):
+                self.assertIn("possible hard-coded secret", reasons(diff("src/app.js", added=[line])))
+
+    def test_plain_words_not_flagged_as_secrets(self):
+        self.assertNotIn("secret", reasons(diff("src/app.js", added=["const task = 'ask-me-later-please-ok'"])))
+
+    def test_empty_promise_catch_flagged(self):
+        for line in ("load().catch(function(){});", "load().catch(() => {});",
+                     "load().catch(e => { });", "load().catch(function (err) {})"):
+            with self.subTest(line=line):
+                self.assertIn("error silently ignored", reasons(diff("src/app.js", added=[line])))
+        self.assertNotIn("error silently ignored",
+                         reasons(diff("src/app.js", added=["load().catch(e => console.error(e));"])))
+
     def test_removed_permission_check(self):
         self.assertIn("check removed", reasons(diff("views.py", ["@login_required"], ["# open"])))
 
